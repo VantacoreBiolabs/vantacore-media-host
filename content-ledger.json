@@ -9186,7 +9186,46 @@
       "published_at": "2026-11-29T00:02:19.215Z",
       "instagram_media_id": "18003158391047474",
       "instagram_permalink": "https://www.instagram.com/p/DgTfmGCCiCb/"
+    },
+    {
+      "id": "269",
+      "date": "2026-11-28",
+      "subject": "Human urotensin II: an 11-amino-acid endogenous cyclic peptide with a Cys5–Cys10 disulfide bond forming a six-residue core and agonist activity at the UT receptor",
+      "category": "Individual peptide/research-compound spotlight",
+      "format": "Single-image black/red/chrome molecular render showing a flexible N-terminal tail and a disulfide-locked six-residue cyclic core",
+      "headline": "Urotensin II: 11 Residues With One Locked Ring",
+      "angle": "A beginner-friendly structure spotlight on the compact 11-residue human peptide, its disulfide-stabilized cyclic core, the two precursor isoforms that yield the same mature product, and its endogenous agonist relationship with the UT receptor.",
+      "teaching_points": [
+        "Human urotensin II is a mature signaling peptide made from 11 amino acids.",
+        "Its two cysteines form a disulfide bond, locking a six-residue cyclic core.",
+        "Two human precursor isoforms—124 and 139 amino acids long—produce the same mature peptide.",
+        "Urotensin II is an endogenous agonist at the urotensin, or UT, receptor."
+      ],
+      "limitation": "Urotensin II forms differ in length across species, and effects can vary by tissue and experimental system. Molecular structure and receptor activity do not by themselves establish clinical safety, effectiveness, dosing, or an approved use.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#UrotensinII",
+        "#PeptideScience",
+        "#PeptideStructure",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-11-28-2000-urotensin-ii-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-11-28-2000-urotensin-ii-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/e4882789ef8b5cd68ed6837b84a8be3b367d5497/posts/2026-11-28-2000-urotensin-ii-spotlight.jpg",
+      "evidence": [
+        "IUPHAR/BPS identifies human urotensin II as an 11-amino-acid peptide with a conserved cyclohexapeptide sequence important for receptor binding.",
+        "UniProtKB's reviewed human UTS2 entry identifies a 124-residue canonical precursor and notes processing to a mature form.",
+        "NCBI Gene lists 124- and 139-residue human preproprotein isoforms and states that the mature peptide is identical for both transcript variants.",
+        "IUPHAR/BPS identifies urotensin II as the endogenous ligand that activates the UT receptor.",
+        "PubChem records the Cys5–Cys10 disulfide linkage in the human 11-residue sequence."
+      ],
+      "published_at": "2026-11-29T04:02:51.584Z",
+      "instagram_media_id": "18095215619212888",
+      "instagram_permalink": "https://www.instagram.com/p/DgT7Mc8gnYr/"
     }
   ],
-  "last_updated": "2026-11-29T00:02:19.215Z"
+  "last_updated": "2026-11-29T04:02:51.584Z"
 }

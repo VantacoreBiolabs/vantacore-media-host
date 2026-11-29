@@ -9148,7 +9148,45 @@
       "published_at": "2026-11-28T20:03:54.399Z",
       "instagram_media_id": "18396733552235337",
       "instagram_permalink": "https://www.instagram.com/p/DgTEaMXFuuy/"
+    },
+    {
+      "id": "268",
+      "date": "2026-11-28",
+      "subject": "Orthosteric versus allosteric receptor binding: the endogenous-agonist site compared with a separate, conformationally linked modulator site",
+      "category": "Easy A-vs-B beginner receptor-pharmacology concept",
+      "format": "Single-image black/red/chrome receptor cutaway showing a main orthosteric pocket and a separate allosteric pocket",
+      "headline": "Orthosteric vs Allosteric: Main Site vs Modulator Site",
+      "angle": "A fast beginner comparison of two receptor binding locations, how allosteric modulators can increase or decrease another ligand's action, and why binding location alone does not determine activation versus blockade.",
+      "teaching_points": [
+        "The orthosteric site is the receptor site recognized by its endogenous agonist.",
+        "An allosteric site is separate and nonoverlapping, but conformationally linked to the orthosteric site.",
+        "A positive allosteric modulator can increase an orthosteric ligand's action, while a negative allosteric modulator can decrease it.",
+        "Orthosteric and allosteric describe where binding occurs, not automatically whether a ligand activates or blocks the receptor."
+      ],
+      "limitation": "Two-pocket diagrams are useful simplifications. The observed effect depends on the receptor, ligand pair, receptor state, signaling pathway, and experimental system.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Orthosteric",
+        "#Allosteric",
+        "#ReceptorBiology",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-11-28-1600-orthosteric-vs-allosteric.jpg"
+      ],
+      "caption_file": "captions/2026-11-28-1600-orthosteric-vs-allosteric.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/499fa3ef6724181c24851e0fa2eaae90ae9d35b8/posts/2026-11-28-1600-orthosteric-vs-allosteric.jpg",
+      "evidence": [
+        "IUPHAR/BPS defines the orthosteric site as the receptor site recognized by the endogenous agonist.",
+        "IUPHAR/BPS describes an allosteric site as nonoverlapping, spatially distinct, and conformationally linked to the orthosteric site.",
+        "IUPHAR/BPS defines positive and negative allosteric modulators by their ability to increase or decrease the action of an orthosteric ligand.",
+        "NCBI Bookshelf explains that allosteric ligands bind outside the orthosteric site and can modulate agonist potency or efficacy."
+      ],
+      "published_at": "2026-11-29T00:02:19.215Z",
+      "instagram_media_id": "18003158391047474",
+      "instagram_permalink": "https://www.instagram.com/p/DgTfmGCCiCb/"
     }
   ],
-  "last_updated": "2026-11-28T20:03:54.399Z"
+  "last_updated": "2026-11-29T00:02:19.215Z"
 }

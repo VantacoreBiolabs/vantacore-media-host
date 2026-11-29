@@ -1,0 +1,13 @@
+SERIAL DILUTION: BIG RANGE, SMALL STEPS
+
+• A serial dilution is made step by step, using one tube to prepare the next.
+• A measured portion is transferred into fresh diluent, then mixed.
+• Dilution factors multiply across steps—they do not add.
+• Three 1:10 steps produce an overall 1:1,000 dilution.
+• Accurate volumes and thorough mixing matter because error can carry forward.
+
+Evidence note: The diagram assumes exact 1:10 transfers. The real concentration also depends on the starting stock, transfer accuracy, final volumes, mixing, and the measurement system. A calculated concentration is not automatically a verified concentration.
+
+Which lab-math term should we explain next?
+
+#VantacoreBiolabs #SerialDilution #LabBasics #AnalyticalScience #ResearchLiteracy

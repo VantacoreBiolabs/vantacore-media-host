@@ -9272,7 +9272,45 @@
       "published_at": "2026-11-29T16:06:19.966Z",
       "instagram_media_id": "18141190516639188",
       "instagram_permalink": "https://www.instagram.com/p/DgVN9cXCJtj/"
+    },
+    {
+      "id": "271",
+      "date": "2026-11-29",
+      "subject": "Relaxin-3: a two-chain relaxin-family peptide stabilized by three disulfide bonds and its cognate RXFP3 receptor relationship",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with a two-chain molecular ribbon, three highlighted disulfide bridges, four plain-English facts, and an evidence-limit panel",
+      "headline": "Relaxin-3: Two Chains. Three S–S Bonds.",
+      "angle": "A beginner-friendly structure-first spotlight explaining that mature relaxin-3 is processed from a larger precursor into A and B chains, how its three disulfide bonds are arranged, and why receptor activity is not the same as clinical evidence.",
+      "teaching_points": [
+        "Relaxin-3 begins as a larger precursor peptide.",
+        "Proteolytic processing produces a mature A chain and B chain.",
+        "Three disulfide bonds stabilize the mature structure: two connect the chains and one sits within the A chain.",
+        "Relaxin-3 is the cognate endogenous ligand for RXFP3."
+      ],
+      "limitation": "Receptor and preclinical findings explain biology but do not establish clinical safety or effectiveness. Relaxin-3 activity at additional RXFP receptors in experimental systems means selectivity must be tested rather than assumed.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Relaxin3",
+        "#PeptideScience",
+        "#PeptideStructure",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-11-29-1200-relaxin-3-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-11-29-1200-relaxin-3-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/ea7fd8146df91b757ecc42805d6af43cf8e2141b/posts/2026-11-29-1200-relaxin-3-spotlight.jpg",
+      "evidence": [
+        "NCBI Gene describes human RLN3 as a precursor proteolytically processed into a mature heterodimer with A and B chains interlinked by disulfide bonds.",
+        "The IUPHAR/BPS Guide to Pharmacology classifies relaxin-3 as an endogenous heterodimeric peptide and the cognate ligand for RXFP3, while documenting activity at additional RXFP receptors in experimental systems.",
+        "Peer-reviewed relaxin-family structure reviews describe two interchain disulfide bonds and one intrachain bond within the A chain.",
+        "Published chemistry work characterizes human relaxin-3 as a two-chain peptide containing three disulfide bonds."
+      ],
+      "published_at": "2026-11-29T20:06:12.000Z",
+      "instagram_media_id": "18131089004295184",
+      "instagram_permalink": "https://www.instagram.com/p/DgVphK5DW-c/"
     }
   ],
-  "last_updated": "2026-11-29T16:06:19.966Z"
+  "last_updated": "2026-11-29T20:06:12.000Z"
 }

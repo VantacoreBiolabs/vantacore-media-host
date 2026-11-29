@@ -9225,7 +9225,54 @@
       "published_at": "2026-11-29T04:02:51.584Z",
       "instagram_media_id": "18095215619212888",
       "instagram_permalink": "https://www.instagram.com/p/DgT7Mc8gnYr/"
+    },
+    {
+      "id": "270",
+      "date": "2026-11-29",
+      "subject": "Serial dilution: preparing a concentration series step by step, multiplying dilution factors across transfers, and recognizing how transfer accuracy and mixing affect the result",
+      "category": "Beginner lab-math and research-quality literacy",
+      "format": "Three-slide black/red/chrome carousel showing a stepwise dilution, the 1:10 × 1:10 × 1:10 calculation, and a measurement-and-mixing quality checklist",
+      "headline": "Serial Dilution: Big Range, Small Steps",
+      "angle": "A beginner-friendly visual explanation of how serial dilution works, why cumulative factors multiply rather than add, and why a calculated dilution still depends on sound volumetric technique and mixing.",
+      "teaching_points": [
+        "A serial dilution is made step by step, using one tube to prepare the next.",
+        "A measured portion is transferred into fresh diluent, then mixed.",
+        "Dilution factors multiply across steps rather than add.",
+        "Three 1:10 steps produce an overall 1:1,000 dilution.",
+        "Accurate volumes and thorough mixing matter because error can carry forward."
+      ],
+      "limitation": "The example assumes exact 1:10 transfers. The actual concentration also depends on the starting stock, transfer accuracy, final volumes, mixing, and the measurement system. A calculated concentration is not automatically a verified concentration.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#SerialDilution",
+        "#LabBasics",
+        "#AnalyticalScience",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-11-29-0800-serial-dilution-01.jpg",
+        "posts/2026-11-29-0800-serial-dilution-02.jpg",
+        "posts/2026-11-29-0800-serial-dilution-03.jpg"
+      ],
+      "caption_file": "captions/2026-11-29-0800-serial-dilution.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/1d745f5d67cbcd24a7bfae032f9fbe3f5b237012/posts/2026-11-29-0800-serial-dilution-01.jpg",
+      "public_media_urls": [
+        "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/1d745f5d67cbcd24a7bfae032f9fbe3f5b237012/posts/2026-11-29-0800-serial-dilution-01.jpg",
+        "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/1d745f5d67cbcd24a7bfae032f9fbe3f5b237012/posts/2026-11-29-0800-serial-dilution-02.jpg",
+        "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/1d745f5d67cbcd24a7bfae032f9fbe3f5b237012/posts/2026-11-29-0800-serial-dilution-03.jpg"
+      ],
+      "evidence": [
+        "NCBI protocol literature defines serial dilution as a stepwise dilution and illustrates repeated dilution factors used to build a concentration series.",
+        "NCBI laboratory protocols show that repeated serial-dilution steps create progressively larger overall dilution factors and that original concentration calculations multiply by the appropriate dilution factor.",
+        "NCBI's Assay Guidance Manual notes that dilution method and tip handling can affect intended concentrations through carryover or solution behavior.",
+        "NIST recommends verified dilution fractions and calibrated transfer measurements when dilution integrity matters.",
+        "Published metrology work treats stepwise-dilution concentrations as correlated and evaluates uncertainty propagation across the series."
+      ],
+      "published_at": "2026-11-29T16:06:19.966Z",
+      "instagram_media_id": "18141190516639188",
+      "instagram_permalink": "https://www.instagram.com/p/DgVN9cXCJtj/"
     }
   ],
-  "last_updated": "2026-11-29T04:02:51.584Z"
+  "last_updated": "2026-11-29T16:06:19.966Z"
 }

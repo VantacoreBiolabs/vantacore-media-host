@@ -1,0 +1,12 @@
+ORTHOSTERIC vs ALLOSTERIC: SAME RECEPTOR, DIFFERENT SITES
+
+• The orthosteric site is the receptor site recognized by its endogenous agonist.
+• An allosteric site is separate and nonoverlapping, but conformationally linked to the orthosteric site.
+• A positive allosteric modulator can increase an orthosteric ligand’s action; a negative modulator can decrease it.
+• “Orthosteric” and “allosteric” describe where binding occurs—not automatically whether a ligand activates or blocks the receptor.
+
+Evidence note: Two-pocket diagrams are useful simplifications. The observed effect depends on the receptor, ligand pair, receptor state, signaling pathway, and experimental system.
+
+Which receptor term should we compare next?
+
+#VantacoreBiolabs #Orthosteric #Allosteric #ReceptorBiology #ResearchLiteracy

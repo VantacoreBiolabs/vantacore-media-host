@@ -9355,7 +9355,45 @@
       "published_at": "2026-11-30T00:09:27.000Z",
       "instagram_media_id": "18104259002541687",
       "instagram_permalink": "https://www.instagram.com/p/DgWFWCCiLXT/"
+    },
+    {
+      "id": "273",
+      "date": "2026-11-29",
+      "subject": "Nociceptin/orphanin FQ: a 17-residue PNOC-derived endogenous peptide and principal agonist at the opioid-related NOP receptor rather than classical mu, delta, or kappa opioid receptors",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic showing a short peptide docking to one receptor family member with four plain-English facts and an evidence-limit panel",
+      "headline": "Nociceptin / Orphanin FQ: Opioid-Related, Different Receptor",
+      "angle": "A beginner-friendly receptor-selectivity spotlight explaining how a peptide can belong to an opioid-related signaling family yet act at the distinct NOP receptor rather than the classical opioid receptors.",
+      "teaching_points": [
+        "Nociceptin, also called orphanin FQ, is a 17-amino-acid endogenous peptide.",
+        "Its sequence is FGGFTGARKSARKLANQ.",
+        "It is cut from the larger prepronociceptin (PNOC) precursor.",
+        "Nociceptin is the principal endogenous agonist at the NOP receptor but does not activate the classical mu, delta, or kappa opioid receptors."
+      ],
+      "limitation": "A related receptor family does not guarantee the same biology. Receptor assays and preclinical findings explain the system but do not establish clinical safety or effectiveness.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Nociceptin",
+        "#PeptideScience",
+        "#ReceptorBiology",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-11-29-2000-nociceptin-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-11-29-2000-nociceptin-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/760d286f93662d2033dc5d6bce4dc9c4d7fd0b2b/posts/2026-11-29-2000-nociceptin-spotlight.jpg",
+      "evidence": [
+        "IUPHAR/BPS identifies nociceptin/orphanin FQ as the principal endogenous agonist at the NOP receptor.",
+        "UniProt describes the reviewed human PNOC product as a 176-amino-acid prepronociceptin precursor cleaved into nocistatin, nociceptin/orphanin FQ, and orphanin FQ2.",
+        "Peer-reviewed literature describes nociceptin/orphanin FQ as the 17-residue peptide FGGFTGARKSARKLANQ.",
+        "IUPHAR/BPS and peer-reviewed receptor literature distinguish NOP pharmacology from the classical mu, delta, and kappa opioid receptors."
+      ],
+      "published_at": "2026-11-30T04:00:44.000Z",
+      "instagram_media_id": "18070808498789817",
+      "instagram_permalink": "https://www.instagram.com/p/DgWf0N_iOnh/"
     }
   ],
-  "last_updated": "2026-11-30T00:09:27.000Z"
+  "last_updated": "2026-11-30T04:00:44.000Z"
 }

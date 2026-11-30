@@ -1,0 +1,12 @@
+RAW DATA vs REPORTED RESULT: CAN YOU TRACE THE PATH?
+
+• Raw data are the original observations and records—or verified copies—needed to reconstruct a study or test.
+• A reported result is produced after defined processing, calculations, review, or summarization.
+• Metadata, methods, calculations, and change history provide the context needed to interpret the result.
+• A trustworthy result should be traceable back through those steps to its source.
+
+Evidence check: “raw” does not automatically mean correct. Original records can still reflect instrument, collection, or transcription problems. A polished report also cannot replace missing source data or context.
+
+Which lab-quality concept should we simplify next?
+
+#VantacoreBiolabs #DataIntegrity #RawData #ResearchLiteracy #LabQuality

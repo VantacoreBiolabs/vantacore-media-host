@@ -1,0 +1,12 @@
+NOCICEPTIN / ORPHANIN FQ: OPIOID-RELATED, DIFFERENT RECEPTOR.
+
+• Nociceptin—also called orphanin FQ—is a 17-amino-acid endogenous peptide.
+• Its sequence is FGGFTGARKSARKLANQ.
+• It is cut from the larger prepronociceptin (PNOC) precursor.
+• Nociceptin is the principal endogenous agonist at the NOP receptor, but it does not activate the classical μ, δ, or κ opioid receptors.
+
+Evidence check: a related receptor family does not guarantee the same biology. Receptor assays and preclinical findings help explain the system, but they do not establish clinical safety or effectiveness.
+
+Which receptor–ligand pair should we decode next?
+
+#VantacoreBiolabs #Nociceptin #PeptideScience #ReceptorBiology #ResearchLiteracy

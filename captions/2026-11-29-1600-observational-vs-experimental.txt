@@ -1,0 +1,12 @@
+OBSERVATIONAL vs EXPERIMENTAL: WHO ASSIGNS THE CONDITION?
+
+• In an observational study, researchers measure exposures, choices, or conditions that already exist.
+• In an experimental study, the research team assigns an intervention or condition using a predefined protocol.
+• Observational studies can reveal real-world patterns and answer questions that may be impractical or unethical to test experimentally.
+• Well-run randomized experiments can strengthen causal inference by using chance to balance groups before an intervention.
+
+Evidence check: neither design label guarantees a trustworthy result. Bias, confounding, measurement quality, missing data, and study execution still matter. Randomization is one experimental method—not the definition of every experiment.
+
+Which research concept should we simplify next?
+
+#VantacoreBiolabs #ResearchBasics #StudyDesign #ResearchLiteracy #EvidenceMatters

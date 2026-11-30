@@ -1,0 +1,12 @@
+CALIBRATION vs VERIFICATION: MAP IT. CHECK IT.
+
+• Calibration establishes the relationship between reference values and an instrument’s indications under stated conditions.
+• A calibration result may include a curve, table, correction, and measurement uncertainty.
+• Verification uses objective evidence to confirm that specified requirements or acceptance limits are met.
+• Calibration is not automatically an adjustment, and verification does not replace calibration.
+
+Evidence check: A verification pass applies to the criteria, measurement range, conditions, and time checked. It is not a permanent guarantee against drift, damage, or later change.
+
+Which lab-quality pair should we simplify next?
+
+#VantacoreBiolabs #Calibration #Verification #LabQuality #ResearchLiteracy

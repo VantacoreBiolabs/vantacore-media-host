@@ -9438,7 +9438,47 @@
       "published_at": "2026-11-30T16:03:54.000Z",
       "instagram_media_id": "18033220205859133",
       "instagram_permalink": "https://www.instagram.com/p/DgXylDvgqYZ/"
+    },
+    {
+      "id": "275",
+      "date": "2026-11-30",
+      "subject": "Motilin: a 22-amino-acid endogenous gastrointestinal peptide cleaved from a 115-residue precursor and acting at the class A motilin receptor during the fasting-state migrating motor complex",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with a large hook, five plain-English facts, and a prominent evidence-limit panel",
+      "headline": "Motilin: 22 Residues. One Fasting-State Signal.",
+      "angle": "A beginner-friendly spotlight explaining motilin's small size, precursor processing, duodenal endocrine-cell origin, named GPCR, and role in the fasting-state gastrointestinal contraction rhythm.",
+      "teaching_points": [
+        "Motilin is a 22-amino-acid peptide made naturally in the body.",
+        "It is cleaved from a larger 115-residue precursor called prepromotilin.",
+        "Endocrine cells in the upper small intestine release it, especially during fasting.",
+        "It activates the motilin receptor, a class A G protein-coupled receptor.",
+        "Its best-established role is helping coordinate phase III of the migrating motor complex."
+      ],
+      "limitation": "Motilin biology differs across species, and receptor or physiology findings do not by themselves prove safety or effectiveness for any treatment.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Motilin",
+        "#PeptideScience",
+        "#GutBiology",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-11-30-1200-motilin-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-11-30-1200-motilin-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/eb5e19c834e820eaa15c7fca097c186f3b86d2ac/posts/2026-11-30-1200-motilin-spotlight.jpg",
+      "evidence": [
+        "IUPHAR/BPS identifies motilin as the endogenous ligand of the motilin receptor, a class A GPCR.",
+        "IUPHAR/BPS describes motilin as a 22-amino-acid peptide derived from a precursor and notes significant species differences in motilin signaling.",
+        "Reviewed human UniProt entry P12872 identifies a 115-amino-acid promotilin precursor cleaved into motilin and motilin-associated peptide.",
+        "NCBI Gene describes MLN as encoding a small peptide hormone secreted by small-intestinal cells and processed into mature motilin plus motilin-associated peptide.",
+        "Peer-reviewed review literature links motilin to the fasting-state migrating motor complex while noting that proposed clinical applications remain distinct from established physiology."
+      ],
+      "published_at": "2026-11-30T20:01:51.000Z",
+      "instagram_media_id": "17951534130071685",
+      "instagram_permalink": "https://www.instagram.com/p/DgYNzP8DbgP/"
     }
   ],
-  "last_updated": "2026-11-30T16:03:54.000Z"
+  "last_updated": "2026-11-30T20:01:51.000Z"
 }

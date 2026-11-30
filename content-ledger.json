@@ -9393,7 +9393,52 @@
       "published_at": "2026-11-30T04:00:44.000Z",
       "instagram_media_id": "18070808498789817",
       "instagram_permalink": "https://www.instagram.com/p/DgWf0N_iOnh/"
+    },
+    {
+      "id": "274",
+      "date": "2026-11-30",
+      "subject": "Raw data versus reported results: original observations and records compared with processed, calculated, reviewed, or summarized outputs",
+      "category": "Research and data-integrity literacy",
+      "format": "3-slide black/red/chrome carousel tracing source records through defined processing to a reported result, followed by an evidence-limit check",
+      "headline": "Raw Data vs Reported Result: Can You Trace the Path?",
+      "angle": "A beginner-friendly comparison showing that a trustworthy reported result should remain traceable through processing, calculations, metadata, and change history to its source records.",
+      "teaching_points": [
+        "Raw data are the original observations and records—or verified copies—needed to reconstruct a study or test.",
+        "A reported result is produced after defined processing, calculations, review, or summarization.",
+        "Metadata, methods, calculations, and change history provide the context needed to interpret the result.",
+        "A trustworthy result should be traceable back through those steps to its source."
+      ],
+      "limitation": "Raw does not automatically mean correct: original records can still reflect instrument, collection, or transcription problems. A polished report cannot replace missing source data or context.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#DataIntegrity",
+        "#RawData",
+        "#ResearchLiteracy",
+        "#LabQuality"
+      ],
+      "media": [
+        "posts/2026-11-30-0800-raw-data-vs-reported-result-01.jpg",
+        "posts/2026-11-30-0800-raw-data-vs-reported-result-02.jpg",
+        "posts/2026-11-30-0800-raw-data-vs-reported-result-03.jpg"
+      ],
+      "caption_file": "captions/2026-11-30-0800-raw-data-vs-reported-result.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/208ee61551548dd283690352a117bdbb568b9d95/posts/2026-11-30-0800-raw-data-vs-reported-result-01.jpg",
+      "public_media_urls": [
+        "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/208ee61551548dd283690352a117bdbb568b9d95/posts/2026-11-30-0800-raw-data-vs-reported-result-01.jpg",
+        "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/208ee61551548dd283690352a117bdbb568b9d95/posts/2026-11-30-0800-raw-data-vs-reported-result-02.jpg",
+        "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/208ee61551548dd283690352a117bdbb568b9d95/posts/2026-11-30-0800-raw-data-vs-reported-result-03.jpg"
+      ],
+      "evidence": [
+        "FDA guidance defines raw data as original observations and activities—or verified copies—needed to reconstruct and evaluate the report of a study.",
+        "OECD data-integrity guidance distinguishes original and derived data and emphasizes the metadata and audit trail needed to preserve context and traceability.",
+        "MHRA GxP data-integrity guidance treats raw data as the first capture of information together with the context needed to reconstruct the activity.",
+        "FDA inspection guidance compares source records and raw data with reported results to assess whether reported findings are supported."
+      ],
+      "published_at": "2026-11-30T16:03:54.000Z",
+      "instagram_media_id": "18033220205859133",
+      "instagram_permalink": "https://www.instagram.com/p/DgXylDvgqYZ/"
     }
   ],
-  "last_updated": "2026-11-30T04:00:44.000Z"
+  "last_updated": "2026-11-30T16:03:54.000Z"
 }

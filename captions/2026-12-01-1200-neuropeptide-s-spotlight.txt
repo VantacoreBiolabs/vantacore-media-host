@@ -1,0 +1,14 @@
+20 RESIDUES. ONE NAMED RECEPTOR.
+
+Meet Neuropeptide S (NPS):
+
+• NPS is a 20-amino-acid endogenous peptide.
+• Its name comes from serine—the amino acid at its first position.
+• The human peptide is processed from an 89-residue precursor protein.
+• It activates NPSR1, a G protein-coupled receptor that can engage cellular calcium and cAMP signaling.
+
+Evidence limit: receptor and model studies help explain this signaling system, but they do not establish a treatment benefit. IUPHAR/BPS reports that no NPS-receptor ligand is currently used clinically.
+
+Which peptide should we simplify next?
+
+#VantacoreBiolabs #NeuropeptideS #PeptideScience #ReceptorBiology #ResearchLiteracy

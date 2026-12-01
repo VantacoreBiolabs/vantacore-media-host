@@ -1,0 +1,14 @@
+TIGHT DOESN’T ALWAYS MEAN RIGHT.
+
+Random vs systematic error, in plain English:
+
+• Random error changes unpredictably between repeated measurements.
+• It increases scatter and limits precision.
+• Systematic error stays constant or changes predictably, shifting results in a consistent direction.
+• Averaging can reduce the influence of random effects, but it will not remove a fixed systematic shift.
+
+Evidence check: real measurements can contain both types. A tight cluster may be precise yet still miss the reference value, and recognized systematic effects require investigation or correction—not more repeats alone.
+
+Which measurement concept should we simplify next?
+
+#VantacoreBiolabs #MeasurementScience #RandomError #SystematicError #ResearchLiteracy

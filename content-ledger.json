@@ -9562,7 +9562,45 @@
       "published_at": "2026-12-01T04:02:31.000Z",
       "instagram_media_id": "18214595275363443",
       "instagram_permalink": "https://www.instagram.com/p/DgZEz2FAhRC/"
+    },
+    {
+      "id": "278",
+      "date": "2026-12-01",
+      "subject": "Random error versus systematic error in measurement: unpredictable variation between repeated measurements compared with an effect that remains constant or varies predictably",
+      "category": "Easy A-vs-B measurement-literacy concept",
+      "format": "Single-image black/red/chrome educational graphic with paired target diagrams, four plain-English facts, and a prominent evidence-limit panel",
+      "headline": "Random vs Systematic Error: Scatter vs Shift",
+      "angle": "A beginner-friendly comparison showing that random effects increase scatter while a systematic effect can shift a tight cluster consistently away from a reference value.",
+      "teaching_points": [
+        "Random error changes unpredictably between repeated measurements.",
+        "Random effects increase scatter and limit measurement precision.",
+        "Systematic error remains constant or changes predictably, shifting results in a consistent direction.",
+        "Increasing the number of observations can reduce the influence of random effects, but it does not remove a fixed systematic shift."
+      ],
+      "limitation": "Real measurements can contain both random and systematic components. A tight cluster may be precise yet still miss the reference value, and recognized systematic effects require investigation or correction rather than more repeats alone.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#MeasurementScience",
+        "#RandomError",
+        "#SystematicError",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-01-0800-random-vs-systematic-error.jpg"
+      ],
+      "caption_file": "captions/2026-12-01-0800-random-vs-systematic-error.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/1940647a6ee4f05b8bea8ef9e4ef46396f0e2148/posts/2026-12-01-0800-random-vs-systematic-error.jpg",
+      "evidence": [
+        "JCGM VIM 3 defines random measurement error as the component that varies unpredictably in replicate measurements.",
+        "JCGM VIM 3 defines systematic measurement error as the component that remains constant or varies predictably in replicate measurements.",
+        "JCGM 100 explains that increasing observations can usually reduce the influence of random effects, while recognized systematic effects may require a correction or correction factor.",
+        "NIST emphasizes that measurement error and measurement uncertainty are distinct concepts and that results may contain contributions from both random and systematic effects."
+      ],
+      "published_at": "2026-12-01T16:08:23.000Z",
+      "instagram_media_id": "18139452718675150",
+      "instagram_permalink": "https://www.instagram.com/p/DgaX4acDOkr/"
     }
   ],
-  "last_updated": "2026-12-01T04:02:31.000Z"
+  "last_updated": "2026-12-01T16:08:23.000Z"
 }

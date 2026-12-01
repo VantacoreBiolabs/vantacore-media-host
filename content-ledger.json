@@ -9523,7 +9523,46 @@
       "published_at": "2026-12-01T00:00:18.000Z",
       "instagram_media_id": "18079991870460648",
       "instagram_permalink": "https://www.instagram.com/p/DgYpGMfiN_L/"
+    },
+    {
+      "id": "277",
+      "date": "2026-11-30",
+      "subject": "Neuromedin U: the 25-amino-acid mature human peptide processed from a 174-residue precursor and acting at the two G protein-coupled receptors NMUR1 and NMUR2",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with a large numerical hook, four plain-English facts, receptor artwork, and a prominent evidence-limit panel",
+      "headline": "Neuromedin U: 25 Residues. 2 Receptors.",
+      "angle": "A beginner-friendly peptide-receptor spotlight explaining the mature human NMU-25 form, its precursor, its two named GPCR targets, and its conserved C-terminal active region.",
+      "teaching_points": [
+        "The mature human form, NMU-25, is a 25-amino-acid endogenous peptide.",
+        "It is processed from a larger 174-residue precursor protein.",
+        "NMU activates two G protein-coupled receptors: NMUR1 and NMUR2.",
+        "Its C-terminal region is strongly conserved across species and is important for biological activity."
+      ],
+      "limitation": "Shorter NMU forms occur in some other species. Receptor assays and preclinical findings help explain the signaling system, but they do not by themselves establish human treatment safety or effectiveness.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#NeuromedinU",
+        "#PeptideScience",
+        "#ReceptorBiology",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-11-30-2000-neuromedin-u-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-11-30-2000-neuromedin-u-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/97a09a4df595a8d55f4b310a7b02924c59f44172/posts/2026-11-30-2000-neuromedin-u-spotlight.jpg",
+      "evidence": [
+        "IUPHAR/BPS identifies human neuromedin U-25 as an endogenous 25-amino-acid peptide and describes NMUR1 and NMUR2 as its two receptor targets.",
+        "The reviewed human UniProt NMU entry P48645 identifies a 174-amino-acid precursor protein.",
+        "IUPHAR/BPS notes that shorter NMU forms occur in some species but not as the principal human form, while the C-terminal region is highly conserved and contains biological activity.",
+        "Reviewed UniProt entries identify both NMUR1 and NMUR2 as GPCRs for neuromedin U and neuromedin S.",
+        "Peer-reviewed reviews emphasize that receptor distribution and many proposed physiological roles remain tissue-, species-, and model-dependent."
+      ],
+      "published_at": "2026-12-01T04:02:31.000Z",
+      "instagram_media_id": "18214595275363443",
+      "instagram_permalink": "https://www.instagram.com/p/DgZEz2FAhRC/"
     }
   ],
-  "last_updated": "2026-12-01T00:00:18.000Z"
+  "last_updated": "2026-12-01T04:02:31.000Z"
 }

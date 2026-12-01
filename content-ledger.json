@@ -9600,7 +9600,46 @@
       "published_at": "2026-12-01T16:08:23.000Z",
       "instagram_media_id": "18139452718675150",
       "instagram_permalink": "https://www.instagram.com/p/DgaX4acDOkr/"
+    },
+    {
+      "id": "279",
+      "date": "2026-12-01",
+      "subject": "Neuropeptide S: a 20-amino-acid endogenous peptide processed from an 89-residue precursor and acting at the G protein-coupled receptor NPSR1",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with a large numerical hook, four plain-English facts, receptor artwork, and a prominent evidence-limit panel",
+      "headline": "Neuropeptide S: 20 Residues. 1 Receptor.",
+      "angle": "A beginner-friendly identity-and-receptor spotlight explaining the peptide's length, name, precursor, and single named GPCR without extending preclinical signaling findings into treatment claims.",
+      "teaching_points": [
+        "Neuropeptide S is a 20-amino-acid endogenous peptide.",
+        "Its name comes from serine at the first amino-acid position.",
+        "The human peptide is processed from an 89-residue precursor protein.",
+        "Neuropeptide S activates NPSR1, a G protein-coupled receptor that can engage calcium and cAMP signaling."
+      ],
+      "limitation": "Receptor and model studies help explain this signaling system but do not establish clinical benefit. IUPHAR/BPS reports that no NPS-receptor ligand is currently used clinically.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#NeuropeptideS",
+        "#PeptideScience",
+        "#ReceptorBiology",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-01-1200-neuropeptide-s-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-01-1200-neuropeptide-s-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/4591d6b611926cb687c1e20ef23d8b0ef702665a/posts/2026-12-01-1200-neuropeptide-s-spotlight.jpg",
+      "evidence": [
+        "IUPHAR/BPS describes the NPS receptor as responding to a 20-amino-acid peptide derived from an NPS precursor.",
+        "The reviewed human UniProt NPS entry P0C0P6 identifies an 89-amino-acid precursor and NPS as the ligand for NPSR1.",
+        "The reviewed human UniProt NPSR1 entry Q6W5P4 identifies NPSR1 as a GPCR for neuropeptide S and describes calcium and cAMP signaling pathways.",
+        "IUPHAR/BPS states that available NPS-receptor ligands are research tools and that none are currently used clinically.",
+        "Peer-reviewed literature identifies the human sequence as SFRNGVGTGMKKTSFQRAKS and explains that the peptide was named for its N-terminal serine."
+      ],
+      "published_at": "2026-12-01T19:59:44.000Z",
+      "instagram_media_id": "18131659804893607",
+      "instagram_permalink": "https://www.instagram.com/p/DgayW0Yjn6Z/"
     }
   ],
-  "last_updated": "2026-12-01T16:08:23.000Z"
+  "last_updated": "2026-12-01T19:59:44.000Z"
 }

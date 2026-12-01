@@ -1,0 +1,12 @@
+NEUROMEDIN U: 25 RESIDUES. 2 RECEPTORS.
+
+• The mature human form, NMU-25, is a 25-amino-acid endogenous peptide.
+• It is processed from a larger 174-residue precursor protein.
+• NMU activates two G protein-coupled receptors: NMUR1 and NMUR2.
+• Its C-terminal region is strongly conserved across species and is important for biological activity.
+
+Evidence check: Shorter NMU forms occur in some other species. Receptor assays and preclinical findings help explain the signaling system, but they do not by themselves establish human treatment safety or effectiveness.
+
+Which peptide-receptor system should we simplify next?
+
+#VantacoreBiolabs #NeuromedinU #PeptideScience #ReceptorBiology #ResearchLiteracy

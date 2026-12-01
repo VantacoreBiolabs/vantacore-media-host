@@ -9478,7 +9478,52 @@
       "published_at": "2026-11-30T20:01:51.000Z",
       "instagram_media_id": "17951534130071685",
       "instagram_permalink": "https://www.instagram.com/p/DgYNzP8DbgP/"
+    },
+    {
+      "id": "276",
+      "date": "2026-11-30",
+      "subject": "Calibration versus verification in measurement quality: establishing the relationship between reference values and instrument indications compared with confirming that specified requirements are fulfilled",
+      "category": "Easy A-vs-B lab-quality concept",
+      "format": "3-slide black/red/chrome carousel with a strong comparison hook, paired definitions, and an evidence-limit slide",
+      "headline": "Calibration vs Verification: Map It. Check It.",
+      "angle": "A beginner-friendly distinction between establishing a usable measurement relationship under stated conditions and using objective evidence plus acceptance criteria to confirm fitness for purpose.",
+      "teaching_points": [
+        "Calibration establishes the relationship between reference values and an instrument's indications under stated conditions.",
+        "A calibration result may include a curve, table, correction, and measurement uncertainty.",
+        "Verification uses objective evidence to confirm that specified requirements or acceptance limits are met.",
+        "Calibration is not automatically an adjustment, and verification does not replace calibration."
+      ],
+      "limitation": "A verification pass applies to the criteria, measurement range, conditions, and time checked. It is not a permanent guarantee against drift, damage, or later change.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Calibration",
+        "#Verification",
+        "#LabQuality",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-11-30-1600-calibration-vs-verification-01.jpg",
+        "posts/2026-11-30-1600-calibration-vs-verification-02.jpg",
+        "posts/2026-11-30-1600-calibration-vs-verification-03.jpg"
+      ],
+      "caption_file": "captions/2026-11-30-1600-calibration-vs-verification.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/87740ccd19a252ed390156ecc0fe69dbcac5dcaa/posts/2026-11-30-1600-calibration-vs-verification-01.jpg",
+      "public_media_urls": [
+        "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/87740ccd19a252ed390156ecc0fe69dbcac5dcaa/posts/2026-11-30-1600-calibration-vs-verification-01.jpg",
+        "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/87740ccd19a252ed390156ecc0fe69dbcac5dcaa/posts/2026-11-30-1600-calibration-vs-verification-02.jpg",
+        "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/87740ccd19a252ed390156ecc0fe69dbcac5dcaa/posts/2026-11-30-1600-calibration-vs-verification-03.jpg"
+      ],
+      "evidence": [
+        "JCGM VIM 3 defines calibration as establishing, under specified conditions, a relationship between reference quantity values with uncertainty and corresponding indications, then using it to obtain a measurement result.",
+        "JCGM VIM 3 defines verification as provision of objective evidence that a given item fulfils specified requirements.",
+        "JCGM notes that calibration should not be confused with adjustment or verification, and that calibration is a prerequisite for verification of specified metrological requirements.",
+        "Eurachem guidance recommends planned calibration and verification based on need, equipment type, previous performance, experience, and risk."
+      ],
+      "published_at": "2026-12-01T00:00:18.000Z",
+      "instagram_media_id": "18079991870460648",
+      "instagram_permalink": "https://www.instagram.com/p/DgYpGMfiN_L/"
     }
   ],
-  "last_updated": "2026-11-30T20:01:51.000Z"
+  "last_updated": "2026-12-01T00:00:18.000Z"
 }

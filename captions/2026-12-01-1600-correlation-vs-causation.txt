@@ -1,0 +1,14 @@
+MOVE TOGETHER ≠ CAUSE EACH OTHER.
+
+Correlation vs causation, in plain English:
+
+• Correlation means two variables change together.
+• Causation means that changing one variable affects the other.
+• Chance, bias, a third variable, or reverse direction can create a convincing association without proving cause.
+• Timing, controls, randomization when appropriate, replication, and the wider evidence can strengthen causal confidence.
+
+Evidence limit: even a strong correlation does not prove causation. Randomized experiments can support stronger causal inference, but they are not always feasible—and study quality still matters.
+
+What research concept should we simplify next?
+
+#VantacoreBiolabs #Correlation #Causation #ResearchLiteracy #EvidenceMatters

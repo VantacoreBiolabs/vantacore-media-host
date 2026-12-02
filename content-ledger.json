@@ -9715,7 +9715,45 @@
       "published_at": "2026-12-02T04:02:21.000Z",
       "instagram_media_id": "18361184929222392",
       "instagram_permalink": "https://www.instagram.com/p/DgbplreCKar/"
+    },
+    {
+      "id": "282",
+      "date": "2026-12-02",
+      "subject": "Analyte versus measurand in analytical measurement: the chemical substance or component of interest compared with the specific quantity or property intended to be measured",
+      "category": "Easy A-vs-B measurement-literacy concept",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, four plain-English facts, and an evidence-limit panel",
+      "headline": "Analyte Is Not the Measurand",
+      "angle": "A beginner-friendly distinction showing that naming a chemical component is not the same as fully specifying the quantity intended to be measured, including its property, matrix, and relevant conditions.",
+      "teaching_points": [
+        "An analyte is the chemical substance or component of interest.",
+        "A measurand is the quantity or property intended to be measured.",
+        "Glucose names an analyte, while glucose concentration in plasma specifies a measurand.",
+        "A clear measurand states the property, component, matrix, and relevant conditions."
+      ],
+      "limitation": "What a measuring system actually responds to can differ from the intended measurand; a measurement model or correction may be needed.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#MeasurementScience",
+        "#AnalyticalChemistry",
+        "#ResearchLiteracy",
+        "#LabQuality"
+      ],
+      "media": [
+        "posts/2026-12-02-0800-analyte-vs-measurand.jpg"
+      ],
+      "caption_file": "captions/2026-12-02-0800-analyte-vs-measurand.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/95f95aee1f90715d7c4755d53ea7ca680e084910/posts/2026-12-02-0800-analyte-vs-measurand.jpg",
+      "evidence": [
+        "JCGM VIM 3 defines measurand as the quantity intended to be measured and states that an analyte or substance name is not itself a quantity.",
+        "JCGM VIM 3 notes that measurand specification requires the kind of quantity, the phenomenon/body/substance carrying it, relevant components, and chemical entities.",
+        "NIST SP 260-136 explains that analyte refers to a chemical entity rather than a quantity and gives detailed measurand specifications using property, target analyte, and matrix.",
+        "NIST Technical Note 1900 explains that a substance can have several properties, so the measurand is the particular property of the analyte intended to be measured."
+      ],
+      "published_at": "2026-12-02T16:04:37.000Z",
+      "instagram_media_id": "18119980625159282",
+      "instagram_permalink": "https://www.instagram.com/p/Dgc8P6eCJsq/"
     }
   ],
-  "last_updated": "2026-12-02T04:02:21.000Z"
+  "last_updated": "2026-12-02T16:04:37.000Z"
 }

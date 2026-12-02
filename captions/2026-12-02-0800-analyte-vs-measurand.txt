@@ -1,0 +1,11 @@
+ANALYTE ≠ MEASURAND.
+
+An analyte is the chemical substance or component of interest. A measurand is the specific quantity or property you intend to measure.
+
+For example, “glucose” names an analyte. “Amount-of-substance concentration of glucose in plasma” specifies a measurand by naming the property, component, and matrix. Relevant conditions may matter too.
+
+Evidence limit: the quantity an instrument actually responds to may differ from the intended measurand, so a measurement model or correction may be needed.
+
+Which lab term should we simplify next? Follow @vantacorebiolabs for clear research education.
+
+#VantacoreBiolabs #MeasurementScience #AnalyticalChemistry #ResearchLiteracy #LabQuality

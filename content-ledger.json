@@ -9753,7 +9753,45 @@
       "published_at": "2026-12-02T16:04:37.000Z",
       "instagram_media_id": "18119980625159282",
       "instagram_permalink": "https://www.instagram.com/p/Dgc8P6eCJsq/"
+    },
+    {
+      "id": "283",
+      "date": "2026-12-02",
+      "subject": "QRFP26 (26RFa): a 26-amino-acid endogenous RFamide peptide processed from a 136-amino-acid precursor and acting at the QRFPR receptor",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, four plain-English facts, and an evidence-limit panel",
+      "headline": "26 Amino Acids. One RF-Amide Signal.",
+      "angle": "A beginner-friendly identity, precursor, motif, and receptor spotlight explaining QRFP26's 26-residue length, RFamide ending, 136-residue precursor, and QRFPR relationship without extending preclinical findings into treatment claims.",
+      "teaching_points": [
+        "QRFP26, also called 26RFa, is an endogenous 26-amino-acid peptide.",
+        "It is processed from a 136-amino-acid prepro-QRFP precursor.",
+        "Its C-terminus contains the Arg-Phe-amide motif characteristic of RFamide peptides.",
+        "QRFP26 activates QRFPR, a G protein-coupled receptor formerly called GPR103."
+      ],
+      "limitation": "Most proposed physiological roles for the QRFP/QRFPR system come from laboratory or animal research; receptor activity does not establish clinical safety or benefit.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#QRFP",
+        "#RFamidePeptide",
+        "#PeptideScience",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-02-1200-qrfp26-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-02-1200-qrfp26-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/a79f99d40a1c2fe0c28b9c9ed936bb806324ca92/posts/2026-12-02-1200-qrfp26-spotlight.jpg",
+      "evidence": [
+        "The IUPHAR/BPS Guide to Pharmacology identifies human QRFP26 (26RFa) as a 26-residue endogenous peptide and agonist of QRFPR, formerly GPR103.",
+        "UniProt lists the reviewed human QRFP precursor as 136 amino acids.",
+        "IUPHAR describes the conserved Arg-Phe-amide C-terminal motif and the 136-amino-acid human preprotein that produces QRFP26 and the longer QRFP43 form.",
+        "The 2017 IUPHAR Review identifies 26RFa/QRFP forms as cognate ligands of the QRFP receptor and notes that humans express one QRFP receptor gene."
+      ],
+      "published_at": "2026-12-02T20:07:12.000Z",
+      "instagram_media_id": "18455633746130819",
+      "instagram_permalink": "https://www.instagram.com/p/DgdYAZTjdKH/"
     }
   ],
-  "last_updated": "2026-12-02T16:04:37.000Z"
+  "last_updated": "2026-12-02T20:07:12.000Z"
 }

@@ -9639,7 +9639,45 @@
       "published_at": "2026-12-01T19:59:44.000Z",
       "instagram_media_id": "18131659804893607",
       "instagram_permalink": "https://www.instagram.com/p/DgayW0Yjn6Z/"
+    },
+    {
+      "id": "280",
+      "date": "2026-12-01",
+      "subject": "Correlation versus causation in research: variables changing together compared with evidence that changing one variable affects another",
+      "category": "Beginner research-literacy concept",
+      "format": "Single-image black/red/chrome educational graphic with a strong hook, paired correlation and causal diagrams, four plain-English facts, and an evidence-limit panel",
+      "headline": "Move Together Does Not Mean Cause Each Other",
+      "angle": "A beginner-friendly visual distinction between detecting an association and justifying a causal inference, centered on confounding, reverse direction, bias, and study design.",
+      "teaching_points": [
+        "Correlation means two variables change together.",
+        "Causation means that changing one variable affects another.",
+        "Chance, bias, a third variable, or reverse direction can create an association without proving cause.",
+        "Timing, controls, randomization when appropriate, replication, and the wider evidence can strengthen causal confidence."
+      ],
+      "limitation": "Even a strong correlation does not prove causation. Randomized experiments can support stronger causal inference, but they are not always feasible and study quality still matters.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Correlation",
+        "#Causation",
+        "#ResearchLiteracy",
+        "#EvidenceMatters"
+      ],
+      "media": [
+        "posts/2026-12-01-1600-correlation-vs-causation.jpg"
+      ],
+      "caption_file": "captions/2026-12-01-1600-correlation-vs-causation.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/c21f9825948253b0204500330e0f53ae02313ab1/posts/2026-12-01-1600-correlation-vs-causation.jpg",
+      "evidence": [
+        "CDC Field Epidemiology guidance states that an observed association may represent causation but may also result from chance, selection bias, information bias, confounding, or other study errors.",
+        "CDC notes that statistical significance does not by itself indicate cause and effect; temporal order, consistency, plausibility, and other evidence require judgment.",
+        "The NCBI Reference Guide on Statistics and Research Methods states that association is not causation and that well-executed randomized experiments generally support more secure causal inferences than observational analyses.",
+        "The NCBI Reference Guide on Epidemiology distinguishes association from causation and emphasizes study design, implementation, bias, consistency, and the wider scientific evidence."
+      ],
+      "published_at": "2026-12-02T00:03:00.000Z",
+      "instagram_media_id": "18133706690477812",
+      "instagram_permalink": "https://www.instagram.com/p/DgbOMy-gpQd/"
     }
   ],
-  "last_updated": "2026-12-01T19:59:44.000Z"
+  "last_updated": "2026-12-02T00:03:00.000Z"
 }

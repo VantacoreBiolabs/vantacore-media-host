@@ -9677,7 +9677,45 @@
       "published_at": "2026-12-02T00:03:00.000Z",
       "instagram_media_id": "18133706690477812",
       "instagram_permalink": "https://www.instagram.com/p/DgbOMy-gpQd/"
+    },
+    {
+      "id": "281",
+      "date": "2026-12-01",
+      "subject": "Obestatin peptide spotlight: a 23-amino-acid peptide produced from the same preproghrelin precursor as ghrelin",
+      "category": "Peptide of the Day",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, four plain-English facts, and an evidence-limit panel",
+      "headline": "Same Precursor. Different Peptide.",
+      "angle": "A beginner-friendly Obestatin spotlight centered on its shared 117-amino-acid preproghrelin precursor with ghrelin and the unresolved GPR39 receptor claim.",
+      "teaching_points": [
+        "Obestatin is a short peptide made from 23 amino acids.",
+        "It is processed from the 117-amino-acid preproghrelin precursor.",
+        "The same precursor also produces ghrelin.",
+        "GPR39 was proposed as its receptor, but multiple follow-up studies did not reproduce direct activation."
+      ],
+      "limitation": "Obestatin's receptor and physiological role remain unsettled; early laboratory findings do not establish clinical benefit.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Obestatin",
+        "#PeptideScience",
+        "#GhrelinResearch",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-01-2000-obestatin-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-01-2000-obestatin-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/a105678b5fcedd23af5bb45adfbc038fcd8906f3/posts/2026-12-01-2000-obestatin-spotlight.jpg",
+      "evidence": [
+        "UniProt identifies human GHRL as a 117-amino-acid ghrelin and obestatin prepropeptide and lists Obestatin as a processed product.",
+        "The IUPHAR/BPS Guide to Pharmacology lists human obestatin as a peptide derived from the GHRL ghrelin and obestatin prepropeptide.",
+        "Lauwers et al. (2006) reported that obestatin did not activate GPR39 across the tested signaling pathways.",
+        "Holst et al. (2007) reported zinc-stimulated GPR39 signaling but no reproducible GPR39 response to obestatin."
+      ],
+      "published_at": "2026-12-02T04:02:21.000Z",
+      "instagram_media_id": "18361184929222392",
+      "instagram_permalink": "https://www.instagram.com/p/DgbplreCKar/"
     }
   ],
-  "last_updated": "2026-12-02T00:03:00.000Z"
+  "last_updated": "2026-12-02T04:02:21.000Z"
 }

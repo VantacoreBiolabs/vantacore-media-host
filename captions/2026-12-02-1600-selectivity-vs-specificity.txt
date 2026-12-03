@@ -1,0 +1,11 @@
+CAN THE METHOD TELL THE TARGET APART?
+
+Selectivity describes how well an analytical procedure determines its target when other substances could interfere. The more effectively the method rejects those interferents, the more selective it is.
+
+IUPAC describes “specific” as the ultimate case of selectivity—where no interference is assumed. Current ICH Q2(R2) guidance often evaluates specificity/selectivity together and recommends evidence such as related materials, impurities, excipients, representative data, or a well-characterized orthogonal procedure.
+
+Evidence limit: terminology varies across fields and guidance documents, so the intended definition should be stated clearly.
+
+Which research term should we simplify next? Follow @vantacorebiolabs for clear science education.
+
+#VantacoreBiolabs #MethodValidation #AnalyticalChemistry #ResearchLiteracy #LabQuality

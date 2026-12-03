@@ -9868,7 +9868,46 @@
       "published_at": "2026-12-03T04:04:49.000Z",
       "instagram_media_id": "17987616222129312",
       "instagram_permalink": "https://www.instagram.com/p/DgeOrUVDNxX/"
+    },
+    {
+      "id": "286",
+      "date": "2026-12-03",
+      "subject": "Reference material versus certified reference material: a material fit for an intended measurement use compared with an RM carrying at least one certified value with uncertainty and metrological traceability",
+      "category": "Easy A-vs-B lab-quality concept",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, paired RM and CRM visuals, four plain-English facts, and an evidence-limit panel",
+      "headline": "RM vs CRM: Reference Materials, Simplified",
+      "angle": "A beginner-friendly distinction between a reference material established as homogeneous, stable, and fit for a stated use and a certified reference material that adds at least one certified property value supported by uncertainty and metrological traceability.",
+      "teaching_points": [
+        "An RM is homogeneous, stable, and fit for a stated measurement use.",
+        "A CRM is an RM with at least one certified property value.",
+        "A certified value includes uncertainty and metrological traceability.",
+        "Both can support quality control; the right choice depends on the purpose."
+      ],
+      "limitation": "Certification applies only to the listed property values, conditions, uncertainty, and validity in the material's documentation; it does not certify every property or make one material ideal for every purpose.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#ReferenceMaterials",
+        "#LabQuality",
+        "#Metrology",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-03-0800-reference-material-vs-certified-reference-material.jpg"
+      ],
+      "caption_file": "captions/2026-12-03-0800-reference-material-vs-certified-reference-material.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/099708c871c12182bfe2d50e7d6f6800ebed9748/posts/2026-12-03-0800-reference-material-vs-certified-reference-material.jpg",
+      "evidence": [
+        "JCGM VIM 5.13 defines a reference material as sufficiently homogeneous and stable for specified properties and established as fit for its intended use.",
+        "JCGM VIM 5.14 defines a certified reference material as an RM accompanied by authoritative documentation providing specified property values with associated uncertainties and traceabilities.",
+        "ISO 33400:2026 defines a CRM as an RM with at least one certified value and defines certified values through metrologically valid procedures, uncertainty statements, and metrological traceability.",
+        "NIST states that its Standard Reference Materials are NIST CRMs and that each delivers at least one certified property value traceable to a recognized higher-order reference system.",
+        "NIST documentation distinguishes certified property values from non-certified information supplied with some materials."
+      ],
+      "published_at": "2026-12-03T16:06:34.000Z",
+      "instagram_media_id": "17957546580336446",
+      "instagram_permalink": "https://www.instagram.com/p/DgfhQ9ijKkr/"
     }
   ],
-  "last_updated": "2026-12-03T04:04:49.000Z"
+  "last_updated": "2026-12-03T16:06:34.000Z"
 }

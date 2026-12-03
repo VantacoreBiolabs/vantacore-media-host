@@ -9907,7 +9907,46 @@
       "published_at": "2026-12-03T16:06:34.000Z",
       "instagram_media_id": "17957546580336446",
       "instagram_permalink": "https://www.instagram.com/p/DgfhQ9ijKkr/"
+    },
+    {
+      "id": "287",
+      "date": "2026-12-03",
+      "subject": "Pancreastatin: a peptide fragment produced when the larger precursor protein chromogranin A is processed",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a simple precursor-to-fragment visual, four plain-English facts, and an evidence-limit panel",
+      "headline": "Pancreastatin: A Peptide Cut From a Larger Protein",
+      "angle": "A beginner-friendly spotlight explaining precursor processing: pancreastatin is derived from chromogranin A, a secretory-vesicle protein that can yield several peptide products.",
+      "teaching_points": [
+        "Pancreastatin is a peptide fragment derived from chromogranin A.",
+        "Chromogranin A is found in secretory vesicles of neurons and endocrine cells.",
+        "The same precursor can also yield peptides such as vasostatin and catestatin.",
+        "The first pancreastatin identified was a 49-amino-acid peptide from porcine pancreas."
+      ],
+      "limitation": "Processed forms, peptide length, and reported findings vary by species, tissue, and experimental model; mechanistic research does not by itself establish clinical use.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Pancreastatin",
+        "#ChromograninA",
+        "#PeptideScience",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-03-1200-pancreastatin-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-03-1200-pancreastatin-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/f6282a822cc65095105b09f70666be4ab210e66c/posts/2026-12-03-1200-pancreastatin-spotlight.jpg",
+      "evidence": [
+        "NCBI Gene: human CHGA encodes chromogranin A, a secretory-vesicle protein and precursor to peptides including pancreastatin and vasostatin (record updated September 13, 2026).",
+        "Reviewed UniProt entry P10645: chromogranin A is processed into multiple peptide chains, including pancreastatin.",
+        "IUPHAR/BPS Guide to Pharmacology: chromogranin A is an endogenous peptide precursor associated with pancreastatin, parastatin, and vasostatin.",
+        "Tatemoto et al., Nature (1986): the first pancreastatin isolated from porcine pancreas was a 49-residue peptide.",
+        "Review literature notes species-dependent sequence and processing differences for pancreastatin."
+      ],
+      "published_at": "2026-12-03T20:05:56.000Z",
+      "instagram_media_id": "18152752486531952",
+      "instagram_permalink": "https://www.instagram.com/p/Dgf8pyQDDRH/"
     }
   ],
-  "last_updated": "2026-12-03T16:06:34.000Z"
+  "last_updated": "2026-12-03T20:05:56.000Z"
 }

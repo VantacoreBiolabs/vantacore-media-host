@@ -1,0 +1,11 @@
+RM VS CRM: WHAT CHANGES WHEN A VALUE IS CERTIFIED?
+
+A reference material (RM) is sufficiently homogeneous and stable for a stated measurement purpose. A certified reference material (CRM) is an RM with at least one certified property value.
+
+That certified value is supported by a metrologically valid procedure and accompanied by an uncertainty statement plus metrological traceability. Both RMs and CRMs can support measurement quality—the correct choice depends on the intended use.
+
+Evidence limit: certification applies only to the values and conditions stated in the material's documentation. It does not certify every property or make one material ideal for every purpose.
+
+Which lab term should we simplify next? Follow @vantacorebiolabs for clear research education.
+
+#VantacoreBiolabs #ReferenceMaterials #LabQuality #Metrology #ResearchLiteracy

@@ -9829,7 +9829,46 @@
       "published_at": "2026-12-03T00:03:49.000Z",
       "instagram_media_id": "18040572425854915",
       "instagram_permalink": "https://www.instagram.com/p/DgdzFn0DHq8/"
+    },
+    {
+      "id": "285",
+      "date": "2026-12-02",
+      "subject": "Urocortin 3 (stresscopin): a 38-amino-acid endogenous CRF-family peptide processed from a 161-amino-acid precursor and selectively activating the CRF2 receptor",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, four plain-English facts, a peptide-to-receptor visual, and an evidence-limit panel",
+      "headline": "Urocortin 3: 38 Amino Acids. One Selective Receptor.",
+      "angle": "A beginner-friendly identity, precursor, family, and receptor spotlight explaining Urocortin 3's 38-residue length, stresscopin synonym, 161-residue precursor, and selective CRF2 receptor relationship without extending signaling findings into treatment claims.",
+      "teaching_points": [
+        "Urocortin 3 is an endogenous peptide made from 38 amino acids.",
+        "It is processed from a larger 161-amino-acid precursor.",
+        "It is also known as stresscopin and belongs to the corticotropin-releasing factor peptide family.",
+        "It selectively activates the CRF2 receptor, a G protein-coupled receptor."
+      ],
+      "limitation": "Receptor and model studies help explain this signaling system, but they do not by themselves establish clinical safety, effectiveness, or a treatment role.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Urocortin3",
+        "#PeptideScience",
+        "#ReceptorBiology",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-02-2000-urocortin-3-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-02-2000-urocortin-3-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/cf931d7193708b057fd23d755024f5505f752e57/posts/2026-12-02-2000-urocortin-3-spotlight.jpg",
+      "evidence": [
+        "The IUPHAR/BPS Guide to Pharmacology lists human Urocortin 3 as an endogenous 38-amino-acid peptide, also called stresscopin, and an agonist of the CRF2 receptor.",
+        "The reviewed human UniProt UCN3 entry Q969E3 identifies a 161-amino-acid precursor.",
+        "NCBI Gene identifies UCN3 as a processed preproprotein and endogenous ligand for corticotropin-releasing factor receptor 2.",
+        "The 2001 discovery paper described a putative 38-amino-acid mature peptide and preferential CRF2 receptor binding and activation.",
+        "IUPHAR receptor-family guidance distinguishes UCN3 and UCN2 as selective CRF2 receptor agonists, unlike CRH and UCN1."
+      ],
+      "published_at": "2026-12-03T04:04:49.000Z",
+      "instagram_media_id": "17987616222129312",
+      "instagram_permalink": "https://www.instagram.com/p/DgeOrUVDNxX/"
     }
   ],
-  "last_updated": "2026-12-03T00:03:49.000Z"
+  "last_updated": "2026-12-03T04:04:49.000Z"
 }

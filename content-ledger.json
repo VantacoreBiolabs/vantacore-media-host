@@ -9791,7 +9791,45 @@
       "published_at": "2026-12-02T20:07:12.000Z",
       "instagram_media_id": "18455633746130819",
       "instagram_permalink": "https://www.instagram.com/p/DgdYAZTjdKH/"
+    },
+    {
+      "id": "284",
+      "date": "2026-12-02",
+      "subject": "Selectivity versus specificity in analytical methods: distinguishing a target result from likely interferents and the idealized no-interference limit",
+      "category": "Easy A-vs-B analytical-quality concept",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, four plain-English facts, a target-versus-interferent visual, and an evidence-limit panel",
+      "headline": "Selectivity vs Specificity: Can the Method Tell Them Apart?",
+      "angle": "A beginner-friendly method-quality comparison centered on whether an analytical procedure can distinguish the target from related materials, impurities, excipients, and other likely interferents.",
+      "teaching_points": [
+        "Selectivity asks how much other substances interfere with the target result.",
+        "A selective method distinguishes the target from likely interferents.",
+        "IUPAC treats specific as the ideal limit where no interference is assumed.",
+        "Challenge studies can use related compounds, impurities, excipients, or another well-characterized method."
+      ],
+      "limitation": "Terminology varies across fields and guidance documents; current ICH Q2(R2) guidance commonly evaluates specificity/selectivity together, so the intended definition should be stated clearly.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#MethodValidation",
+        "#AnalyticalChemistry",
+        "#ResearchLiteracy",
+        "#LabQuality"
+      ],
+      "media": [
+        "posts/2026-12-02-1600-selectivity-vs-specificity.jpg"
+      ],
+      "caption_file": "captions/2026-12-02-1600-selectivity-vs-specificity.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/9952c60fe0a8fcae8640e33990e4f2e1df7f0a1d/posts/2026-12-02-1600-selectivity-vs-specificity.jpg",
+      "evidence": [
+        "IUPAC defines selectivity as the extent to which other substances interfere with the determination of a substance by a given procedure.",
+        "IUPAC describes specific as the ultimate of selective, where no interference is assumed.",
+        "ICH Q2(R2) lists specificity/selectivity among analytical procedure validation performance characteristics and requires procedures to be fit for their intended purpose.",
+        "ICH Q2(R2) examples include positive and negative samples, related materials, impurities, excipients, representative chromatograms or spectra, and a well-characterized orthogonal procedure when needed."
+      ],
+      "published_at": "2026-12-03T00:03:49.000Z",
+      "instagram_media_id": "18040572425854915",
+      "instagram_permalink": "https://www.instagram.com/p/DgdzFn0DHq8/"
     }
   ],
-  "last_updated": "2026-12-02T20:07:12.000Z"
+  "last_updated": "2026-12-03T00:03:49.000Z"
 }

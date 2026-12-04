@@ -1,0 +1,13 @@
+DRYING LOSS ISN'T ALWAYS WATER
+
+Water content and loss on drying can sound interchangeable, but they answer different questions.
+
+Loss on drying measures how much mass leaves a sample under stated drying conditions. That loss can include water plus other volatile substances. Karl Fischer testing uses a chemical reaction with water, so its result is water-specific.
+
+Method choice still matters: sample chemistry, possible interferences, handling, and the intended specification all affect which procedure is appropriate.
+
+Evidence limit: neither method is automatically best for every material. A fit-for-purpose, validated procedure is what makes a result meaningful.
+
+Which lab-quality term should we simplify next? Follow @vantacorebiolabs for clear research education.
+
+#VantacoreBiolabs #KarlFischer #LossOnDrying #LabQuality #ResearchLiteracy

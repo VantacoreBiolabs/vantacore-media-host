@@ -10061,7 +10061,46 @@
       "published_at": "2026-12-04T16:07:26.000Z",
       "instagram_media_id": "18105201146663880",
       "instagram_permalink": "https://www.instagram.com/p/DgiGKlvjEn0/"
+    },
+    {
+      "id": "291",
+      "date": "2026-12-04",
+      "subject": "Adropin: a 76-amino-acid human peptide precursor encoded by the ENHO gene, with residues 34–76 commonly studied as the secreted or bioactive region",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a DNA-to-precursor visual, four plain-English facts, and an evidence-limit panel",
+      "headline": "Adropin: One 76-AA Precursor",
+      "angle": "A beginner-friendly identity and discovery spotlight explaining the ENHO gene, the 76-amino-acid human precursor, the commonly studied 34–76 region, and the peptide's 2008 energy-homeostasis research origin.",
+      "teaching_points": [
+        "ENHO is the human gene associated with adropin.",
+        "The human adropin precursor is 76 amino acids long.",
+        "Research often studies residues 34–76 as the secreted or bioactive region.",
+        "Adropin was first reported in 2008 through research on nutrition and energy homeostasis."
+      ],
+      "limitation": "Most functional findings come from cell and animal studies; a clinical role and definitive receptor mechanism are not established.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Adropin",
+        "#PeptideScience",
+        "#MetabolicResearch",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-04-1200-adropin-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-04-1200-adropin-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/27c2926f8e97f8659939faa3ed727f491b41be66/posts/2026-12-04-1200-adropin-spotlight.jpg",
+      "evidence": [
+        "NCBI Gene identifies human ENHO as the gene for the validated RefSeq adropin precursor NP_940975.2.",
+        "The reviewed human UniProt entry Q6UWT2 lists adropin as a 76-amino-acid protein with evidence at protein level.",
+        "The original 2008 Cell Metabolism report described adropin as an ENHO-encoded factor expressed in liver and brain and investigated nutrition-linked energy-homeostasis findings in mice.",
+        "The original report and subsequent literature commonly study adropin residues 34–76 as a secreted or bioactive region.",
+        "Most functional evidence remains preclinical, and proposed receptor mechanisms and clinical significance are not established."
+      ],
+      "published_at": "2026-12-04T20:02:56.000Z",
+      "instagram_media_id": "17998556265117600",
+      "instagram_permalink": "https://www.instagram.com/p/DgihHVuEQEY/"
     }
   ],
-  "last_updated": "2026-12-04T16:07:26.000Z"
+  "last_updated": "2026-12-04T20:02:56.000Z"
 }

@@ -9984,7 +9984,46 @@
       "published_at": "2026-12-04T00:03:48.000Z",
       "instagram_media_id": "18006408248809657",
       "instagram_permalink": "https://www.instagram.com/p/DggX3yOCKFc/"
+    },
+    {
+      "id": "289",
+      "date": "2026-12-03",
+      "subject": "Prolactin-releasing peptide (PrRP): 31- and 20-amino-acid endogenous forms processed from the 87-amino-acid human PRLH precursor and activating the PrRP receptor formerly called GPR10",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a precursor-to-two-forms receptor visual, four plain-English facts, and an evidence-limit panel",
+      "headline": "PrRP: One Precursor. Two Peptide Lengths.",
+      "angle": "A beginner-friendly identity, precursor-processing, isoform, and receptor spotlight explaining the 87-residue human precursor, PrRP-31 and PrRP-20 forms, and their shared PrRP receptor relationship.",
+      "teaching_points": [
+        "The human PRLH precursor contains 87 amino acids.",
+        "Processing produces two forms: PrRP-31 and PrRP-20.",
+        "PrRP-20 is the shorter version of the 31-residue peptide.",
+        "Both forms activate the same PrRP receptor, formerly called GPR10."
+      ],
+      "limitation": "Receptor, cell, and animal findings map signaling; they do not establish clinical safety, effectiveness, or a treatment role.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#PrRP",
+        "#PeptideScience",
+        "#ReceptorBiology",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-03-2000-prrp-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-03-2000-prrp-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/037c7dc98f13b9d06117c127fa4aa50753bca0c7/posts/2026-12-03-2000-prrp-spotlight.jpg",
+      "evidence": [
+        "NCBI Gene lists human PRLH as a protein-coding gene for the prolactin-releasing peptide precursor and shows the validated human RefSeq record.",
+        "Reviewed UniProt entry P81277 identifies the human PrRP precursor as an 87-amino-acid protein with evidence at protein level.",
+        "IUPHAR/BPS Guide to Pharmacology states that the PRLH precursor generates 31- and 20-amino-acid versions.",
+        "IUPHAR/BPS identifies PrRP-20 and PrRP-31 as endogenous agonists at the PrRP receptor, formerly GPR10.",
+        "The original 1998 Nature report described prolactin-releasing peptide in the brain."
+      ],
+      "published_at": "2026-12-04T04:06:43.000Z",
+      "instagram_media_id": "18041503115893874",
+      "instagram_permalink": "https://www.instagram.com/p/DggzsCejB-G/"
     }
   ],
-  "last_updated": "2026-12-04T00:03:48.000Z"
+  "last_updated": "2026-12-04T04:06:43.000Z"
 }

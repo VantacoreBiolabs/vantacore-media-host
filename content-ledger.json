@@ -9946,7 +9946,45 @@
       "published_at": "2026-12-03T20:05:56.000Z",
       "instagram_media_id": "18152752486531952",
       "instagram_permalink": "https://www.instagram.com/p/Dgf8pyQDDRH/"
+    },
+    {
+      "id": "288",
+      "date": "2026-12-03",
+      "subject": "Water content versus loss on drying: a water-specific measurement compared with total volatile mass lost under defined drying conditions",
+      "category": "Research and analytical-quality literacy",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, paired drying and titration visuals, four plain-English facts, and an evidence-limit panel",
+      "headline": "Drying Loss Isn't Always Water",
+      "angle": "A beginner-friendly distinction between loss on drying, which can include water and other volatile matter, and Karl Fischer testing, which is specific to water.",
+      "teaching_points": [
+        "Loss on drying measures total volatile mass lost under stated conditions.",
+        "That loss can include water plus other volatile substances.",
+        "Karl Fischer testing reacts with water, making the result water-specific.",
+        "The right method depends on the sample, purpose, and specification."
+      ],
+      "limitation": "Neither test is automatically better; interferences, sample handling, and validated conditions matter.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#KarlFischer",
+        "#LossOnDrying",
+        "#LabQuality",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-03-1600-water-content-vs-loss-on-drying.jpg"
+      ],
+      "caption_file": "captions/2026-12-03-1600-water-content-vs-loss-on-drying.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/5426083ad0d4602a7bd7d180c2ed92aadac8db4e/posts/2026-12-03-1600-water-content-vs-loss-on-drying.jpg",
+      "evidence": [
+        "USP General Chapter <731> defines loss on drying as volatile matter of any kind driven off under specified conditions.",
+        "USP General Chapter <921> describes water-determination methods used for materials containing adsorbed water or water of hydration.",
+        "FDA/ICH Q6A states that loss on drying may sometimes be adequate but a water-specific procedure such as Karl Fischer titration is preferred in certain cases.",
+        "USP guidance emphasizes that the method named in an individual monograph depends on the nature of the material."
+      ],
+      "published_at": "2026-12-04T00:03:48.000Z",
+      "instagram_media_id": "18006408248809657",
+      "instagram_permalink": "https://www.instagram.com/p/DggX3yOCKFc/"
     }
   ],
-  "last_updated": "2026-12-03T20:05:56.000Z"
+  "last_updated": "2026-12-04T00:03:48.000Z"
 }

@@ -10216,7 +10216,46 @@
       "published_at": "2026-12-05T15:59:04.000Z",
       "instagram_media_id": "18154137445562519",
       "instagram_permalink": "https://www.instagram.com/p/Dgkp_VAgmOi/"
+    },
+    {
+      "id": "295",
+      "date": "2026-12-05",
+      "subject": "Irisin: a commonly described 112-amino-acid extracellular fragment released from the membrane protein precursor FNDC5",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a membrane-precursor cleavage visual, four plain-English facts, and an evidence-limit panel",
+      "headline": "Irisin: A Signal Released From FNDC5",
+      "angle": "A beginner-friendly identity spotlight explaining that irisin is an extracellular fragment released from the membrane protein precursor FNDC5.",
+      "teaching_points": [
+        "FNDC5 is a membrane protein precursor.",
+        "Irisin is released from its extracellular region.",
+        "The fragment is commonly described as 112 amino acids.",
+        "It was named in 2012 after Iris, the Greek messenger goddess."
+      ],
+      "limitation": "Human measurement methods and estimates of exercise-related changes have been debated. Irisin is not an approved therapy, and many proposed functions remain under study.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Irisin",
+        "#PeptideScience",
+        "#MuscleResearch",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-05-1200-irisin-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-05-1200-irisin-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/ec5f8ffe22a25930c4370ca3f75dcc2c103e03e5/posts/2026-12-05-1200-irisin-spotlight.jpg",
+      "evidence": [
+        "The original 2012 Nature report described irisin as a cleaved and secreted fragment of the membrane protein FNDC5 and named it after Iris, the Greek messenger goddess.",
+        "NCBI Gene identifies human FNDC5 as the fibronectin type III domain containing 5 gene and lists irisin as an associated name.",
+        "An NCBI Bookshelf review describes irisin as a 112-amino-acid extracellular fragment of FNDC5 while noting uncertainty about the cleavage mechanism.",
+        "Primary mass-spectrometry work detected and quantified circulating human irisin, while assay specificity and the magnitude of exercise-related changes remain debated.",
+        "Irisin is not an approved therapy, and many proposed physiological roles remain under study."
+      ],
+      "published_at": "2026-12-05T20:03:28.000Z",
+      "instagram_media_id": "18184499827449173",
+      "instagram_permalink": "https://www.instagram.com/p/DglF-DAkY02/"
     }
   ],
-  "last_updated": "2026-12-05T15:59:04.000Z"
+  "last_updated": "2026-12-05T20:03:28.000Z"
 }

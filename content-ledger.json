@@ -10100,7 +10100,46 @@
       "published_at": "2026-12-04T20:02:56.000Z",
       "instagram_media_id": "17998556265117600",
       "instagram_permalink": "https://www.instagram.com/p/DgihHVuEQEY/"
+    },
+    {
+      "id": "292",
+      "date": "2026-12-04",
+      "subject": "Limit of Blank (LoB): the highest measurement result likely to be observed, with a stated probability, for a blank sample containing no target analyte",
+      "category": "Research and analytical-quality literacy",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a blank-sample instrument visual, four plain-English facts, and an evidence-limit panel",
+      "headline": "A Blank Isn’t Always Zero",
+      "angle": "A beginner-friendly explanation of Limit of Blank, why blank samples can still produce background signal, and how LoB differs from LoD and LoQ.",
+      "teaching_points": [
+        "A blank can still produce background signal.",
+        "LoB is estimated from repeated blank measurements and a stated probability.",
+        "A result above LoB is less likely to be blank noise.",
+        "LoB supports detection-limit work, but it is not the same as LoD or LoQ."
+      ],
+      "limitation": "LoB depends on the method, sample type, study design, and probability used; it does not show that a result can be quantified accurately.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#LimitOfBlank",
+        "#MethodValidation",
+        "#LabQuality",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-04-1600-limit-of-blank-basics.jpg"
+      ],
+      "caption_file": "captions/2026-12-04-1600-limit-of-blank-basics.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/bf0c9f2ca64e42e4f4e55f90fe96085c1961f03b/posts/2026-12-04-1600-limit-of-blank-basics.jpg",
+      "evidence": [
+        "FDA guidance defines the Limit of Blank as the highest measurement result likely to be observed, with a stated probability, for a blank sample containing no target analyte.",
+        "CLSI EP17 provides the framework for evaluating detection capability, including LoB, LoD, and LoQ.",
+        "CLSI harmonized terminology explains that LoB is commonly determined so that blank results are less than or equal to the limit with at least 95% probability.",
+        "Blank samples can still produce background signal; LoB helps distinguish that background from results less likely to be blank noise.",
+        "LoB is method- and study-specific and does not establish quantitative accuracy."
+      ],
+      "published_at": "2026-12-05T00:02:46.000Z",
+      "instagram_media_id": "18360928543168739",
+      "instagram_permalink": "https://www.instagram.com/p/Dgi8kBijJ64/"
     }
   ],
-  "last_updated": "2026-12-04T20:02:56.000Z"
+  "last_updated": "2026-12-05T00:02:46.000Z"
 }

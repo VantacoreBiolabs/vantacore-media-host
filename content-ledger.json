@@ -10178,7 +10178,45 @@
       "published_at": "2026-12-05T04:07:42.000Z",
       "instagram_media_id": "17959013178347235",
       "instagram_permalink": "https://www.instagram.com/p/DgjYlXMCuNt/"
+    },
+    {
+      "id": "294",
+      "date": "2026-12-05",
+      "subject": "Supernatant versus pellet after centrifugation: the liquid fraction remaining above sedimented material compared with the concentrated particles collected at the bottom of the tube",
+      "category": "Easy A-vs-B laboratory concept",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a separated centrifuge-tube visual, four plain-English facts, and an evidence-limit panel",
+      "headline": "Supernatant vs Pellet: Top Liquid, Bottom Solids",
+      "angle": "A beginner-friendly visual distinction between the liquid supernatant and the sedimented pellet produced under selected centrifugation conditions.",
+      "teaching_points": [
+        "Centrifugation separates material by how it sediments.",
+        "The pellet is the concentrated material collected at the bottom of the tube.",
+        "The supernatant is the liquid remaining above the pellet.",
+        "The useful fraction depends on what the experiment is trying to collect."
+      ],
+      "limitation": "Pellets and supernatants are enriched fractions, not automatically pure; centrifugal force, time, rotor geometry, temperature, and sample properties affect separation.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#LabBasics",
+        "#Centrifugation",
+        "#ResearchLiteracy",
+        "#BiotechEducation"
+      ],
+      "media": [
+        "posts/2026-12-05-0800-supernatant-vs-pellet.jpg"
+      ],
+      "caption_file": "captions/2026-12-05-0800-supernatant-vs-pellet.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/517029183a41bde2f1030be91044f429ef5edc74/posts/2026-12-05-0800-supernatant-vs-pellet.jpg",
+      "evidence": [
+        "NCBI Bookshelf describes centrifugation as causing cell components to sediment toward the bottom of a tube and form a pellet while other material remains suspended in the supernatant.",
+        "NLM defines centrifugation as using centrifugal force to separate substances of different densities.",
+        "A peer-reviewed separation study defines the supernatant as the collected top fraction and the pellet as the fraction remaining in the tube.",
+        "Pellet and supernatant fractions are enriched rather than automatically pure; recovery depends on particle size, density, starting position, and centrifugation conditions."
+      ],
+      "published_at": "2026-12-05T15:59:04.000Z",
+      "instagram_media_id": "18154137445562519",
+      "instagram_permalink": "https://www.instagram.com/p/Dgkp_VAgmOi/"
     }
   ],
-  "last_updated": "2026-12-05T04:07:42.000Z"
+  "last_updated": "2026-12-05T15:59:04.000Z"
 }

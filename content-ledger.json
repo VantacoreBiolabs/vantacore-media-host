@@ -10255,7 +10255,46 @@
       "published_at": "2026-12-05T20:03:28.000Z",
       "instagram_media_id": "18184499827449173",
       "instagram_permalink": "https://www.instagram.com/p/DglF-DAkY02/"
+    },
+    {
+      "id": "296",
+      "date": "2026-12-05",
+      "subject": "Photodegradation and light protection: unwanted chemical change caused by light exposure and the role of tested packaging in reducing exposure",
+      "category": "Research and analytical-quality literacy",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a light-exposed sample visual, four plain-English facts, and an evidence-limit panel",
+      "headline": "Light Can Change a Sample",
+      "angle": "A beginner-friendly explanation of photodegradation, the exposure factors that matter, and why protective packaging reduces risk without proving stability.",
+      "teaching_points": [
+        "Light can trigger unwanted chemical change.",
+        "Wavelength, intensity, and exposure time matter.",
+        "A sample may change before the difference is visible.",
+        "Protective packaging reduces exposure, but it does not prove stability."
+      ],
+      "limitation": "Light-protection needs depend on the substance, formulation, container, and intended conditions; appropriate photostability studies are needed to show whether protection is sufficient.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Photostability",
+        "#LabQuality",
+        "#SampleIntegrity",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-05-1600-photodegradation-basics.jpg"
+      ],
+      "caption_file": "captions/2026-12-05-1600-photodegradation-basics.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/6966f05ccedee0bdb3bb1e36c47cd5e899ff8f1f/posts/2026-12-05-1600-photodegradation-basics.jpg",
+      "evidence": [
+        "ICH Q1B states that intrinsic photostability should be evaluated to show whether light exposure causes unacceptable change.",
+        "ICH Q1B treats light testing as part of stress testing and uses exposure to both visible light and near-ultraviolet energy.",
+        "The current ICH Q1 stability guideline uses confirmatory studies to determine whether light-resistant packaging or special labeling is needed.",
+        "USP packaging work evaluates spectral transmission for colored glass containers intended to protect light-sensitive products.",
+        "Protection needs are product- and package-specific; container color alone does not establish stability."
+      ],
+      "published_at": "2026-12-05T23:58:53.000Z",
+      "instagram_media_id": "18062960528802087",
+      "instagram_permalink": "https://www.instagram.com/p/Dglg6aOjFYm/"
     }
   ],
-  "last_updated": "2026-12-05T20:03:28.000Z"
+  "last_updated": "2026-12-05T23:58:53.000Z"
 }

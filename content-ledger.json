@@ -10139,7 +10139,46 @@
       "published_at": "2026-12-05T00:02:46.000Z",
       "instagram_media_id": "18360928543168739",
       "instagram_permalink": "https://www.instagram.com/p/Dgi8kBijJ64/"
+    },
+    {
+      "id": "293",
+      "date": "2026-12-04",
+      "subject": "Asprosin: a 140-amino-acid C-terminal protein hormone released by proteolytic processing of the much larger FBN1-encoded profibrillin-1 precursor",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a large-precursor-to-small-peptide cleavage visual, four plain-English facts, and an evidence-limit panel",
+      "headline": "Asprosin: Cut From a Giant",
+      "angle": "A beginner-friendly identity and precursor spotlight explaining that asprosin is the 140-amino-acid C-terminal product released when the FBN1-encoded profibrillin-1 precursor is processed.",
+      "teaching_points": [
+        "FBN1 makes a large precursor called profibrillin-1.",
+        "Processing produces mature fibrillin-1 plus asprosin.",
+        "Asprosin is the final 140 amino acids of that precursor.",
+        "Early studies connect asprosin with fasting signals, liver glucose release, and appetite regulation."
+      ],
+      "limitation": "Much of the mechanism and treatment research remains preclinical. Asprosin is not an approved therapy, and its roles in human health are still being studied.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Asprosin",
+        "#PeptideScience",
+        "#MetabolicResearch",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-04-2000-asprosin-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-04-2000-asprosin-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/dc2b1d93309837f4689d076d7f67586852de35b6/posts/2026-12-04-2000-asprosin-spotlight.jpg",
+      "evidence": [
+        "NCBI Gene identifies human FBN1 as encoding a preproprotein that is proteolytically processed into the extracellular-matrix component fibrillin-1 and the protein hormone asprosin.",
+        "The original 2016 Cell report identified asprosin as the C-terminal cleavage product of profibrillin and described a 140-amino-acid human asprosin sequence.",
+        "The original study reported white-adipose secretion and investigated fasting-associated hepatic glucose-release signaling in cell, mouse, and human observations.",
+        "A subsequent primary study investigated central appetite signaling in mice and human genetic deficiency.",
+        "Mechanistic and therapeutic-development evidence remains largely preclinical; asprosin is not an approved therapy."
+      ],
+      "published_at": "2026-12-05T04:07:42.000Z",
+      "instagram_media_id": "17959013178347235",
+      "instagram_permalink": "https://www.instagram.com/p/DgjYlXMCuNt/"
     }
   ],
-  "last_updated": "2026-12-05T00:02:46.000Z"
+  "last_updated": "2026-12-05T04:07:42.000Z"
 }

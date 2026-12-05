@@ -1,0 +1,14 @@
+A BLANK ISN'T ALWAYS ZERO.
+
+The Limit of Blank (LoB) is the highest result likely to appear when repeated blank samples—containing no target analyte—are measured.
+
+• A blank can still produce background signal.
+• LoB is estimated from repeated blank measurements and a stated probability.
+• A result above LoB is less likely to be blank noise.
+• LoB supports detection-limit work, but it is not the same as LoD or LoQ.
+
+Evidence note: LoB depends on the method, sample type, study design, and probability used. It does not show that a result can be quantified accurately.
+
+Which lab-quality term should we simplify next?
+
+#VantacoreBiolabs #LimitOfBlank #MethodValidation #LabQuality #ResearchLiteracy

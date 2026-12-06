@@ -10333,7 +10333,46 @@
       "published_at": "2026-12-06T04:05:11.000Z",
       "instagram_media_id": "18123123826989756",
       "instagram_permalink": "https://www.instagram.com/p/Dgl9FvOCOWB/"
+    },
+    {
+      "id": "298",
+      "date": "2026-12-06",
+      "subject": "Binding vs activation: receptor occupancy does not necessarily mean receptor signaling",
+      "category": "Beginner receptor-science concept",
+      "format": "Single-image black/red/chrome comparison graphic with one strong hook, two receptor states, four plain-English facts, and an evidence-limit panel",
+      "headline": "Bound ≠ Switched On",
+      "angle": "A beginner-friendly receptor-science comparison explaining that attachment and functional activation are different measurements.",
+      "teaching_points": [
+        "Binding asks whether a molecule attaches to a receptor.",
+        "Activation asks whether receptor signaling changes.",
+        "Agonists bind and activate a response.",
+        "Antagonists can bind without switching the receptor on."
+      ],
+      "limitation": "Binding alone does not predict the size or direction of a cellular response. Receptor state, assay design, pathway, concentration, and biological context all matter.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#ReceptorScience",
+        "#BindingAssay",
+        "#CellSignaling",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-06-0800-binding-vs-activation.jpg"
+      ],
+      "caption_file": "captions/2026-12-06-0800-binding-vs-activation.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/cc8d859b44ef8405295566e15711abdd81a5b4b4/posts/2026-12-06-0800-binding-vs-activation.jpg",
+      "evidence": [
+        "The IUPHAR/BPS Guide to Pharmacology defines an agonist as a ligand that binds to a receptor and alters receptor state to produce a biological response.",
+        "The IUPHAR/BPS glossary defines an antagonist as a drug that reduces the action of another drug, generally an agonist.",
+        "The Assay Guidance Manual describes a neutral antagonist as occupying a receptor and blocking agonist binding without activating signaling.",
+        "Receptor binding assays measure ligand-receptor interaction, while functional assays measure downstream receptor response.",
+        "Binding and functional results can differ because kinetics, receptor state, pathway, assay design, and biological context affect the observed response."
+      ],
+      "published_at": "2026-12-06T15:59:44.000Z",
+      "instagram_media_id": "18158440477533473",
+      "instagram_permalink": "https://www.instagram.com/p/DgnO3DPDrYc/"
     }
   ],
-  "last_updated": "2026-12-06T04:05:11.000Z"
+  "last_updated": "2026-12-06T15:59:44.000Z"
 }

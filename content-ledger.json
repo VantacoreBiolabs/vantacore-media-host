@@ -10372,7 +10372,46 @@
       "published_at": "2026-12-06T15:59:44.000Z",
       "instagram_media_id": "18158440477533473",
       "instagram_permalink": "https://www.instagram.com/p/DgnO3DPDrYc/"
+    },
+    {
+      "id": "299",
+      "date": "2026-12-06",
+      "subject": "Orexin A (hypocretin-1): a 33-amino-acid endogenous neuropeptide processed from the HCRT precursor and activating both OX1 and OX2 receptors",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a one-peptide-to-two-receptors visual, four plain-English facts, and an evidence-limit panel",
+      "headline": "Orexin A: 33 Amino Acids. Two Receptors.",
+      "angle": "A beginner-friendly identity and receptor spotlight explaining that Orexin A is a 33-amino-acid HCRT-derived neuropeptide, also called hypocretin-1, that activates both orexin receptor types.",
+      "teaching_points": [
+        "Orexin A is a 33-amino-acid neuropeptide.",
+        "It is also called hypocretin-1.",
+        "The HCRT precursor produces orexin A and orexin B.",
+        "Orexin A activates both OX1 and OX2 receptors."
+      ],
+      "limitation": "Orexin signaling is complex and context-dependent. Receptor activity and pathway associations do not, by themselves, establish a treatment effect.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#OrexinA",
+        "#Neuropeptide",
+        "#ReceptorScience",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-06-1200-orexin-a-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-06-1200-orexin-a-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/4c27177bada113faf0f6f17c46c587bb98856cd3/posts/2026-12-06-1200-orexin-a-spotlight.jpg",
+      "evidence": [
+        "NCBI Gene identifies human HCRT as a hypothalamic neuropeptide precursor that produces mature orexin A and orexin B by proteolytic processing.",
+        "The IUPHAR/BPS Guide to Pharmacology lists orexin A, also called hypocretin-1, as a 33-amino-acid endogenous polypeptide.",
+        "IUPHAR/BPS pharmacology data identify orexin A as a full agonist at both the human OX1 and OX2 receptors.",
+        "NCBI describes the orexin system as involved in sleep and arousal, with additional research in feeding, metabolism, and homeostasis.",
+        "Pathway associations and receptor activity are context-dependent and do not alone establish a therapeutic effect."
+      ],
+      "published_at": "2026-12-06T20:04:17.000Z",
+      "instagram_media_id": "17898311583433365",
+      "instagram_permalink": "https://www.instagram.com/p/Dgnq3GNDuM2/"
     }
   ],
-  "last_updated": "2026-12-06T15:59:44.000Z"
+  "last_updated": "2026-12-06T20:04:17.000Z"
 }

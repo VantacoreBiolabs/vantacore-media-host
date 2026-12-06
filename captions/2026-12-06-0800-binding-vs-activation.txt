@@ -1,0 +1,14 @@
+BOUND DOES NOT ALWAYS MEAN SWITCHED ON.
+
+Binding and activation are related—but they are not the same measurement.
+
+• Binding asks whether a molecule attaches to a receptor.
+• Activation asks whether receptor signaling changes.
+• Agonists bind and activate a response.
+• Antagonists can bind without switching the receptor on.
+
+Evidence note: Binding alone does not predict the size or direction of a cellular response. Receptor state, assay design, pathway, concentration, and biological context all matter.
+
+Which receptor-science term should we simplify next?
+
+#VantacoreBiolabs #ReceptorScience #BindingAssay #CellSignaling #ResearchLiteracy

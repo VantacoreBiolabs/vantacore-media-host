@@ -10294,7 +10294,46 @@
       "published_at": "2026-12-05T23:58:53.000Z",
       "instagram_media_id": "18062960528802087",
       "instagram_permalink": "https://www.instagram.com/p/Dglg6aOjFYm/"
+    },
+    {
+      "id": "297",
+      "date": "2026-12-05",
+      "subject": "Substance P: an 11-amino-acid tachykinin neuropeptide processed from the TAC1 precursor and preferentially activating the NK1 receptor",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a short-peptide-to-seven-helix-receptor visual, four plain-English facts, and an evidence-limit panel",
+      "headline": "Substance P: 11 Residues, One Classic Signal",
+      "angle": "A beginner-friendly identity spotlight explaining Substance P as a short TAC1-derived tachykinin and its preference for the NK1 receptor.",
+      "teaching_points": [
+        "Substance P is an 11-amino-acid neuropeptide.",
+        "It is processed from the larger TAC1 precursor.",
+        "TAC1 can produce several related tachykinin peptides.",
+        "Substance P preferentially activates the NK1 receptor."
+      ],
+      "limitation": "Substance P can interact with additional targets, and its signaling varies by tissue and experimental context. This is basic pathway education, not treatment guidance.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#SubstanceP",
+        "#Neuropeptide",
+        "#ReceptorScience",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-05-2000-substance-p-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-05-2000-substance-p-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/aae59d1c39a4d46d072ceaab9a8040c40644c423/posts/2026-12-05-2000-substance-p-spotlight.jpg",
+      "evidence": [
+        "NCBI Gene identifies TAC1 as a reviewed human protein-coding gene that produces Substance P, neurokinin A, neuropeptide K, and neuropeptide gamma.",
+        "PubChem describes Substance P as an 11-amino-acid neuropeptide and provides the sequence RPKPQQFFGLM.",
+        "The IUPHAR/BPS Guide to Pharmacology lists Substance P as an endogenous full agonist at the human NK1 receptor.",
+        "IUPHAR potency data show Substance P is more potent at NK1 than at NK2 or NK3 receptors, supporting the wording preferentially activates rather than exclusively activates.",
+        "Receptor signaling and biological effects vary by tissue, concentration, and experimental context."
+      ],
+      "published_at": "2026-12-06T04:05:11.000Z",
+      "instagram_media_id": "18123123826989756",
+      "instagram_permalink": "https://www.instagram.com/p/Dgl9FvOCOWB/"
     }
   ],
-  "last_updated": "2026-12-05T23:58:53.000Z"
+  "last_updated": "2026-12-06T04:05:11.000Z"
 }

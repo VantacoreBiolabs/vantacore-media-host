@@ -10411,7 +10411,46 @@
       "published_at": "2026-12-06T20:04:17.000Z",
       "instagram_media_id": "17898311583433365",
       "instagram_permalink": "https://www.instagram.com/p/Dgnq3GNDuM2/"
+    },
+    {
+      "id": "300",
+      "date": "2026-12-06",
+      "subject": "Commutability: whether a reference or control material behaves like representative routine samples across specified measurement procedures",
+      "category": "Research and analytical-quality literacy",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a two-method comparison visual, four plain-English facts, and an evidence-limit panel",
+      "headline": "Same Value. Different Behavior?",
+      "angle": "A beginner-friendly explanation that a reference material can carry a known value yet still respond differently from real samples unless commutability is demonstrated.",
+      "teaching_points": [
+        "Commutability asks whether a reference or control material behaves like real samples.",
+        "A known value alone does not guarantee real-sample behavior.",
+        "Processing, stabilizers, and matrix differences can change a method's response.",
+        "Commutable materials help compare results across measurement systems."
+      ],
+      "limitation": "Commutability is not a universal quality stamp. It applies only to the stated material, quantity, sample type, and measurement procedures.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Commutability",
+        "#ReferenceMaterials",
+        "#LabQuality",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-06-1600-commutability-basics.jpg"
+      ],
+      "caption_file": "captions/2026-12-06-1600-commutability-basics.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/cc1cac61c4f103800e78e5de7bc5457597d9ac82/posts/2026-12-06-1600-commutability-basics.jpg",
+      "evidence": [
+        "CLSI defines commutability as agreement between the relationship of results for a reference material across two procedures and the relationship observed for representative routine samples.",
+        "CLSI notes that a commutability statement is restricted to the measurement procedures included in the comparison.",
+        "ISO guidance explains that raw-material selection, processing, stabilizers, composition, and accessibility of the measured species can reduce commutability.",
+        "IFCC recommendations describe commutability as essential for reference materials used in calibration traceability when they are intended to represent clinical samples.",
+        "CDC standardization programs use reference materials designed to be like the samples measured by laboratories so results can be comparable across systems."
+      ],
+      "published_at": "2026-12-07T00:04:27.000Z",
+      "instagram_media_id": "18144810868623567",
+      "instagram_permalink": "https://www.instagram.com/p/DgoGWGejTtq/"
     }
   ],
-  "last_updated": "2026-12-06T20:04:17.000Z"
+  "last_updated": "2026-12-07T00:04:27.000Z"
 }

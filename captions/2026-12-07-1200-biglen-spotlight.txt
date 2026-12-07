@@ -1,0 +1,14 @@
+BIGLEN: 16 AMINO ACIDS WITH A KNOWN RECEPTOR.
+
+This lesser-known neuropeptide is produced when the larger proSAAS precursor is processed.
+
+• BigLEN is 16 amino acids long.
+• It comes from the PCSK1N-encoded proSAAS precursor.
+• BigLEN activates the G protein-coupled receptor GPR171.
+• Its final four residues—LLPP—are sufficient to activate that receptor in experimental systems.
+
+Evidence note: Most functional findings come from cell and mouse studies. BigLEN's physiological roles and clinical relevance in humans remain uncertain.
+
+Which lesser-known peptide should we simplify next?
+
+#VantacoreBiolabs #BigLEN #Neuropeptide #GPR171 #ResearchLiteracy

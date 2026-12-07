@@ -1,0 +1,14 @@
+SAME VALUE. DIFFERENT BEHAVIOR?
+
+Commutability asks whether a reference or control material behaves like real samples when different methods measure it.
+
+• A known value alone does not guarantee real-sample behavior.
+• Processing, stabilizers, and matrix differences can change a method's response.
+• Commutable materials help laboratories compare results across measurement systems.
+• The comparison must include the methods and sample types the material is meant to represent.
+
+Evidence note: Commutability is not a universal quality stamp. It applies only to the stated material, quantity, sample type, and measurement procedures.
+
+Which laboratory term should we simplify next?
+
+#VantacoreBiolabs #Commutability #ReferenceMaterials #LabQuality #ResearchLiteracy

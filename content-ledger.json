@@ -10488,7 +10488,45 @@
       "published_at": "2026-12-07T04:00:41.000Z",
       "instagram_media_id": "18142232512630791",
       "instagram_permalink": "https://www.instagram.com/p/DgohX21iO5V/"
+    },
+    {
+      "id": "302",
+      "date": "2026-12-07",
+      "subject": "Autocrine versus paracrine versus endocrine signaling: the same-cell, nearby-cell, and circulation-mediated ranges of chemical communication",
+      "category": "Beginner cell-signaling concept",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a three-range cell diagram, three plain-English definition cards, and an evidence-limit panel",
+      "headline": "ONE SIGNAL. THREE RANGES.",
+      "angle": "A beginner-friendly comparison explaining that autocrine, paracrine, and endocrine describe how far a chemical message travels and which target cells can receive it.",
+      "teaching_points": [
+        "Autocrine signaling can act on the same cell that released the messenger.",
+        "Paracrine signaling acts on neighboring cells over a local distance.",
+        "Endocrine signaling uses the circulation to reach distant target cells.",
+        "A target cell must express an appropriate receptor to respond."
+      ],
+      "limitation": "These categories describe signaling range rather than a fixed hierarchy. A messenger may act in more than one mode depending on biological context.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#CellSignaling",
+        "#Endocrinology",
+        "#PeptideScience",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-07-0800-cell-signaling-ranges.jpg"
+      ],
+      "caption_file": "captions/2026-12-07-0800-cell-signaling-ranges.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/e6d26c32cd74d119aa585262ab8d0b4cdfc3b01c/posts/2026-12-07-0800-cell-signaling-ranges.jpg",
+      "evidence": [
+        "NCBI Bookshelf defines autocrine signaling as a chemical acting on the same cell that released it.",
+        "NCBI Bookshelf defines paracrine signaling as chemical communication between neighboring cells within a tissue or organ.",
+        "NCBI Bookshelf defines classical endocrine signaling as release into the circulation followed by action at a distant target.",
+        "Cellular receptor references explain that target-cell responses require ligand binding to an appropriate receptor."
+      ],
+      "published_at": "2026-12-07T16:06:02.000Z",
+      "instagram_media_id": "18100100942156555",
+      "instagram_permalink": "https://www.instagram.com/p/Dgp0ZIijBeP/"
     }
   ],
-  "last_updated": "2026-12-07T04:00:41.000Z"
+  "last_updated": "2026-12-07T16:06:02.000Z"
 }

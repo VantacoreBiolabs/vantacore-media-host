@@ -10450,7 +10450,45 @@
       "published_at": "2026-12-07T00:04:27.000Z",
       "instagram_media_id": "18144810868623567",
       "instagram_permalink": "https://www.instagram.com/p/DgoGWGejTtq/"
+    },
+    {
+      "id": "301",
+      "date": "2026-12-06",
+      "subject": "Secretoneurin: a 33-amino-acid neuropeptide produced by processing the SCG2/secretogranin-II precursor",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, four plain-English facts, a granule-and-cleavage visual, and an evidence-limit panel",
+      "headline": "SECRETONEURIN: 33 AMINO ACIDS FROM SCG2",
+      "angle": "A beginner-friendly spotlight explaining that secretoneurin is a small SCG2-derived peptide stored in dense-core secretory granules, while clearly separating established identity and processing facts from still-unresolved receptor biology.",
+      "teaching_points": [
+        "Secretoneurin is a 33-amino-acid neuropeptide.",
+        "It is produced by proteolytic processing of the larger SCG2/secretogranin-II precursor.",
+        "SCG2-family material is associated with dense-core secretory granules and regulated release.",
+        "Research examines secretoneurin signaling in nervous, endocrine, and immune contexts."
+      ],
+      "limitation": "No single receptor is firmly established, and much of the functional evidence remains preclinical and context-dependent.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Secretoneurin",
+        "#Neuropeptide",
+        "#CellSignaling",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-06-2000-secretoneurin-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-06-2000-secretoneurin-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/5d0a8048e8caf0c78e025692bb246c6ca68476e4/posts/2026-12-06-2000-secretoneurin-spotlight.jpg",
+      "evidence": [
+        "NCBI identifies SCG2 as a neuroendocrine secretory protein precursor that is cleaved to produce secretoneurin and locates SCG2 products in dense-core and secretory granules.",
+        "Peer-reviewed literature describes human secretoneurin as a 33-amino-acid peptide produced by endoproteolytic cleavage of secretogranin II.",
+        "A 2020 review covers nervous, endocrine, and immune research contexts and states that a bona fide secretoneurin receptor protein still needs to be identified.",
+        "Published functional findings are dominated by cellular and animal models, so reported actions should not be treated as established human therapeutic effects."
+      ],
+      "published_at": "2026-12-07T04:00:41.000Z",
+      "instagram_media_id": "18142232512630791",
+      "instagram_permalink": "https://www.instagram.com/p/DgohX21iO5V/"
     }
   ],
-  "last_updated": "2026-12-07T00:04:27.000Z"
+  "last_updated": "2026-12-07T04:00:41.000Z"
 }

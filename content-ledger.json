@@ -10526,7 +10526,45 @@
       "published_at": "2026-12-07T16:06:02.000Z",
       "instagram_media_id": "18100100942156555",
       "instagram_permalink": "https://www.instagram.com/p/Dgp0ZIijBeP/"
+    },
+    {
+      "id": "303",
+      "date": "2026-12-07",
+      "subject": "BigLEN: a 16-amino-acid proSAAS-derived neuropeptide that activates the G protein-coupled receptor GPR171",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a 16-node peptide-to-receptor visual, four plain-English facts, and a preclinical evidence-limit panel",
+      "headline": "BIGLEN: 16 AA. ONE KNOWN RECEPTOR.",
+      "angle": "A beginner-friendly spotlight explaining BigLEN's proSAAS origin, 16-residue length, GPR171 receptor relationship, and the functional importance of its C-terminal LLPP sequence without implying established human therapeutic effects.",
+      "teaching_points": [
+        "BigLEN is a 16-amino-acid neuropeptide.",
+        "It is produced by processing the PCSK1N-encoded proSAAS precursor.",
+        "BigLEN activates the G protein-coupled receptor GPR171.",
+        "Its four C-terminal residues, LLPP, are sufficient to activate GPR171 in experimental systems."
+      ],
+      "limitation": "Most functional findings come from cell and mouse studies. BigLEN's physiological roles and clinical relevance in humans remain uncertain.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#BigLEN",
+        "#Neuropeptide",
+        "#GPR171",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-07-1200-biglen-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-07-1200-biglen-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/b94a7f855c44818c882212b58d677b0f64fbd262/posts/2026-12-07-1200-biglen-spotlight.jpg",
+      "evidence": [
+        "NCBI identifies PCSK1N/proSAAS as a proprotein processed into multiple short peptides and lists BigLEN among its aliases.",
+        "A 2013 PNAS study gives the BigLEN sequence as LENSSPQAPARRLLPP, identifies GPR171 as its receptor, and reports that the C-terminal LLPP tetrapeptide is sufficient for receptor activation.",
+        "The original receptor and feeding experiments used cultured cells, mouse hypothalamic tissue, and mouse behavioral models.",
+        "A recent review describes the broader BigLEN-GPR171 field as emerging and highlights substantial remaining research needs."
+      ],
+      "published_at": "2026-12-07T20:05:15.000Z",
+      "instagram_media_id": "18155904088550411",
+      "instagram_permalink": "https://www.instagram.com/p/DgqPxAFDlNs/"
     }
   ],
-  "last_updated": "2026-12-07T16:06:02.000Z"
+  "last_updated": "2026-12-07T20:05:15.000Z"
 }

@@ -1,0 +1,14 @@
+ONE SIGNAL. THREE POSSIBLE RANGES.
+
+Cells can use the same kind of chemical message over very different distances:
+
+• Autocrine: the releasing cell can also receive the signal.
+• Paracrine: the signal acts on nearby cells.
+• Endocrine: the signal enters circulation and reaches distant targets.
+• Only cells with the matching receptor can respond.
+
+Evidence note: These categories describe signaling range, not a fixed hierarchy. One messenger may act in more than one mode depending on the biological context.
+
+Which beginner concept should we simplify next?
+
+#VantacoreBiolabs #CellSignaling #Endocrinology #PeptideScience #ResearchLiteracy

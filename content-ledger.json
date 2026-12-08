@@ -10677,7 +10677,45 @@
       "published_at": "2026-12-08T16:02:19.000Z",
       "instagram_media_id": "17945232075400724",
       "instagram_permalink": "https://www.instagram.com/p/DgsYv5siMip/"
+    },
+    {
+      "id": "307",
+      "date": "2026-12-08",
+      "subject": "Adrenomedullin 2 (ADM2), also called intermedin",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, four plain-English facts, a CLR-plus-three-RAMP receptor visual, and one evidence-limit panel",
+      "headline": "ADM2 / INTERMEDIN: ONE PEPTIDE. THREE RECEPTOR PARTNERS.",
+      "angle": "A beginner-friendly structure-to-signaling spotlight explaining that ADM2/intermedin is a calcitonin/CGRP-family peptide with a widely studied 47-amino-acid form that signals through CLR paired with RAMP1, RAMP2, or RAMP3.",
+      "teaching_points": [
+        "Adrenomedullin 2 is also called intermedin.",
+        "ADM2 belongs to the calcitonin/CGRP peptide family.",
+        "A 47-amino-acid bioactive form is widely studied.",
+        "ADM2/intermedin signals through CLR receptor complexes paired with RAMP1, RAMP2, or RAMP3."
+      ],
+      "limitation": "Much of the foundational mechanism and physiology research used receptor-expressing cells and animal models. Human roles and clinical relevance are still being mapped.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Adrenomedullin2",
+        "#Intermedin",
+        "#PeptideEducation",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-08-1200-adm2-intermedin-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-08-1200-adm2-intermedin-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/5c8c64f319dc5581248fb5487e21b1ef71e846d3/posts/2026-12-08-1200-adm2-intermedin-spotlight.jpg",
+      "evidence": [
+        "NCBI Gene identifies human ADM2 as a protein-coding gene whose product is intermedin and a member of the calcitonin gene-related peptide/calcitonin family.",
+        "Foundational receptor studies identified intermedin as signaling through calcitonin receptor-like receptor complexes with receptor activity-modifying proteins.",
+        "A 47-amino-acid ADM2/intermedin peptide is described in foundational studies, while precursor processing can yield multiple bioactive C-terminal fragments.",
+        "Mechanistic and physiological findings span receptor-expressing cells and animal models, so human biological and clinical interpretation remains limited."
+      ],
+      "published_at": "2026-12-08T20:05:05.000Z",
+      "instagram_media_id": "18113581832252268",
+      "instagram_permalink": "https://www.instagram.com/p/Dgs0irVDNj6/"
     }
   ],
-  "last_updated": "2026-12-08T16:02:19.000Z"
+  "last_updated": "2026-12-08T20:05:05.000Z"
 }

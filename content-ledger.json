@@ -10564,7 +10564,44 @@
       "published_at": "2026-12-07T20:05:15.000Z",
       "instagram_media_id": "18155904088550411",
       "instagram_permalink": "https://www.instagram.com/p/DgqPxAFDlNs/"
+    },
+    {
+      "id": "304",
+      "date": "2026-12-07",
+      "subject": "Proficiency testing: how laboratories compare performance using unknown samples",
+      "category": "Research and analytical-quality literacy",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, four plain-English fact cards, and one evidence-limit panel",
+      "headline": "CAN YOUR LAB MATCH THE TARGET?",
+      "angle": "A beginner-friendly explanation of proficiency testing as an external laboratory performance check using unknown samples, routine workflows, and comparison with assigned targets or peer groups.",
+      "teaching_points": [
+        "A proficiency-testing provider sends a sample with the expected result hidden from the participating laboratory.",
+        "The laboratory should process the sample using its normal testing workflow.",
+        "The reported result is compared with an assigned target or an appropriate peer group.",
+        "Unexpected differences can reveal issues that warrant investigation and corrective action."
+      ],
+      "limitation": "A passing proficiency-testing event is a snapshot. It does not replace method validation, internal quality control, or prove that every method, sample, or future result will be correct.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#ProficiencyTesting",
+        "#LabQuality",
+        "#QualityControl",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-07-1600-proficiency-testing-basics.jpg"
+      ],
+      "caption_file": "captions/2026-12-07-1600-proficiency-testing-basics.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/47e87f1bd732ecec30967fdeb1f1f77deadeb4fc/posts/2026-12-07-1600-proficiency-testing-basics.jpg",
+      "evidence": [
+        "CMS describes proficiency testing as a process used to evaluate laboratory performance and requires PT samples to be tested with the same instruments, methods, and frequency as patient specimens.",
+        "CDC defines proficiency testing as periodic analysis of samples whose results are compared with other laboratories or an assigned value and reported back to the participant.",
+        "CDC laboratory-quality guidance states that proficiency testing is valuable for improvement but should not be the only means of evaluating laboratory quality and will not detect every problem."
+      ],
+      "published_at": "2026-12-08T00:06:51.000Z",
+      "instagram_media_id": "18147309436593495",
+      "instagram_permalink": "https://www.instagram.com/p/DgqraAJCtT-/"
     }
   ],
-  "last_updated": "2026-12-07T20:05:15.000Z"
+  "last_updated": "2026-12-08T00:06:51.000Z"
 }

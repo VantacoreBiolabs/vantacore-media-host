@@ -10639,7 +10639,45 @@
       "published_at": "2026-12-08T04:08:00.000Z",
       "instagram_media_id": "18432384298148861",
       "instagram_permalink": "https://www.instagram.com/p/DgrHAlHDSKr/"
+    },
+    {
+      "id": "306",
+      "date": "2026-12-08",
+      "subject": "Amount versus concentration: total material compared with material per unit volume",
+      "category": "Beginner concept",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a same-particle-count/different-volume visual, four plain-English facts, and one limitation panel",
+      "headline": "SAME AMOUNT. DIFFERENT CONCENTRATION.",
+      "angle": "A beginner-friendly distinction between total material and material per unit volume, showing why the same amount in a larger volume has a lower concentration and why units such as mg and mg/mL answer different questions.",
+      "teaching_points": [
+        "Amount describes the total material present.",
+        "Concentration describes an amount divided by volume.",
+        "If the amount remains unchanged, increasing the volume lowers the concentration.",
+        "Units matter because mg describes an amount while mg/mL describes a concentration."
+      ],
+      "limitation": "Concentration alone does not establish identity, purity, or biological activity. The measurement method and units still matter.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#LabBasics",
+        "#Concentration",
+        "#ChemistryEducation",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-08-0800-amount-vs-concentration.jpg"
+      ],
+      "caption_file": "captions/2026-12-08-0800-amount-vs-concentration.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/351ae93e9564666ba15e23652d2d7521bce0560e/posts/2026-12-08-0800-amount-vs-concentration.jpg",
+      "evidence": [
+        "The IUPAC Gold Book defines amount concentration as the amount of a constituent divided by the volume of the mixture.",
+        "The NIST Guide to the SI expresses amount-of-substance concentration as c(B) = n(B)/V and notes that multiple concentration quantities exist, so the quantity and units should be stated clearly.",
+        "The dilution example follows directly from the concentration definition: if amount remains fixed while volume increases, the amount per unit volume decreases.",
+        "Concentration is a compositional quantity and does not by itself establish chemical identity, purity, or biological function."
+      ],
+      "published_at": "2026-12-08T16:02:19.000Z",
+      "instagram_media_id": "17945232075400724",
+      "instagram_permalink": "https://www.instagram.com/p/DgsYv5siMip/"
     }
   ],
-  "last_updated": "2026-12-08T04:08:00.000Z"
+  "last_updated": "2026-12-08T16:02:19.000Z"
 }

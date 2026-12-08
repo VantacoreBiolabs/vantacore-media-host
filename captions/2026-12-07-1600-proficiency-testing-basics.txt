@@ -1,0 +1,14 @@
+CAN YOUR LAB MATCH THE TARGET?
+
+Proficiency testing is an external check of laboratory performance using samples with expected results hidden from the participant.
+
+• A provider sends an unknown test sample.
+• The lab processes it through its routine workflow.
+• The reported result is compared with an assigned target or peer group.
+• Unexpected differences can point to problems that need investigation.
+
+Evidence note: A passing event is only a snapshot. It does not replace method validation, internal quality control, or proof that every future result will be correct.
+
+Which lab-quality term should we simplify next?
+
+#VantacoreBiolabs #ProficiencyTesting #LabQuality #QualityControl #ResearchLiteracy

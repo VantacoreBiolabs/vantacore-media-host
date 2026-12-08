@@ -10601,7 +10601,45 @@
       "published_at": "2026-12-08T00:06:51.000Z",
       "instagram_media_id": "18147309436593495",
       "instagram_permalink": "https://www.instagram.com/p/DgqraAJCtT-/"
+    },
+    {
+      "id": "305",
+      "date": "2026-12-07",
+      "subject": "Urocortin 2: a 38-amino-acid CRF-family peptide with preference for the CRF type-2 receptor",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a peptide-to-receptor visual, four plain-English facts, and a preclinical evidence-limit panel",
+      "headline": "UROCORTIN 2: 38 AMINO ACIDS. ONE PREFERRED RECEPTOR.",
+      "angle": "A beginner-friendly spotlight explaining Urocortin 2's 38-amino-acid length, CRF-family membership, early CRF-R2 selectivity findings, and distinction from the similarly named urotensin II.",
+      "teaching_points": [
+        "The active Urocortin 2 peptide is 38 amino acids long.",
+        "Urocortin 2 belongs to the corticotropin-releasing factor family of signaling peptides.",
+        "Early receptor studies found strong preference for CRF type-2 with little activity at CRF type-1.",
+        "Urocortin 2 is not urotensin II; the similarly named molecules come from different peptide families."
+      ],
+      "limitation": "Foundational mechanism studies used receptor-expressing cells and animal models. Human biology and clinical relevance remain incompletely mapped.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Urocortin2",
+        "#CRF2Receptor",
+        "#PeptideEducation",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-07-2000-urocortin-2-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-07-2000-urocortin-2-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/8b82585d7cb5d59835ff15e35dafeb3964bb7f8b/posts/2026-12-07-2000-urocortin-2-spotlight.jpg",
+      "evidence": [
+        "The original 2001 PNAS characterization identified Urocortin II as a predicted 38-amino-acid CRF-related peptide with selective binding to CRF-R2 and no appreciable activity at CRF-R1.",
+        "NCBI identifies human UCN2 as a protein-coding gene whose product is an endogenous ligand for CRF type-2 receptors and notes that it has no sequence similarity to urotensin II.",
+        "A 2006 structure-function study reported that the 38-amino-acid human Urocortin 2 peptide is the minimal pharmacophore.",
+        "Foundational functional experiments included receptor-expressing cells and rodent models, so human physiological and clinical interpretation remains limited."
+      ],
+      "published_at": "2026-12-08T04:08:00.000Z",
+      "instagram_media_id": "18432384298148861",
+      "instagram_permalink": "https://www.instagram.com/p/DgrHAlHDSKr/"
     }
   ],
-  "last_updated": "2026-12-08T00:06:51.000Z"
+  "last_updated": "2026-12-08T04:08:00.000Z"
 }

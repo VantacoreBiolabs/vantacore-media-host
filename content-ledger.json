@@ -10755,7 +10755,45 @@
       "published_at": "2026-12-09T00:10:19.000Z",
       "instagram_media_id": "17884454214631225",
       "instagram_permalink": "https://www.instagram.com/p/DgtQmbDCHup/"
+    },
+    {
+      "id": "309",
+      "date": "2026-12-08",
+      "subject": "Cortistatin: a somatostatin-like neuropeptide encoded by the distinct CORT gene",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one comparison hook, three short identity/receptor facts, and one evidence-limit card",
+      "headline": "CORTISTATIN: LOOKS LIKE SOMATOSTATIN. DIFFERENT GENE.",
+      "angle": "A beginner-friendly identity spotlight explaining that cortistatin is structurally similar to somatostatin but encoded by a different gene, processed into multiple mature peptide forms, and capable of binding all five known somatostatin receptor subtypes.",
+      "teaching_points": [
+        "The human CORT gene encodes the cortistatin precursor.",
+        "The precursor can be processed into multiple mature peptide forms, including cortistatin-17.",
+        "Cortistatin is structurally similar to somatostatin but is not the same peptide.",
+        "Cortistatin binds all five known somatostatin receptor subtypes."
+      ],
+      "limitation": "The identity and receptor relationships are well established, but much of the broader physiology research comes from cell and animal studies. Human clinical relevance remains under study.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Cortistatin",
+        "#PeptideEducation",
+        "#Neuropeptides",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-08-2000-cortistatin-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-08-2000-cortistatin-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/6c650673cbd9a66038dd1692416d5670f9464754/posts/2026-12-08-2000-cortistatin-spotlight.jpg",
+      "evidence": [
+        "NCBI Gene identifies human CORT as a protein-coding gene whose preproprotein is processed into multiple mature products including cortistatin-17.",
+        "NCBI describes cortistatin as structurally similar to somatostatin and binding all known somatostatin receptors.",
+        "The original discovery study characterized cortistatin as a somatostatin-like peptide produced from a different gene.",
+        "Foundational human peptide characterization found the predicted 17-amino-acid form bound all human somatostatin receptor subtypes, while many broader physiological experiments used cells or animals."
+      ],
+      "published_at": "2026-12-09T04:04:58.000Z",
+      "instagram_media_id": "17953781595347960",
+      "instagram_permalink": "https://www.instagram.com/p/DgtrcyVivTa/"
     }
   ],
-  "last_updated": "2026-12-09T00:10:19.000Z"
+  "last_updated": "2026-12-09T04:04:58.000Z"
 }

@@ -10831,7 +10831,46 @@
       "published_at": "2026-12-09T16:07:48.000Z",
       "instagram_media_id": "17909911971600962",
       "instagram_permalink": "https://www.instagram.com/p/Dgu-LliDsFa/"
+    },
+    {
+      "id": "311",
+      "date": "2026-12-09",
+      "subject": "Neuromedin B (NMB): a bombesin-family neuropeptide processed from a larger precursor and signaling through NMBR",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong precursor-to-signal hook, three short facts, one evidence-limit card, and a simple engagement question",
+      "headline": "NEUROMEDIN B: FROM PRECURSOR TO SIGNAL.",
+      "angle": "A beginner-friendly identity spotlight explaining that neuromedin B is produced from a larger precursor, processed into NMB-32 and a shorter mature signal, and paired with the seven-pass G-protein-coupled neuromedin-B receptor.",
+      "teaching_points": [
+        "Neuromedin B is a mammalian member of the bombesin-like peptide family.",
+        "The human NMB protein is first made as a 121-amino-acid precursor.",
+        "Processing produces NMB-32 and a shorter mature NMB peptide; the short signal is 10 amino acids long.",
+        "NMB binds neuromedin-B receptor (NMBR), a seven-transmembrane G-protein-coupled receptor."
+      ],
+      "limitation": "The peptide's identity, processing, and receptor relationship are well established. Many broader physiological roles are still mapped largely through tissue, cell, and animal studies.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#NeuromedinB",
+        "#PeptideEducation",
+        "#Neuropeptides",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-09-1200-neuromedin-b-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-09-1200-neuromedin-b-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/8dc229072a08a9eaf7e3657f47051a91b2667891/posts/2026-12-09-1200-neuromedin-b-spotlight.jpg",
+      "evidence": [
+        "NCBI Gene identifies human NMB as a protein-coding gene for a bombesin-like neuropeptide precursor and lists the preproprotein products.",
+        "Reviewed UniProt entry P08949 lists the human protein at 121 amino acids and describes processing into Neuromedin-B-32 and Neuromedin-B.",
+        "Reference literature describes short neuromedin B as a 10-amino-acid peptide and the longer form as 32 amino acids.",
+        "NCBI Gene identifies NMBR as a seven-transmembrane G-protein-coupled receptor that binds neuromedin B.",
+        "Primary receptor-selectivity research describes NMB and GRP as mammalian bombesin peptides whose actions are mediated by the related GPCRs NMBR and GRPR."
+      ],
+      "published_at": "2026-12-09T20:00:15.000Z",
+      "instagram_media_id": "18141493300644549",
+      "instagram_permalink": "https://www.instagram.com/p/DgvYx83jqb2/"
     }
   ],
-  "last_updated": "2026-12-09T16:07:48.000Z"
+  "last_updated": "2026-12-09T20:00:15.000Z"
 }

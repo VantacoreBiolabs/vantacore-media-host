@@ -10715,7 +10715,47 @@
       "published_at": "2026-12-08T20:05:05.000Z",
       "instagram_media_id": "18113581832252268",
       "instagram_permalink": "https://www.instagram.com/p/Dgs0irVDNj6/"
+    },
+    {
+      "id": "308",
+      "date": "2026-12-08",
+      "subject": "Lot-to-lot comparison: checking whether an incoming production lot produces acceptably consistent results",
+      "category": "Research and analytical-quality literacy",
+      "format": "Three-slide black/red/chrome carousel with a hook slide, a four-part comparison checklist, and a dedicated evidence-limit slide",
+      "headline": "LOT-TO-LOT CHECKS: NEW LOT. CHECK THE BRIDGE.",
+      "angle": "A beginner-friendly explanation that a new production lot should be compared with the current lot using the same procedure, representative samples, and predefined acceptance criteria rather than assuming a matching label guarantees identical behavior.",
+      "teaching_points": [
+        "A lot identifies one production batch.",
+        "Compare the current and incoming lots using the same measurement procedure.",
+        "Use representative samples that span the result range that matters.",
+        "Define the acceptable difference before testing and investigate meaningful shifts."
+      ],
+      "limitation": "A passing comparison applies only to the samples, procedure, and conditions tested. It does not prove identical behavior for every sample, condition, or future run.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#QualityControl",
+        "#LotToLot",
+        "#LabEducation",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-08-1600-lot-to-lot-01.jpg",
+        "posts/2026-12-08-1600-lot-to-lot-02.jpg",
+        "posts/2026-12-08-1600-lot-to-lot-03.jpg"
+      ],
+      "caption_file": "captions/2026-12-08-1600-lot-to-lot-comparison.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/525409580e7532dcad6c8e9581e7f129f35bf1cf/posts/2026-12-08-1600-lot-to-lot-01.jpg",
+      "evidence": [
+        "CLSI EP26 provides a laboratory protocol for evaluating a new reagent lot against the current lot with patient samples to detect clinically important result changes.",
+        "CLSI EP26 emphasizes predefined critical differences and site-specific protocol design because no single fixed protocol is appropriate for every measurement procedure.",
+        "The CLSI implementation guide describes the goal as ensuring that new reagent lots produce results consistent with previous lots.",
+        "The screen is limited to the samples, procedure, acceptance criteria, and conditions used, so it does not establish universal or future equivalence."
+      ],
+      "published_at": "2026-12-09T00:10:19.000Z",
+      "instagram_media_id": "17884454214631225",
+      "instagram_permalink": "https://www.instagram.com/p/DgtQmbDCHup/"
     }
   ],
-  "last_updated": "2026-12-08T20:05:05.000Z"
+  "last_updated": "2026-12-09T00:10:19.000Z"
 }

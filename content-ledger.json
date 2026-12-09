@@ -10793,7 +10793,45 @@
       "published_at": "2026-12-09T04:04:58.000Z",
       "instagram_media_id": "17953781595347960",
       "instagram_permalink": "https://www.instagram.com/p/DgtrcyVivTa/"
+    },
+    {
+      "id": "310",
+      "date": "2026-12-09",
+      "subject": "Mass-to-charge ratio (m/z): why charge changes where the same molecule appears in a mass spectrum",
+      "category": "Beginner analytical concept",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, three short facts, one evidence-limit card, and a simple engagement question",
+      "headline": "MASS ISN'T THE WHOLE STORY. MEET m/z.",
+      "angle": "A beginner-friendly explanation that a mass spectrum separates ions by mass-to-charge ratio rather than mass alone, so the same molecule can appear at different positions when its charge state changes.",
+      "teaching_points": [
+        "Mass spectrometers separate ions by mass-to-charge ratio, written m/z.",
+        "m reflects the ion's mass value, while z is its charge number.",
+        "More charge moves the same molecule to a lower m/z.",
+        "One molecule can produce multiple charge-state peaks."
+      ],
+      "limitation": "An m/z value alone does not prove chemical identity. Isotope pattern, fragmentation, retention behavior, and comparison with reference evidence can add confidence.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#MassSpectrometry",
+        "#LabEducation",
+        "#AnalyticalChemistry",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-09-0800-mass-to-charge-ratio.jpg"
+      ],
+      "caption_file": "captions/2026-12-09-0800-mass-to-charge-ratio.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/762321616cf4ca3b951a63c7459ed04d47323702/posts/2026-12-09-0800-mass-to-charge-ratio.jpg",
+      "evidence": [
+        "The IUPAC Gold Book defines m/z as the ratio of an ion's mass to the unified atomic mass constant and its charge number.",
+        "NIST notes that mass spectrometers measure mass-to-charge ratio rather than ion mass directly; for a singly charged ion, m/z effectively corresponds to the ion's mass value.",
+        "Because z is in the denominator, increasing charge lowers the observed m/z for the same molecular species.",
+        "An m/z peak by itself is not uniquely identifying; orthogonal evidence such as isotope pattern, fragmentation, retention behavior, and reference comparisons can strengthen an assignment."
+      ],
+      "published_at": "2026-12-09T16:07:48.000Z",
+      "instagram_media_id": "17909911971600962",
+      "instagram_permalink": "https://www.instagram.com/p/Dgu-LliDsFa/"
     }
   ],
-  "last_updated": "2026-12-09T04:04:58.000Z"
+  "last_updated": "2026-12-09T16:07:48.000Z"
 }

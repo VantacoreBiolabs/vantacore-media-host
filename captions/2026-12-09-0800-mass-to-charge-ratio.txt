@@ -1,0 +1,14 @@
+MASS ISN'T THE WHOLE STORY. MEET m/z.
+
+A mass spectrum does not separate ions by mass alone. It separates them by mass-to-charge ratio, written m/z.
+
+• m reflects the ion's mass value.
+• z is the ion's charge number.
+• More charge moves the same molecule to a lower m/z.
+• One molecule can appear as multiple peaks when it forms different charge states.
+
+Evidence note: An m/z value alone does not prove chemical identity. Isotope pattern, fragmentation, retention behavior, and comparison with references can add confidence.
+
+Which mass-spec term should we decode next?
+
+#VantacoreBiolabs #MassSpectrometry #LabEducation #AnalyticalChemistry #ResearchLiteracy

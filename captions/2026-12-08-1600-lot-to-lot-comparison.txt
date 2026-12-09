@@ -1,0 +1,14 @@
+LOT-TO-LOT CHECKS: NEW LOT. CHECK THE BRIDGE.
+
+A lot identifies one production batch. When a new lot arrives, the useful question is whether it produces acceptably consistent results—not whether the label looks the same.
+
+• Compare the current and incoming lots with the same measurement procedure.
+• Use representative samples that cover the result range that matters.
+• Define the acceptable difference before testing.
+• Investigate a meaningful shift instead of assuming it is harmless.
+
+Evidence note: A passing comparison applies only to the samples, procedure, and conditions tested. It does not prove identical behavior for every sample or future run.
+
+Which research-quality check should we explain next?
+
+#VantacoreBiolabs #QualityControl #LotToLot #LabEducation #ResearchLiteracy

@@ -10870,7 +10870,47 @@
       "published_at": "2026-12-09T20:00:15.000Z",
       "instagram_media_id": "18141493300644549",
       "instagram_permalink": "https://www.instagram.com/p/DgvYx83jqb2/"
+    },
+    {
+      "id": "312",
+      "date": "2026-12-09",
+      "subject": "Certificate of Analysis versus Safety Data Sheet: batch test results compared with hazard and safe-handling information",
+      "category": "Easy A-vs-B research and quality literacy comparison",
+      "format": "Single-image black/red/chrome split comparison with one strong hook, three short distinction cards, one evidence-limit card, and a simple engagement question",
+      "headline": "COA VS SDS: SAME CHEMICAL. DIFFERENT QUESTIONS.",
+      "angle": "A beginner-friendly distinction between a batch-specific Certificate of Analysis and a standardized Safety Data Sheet, emphasizing that one reports tests, limits, and results while the other communicates hazards, handling, storage, first aid, and exposure controls.",
+      "teaching_points": [
+        "A Certificate of Analysis follows a specific batch or lot.",
+        "A COA lists tests performed, acceptance limits, and the results obtained.",
+        "A Safety Data Sheet communicates hazards, first aid, handling, storage, and exposure controls.",
+        "Under OSHA hazard communication, an SDS uses a standardized 16-section format.",
+        "A COA and SDS serve different purposes and one cannot replace the other."
+      ],
+      "limitation": "Neither a COA nor an SDS alone proves complete product quality or fitness for a particular use. The reader should check the document's scope, issuer, and matching product or batch details.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#CertificateOfAnalysis",
+        "#SafetyDataSheet",
+        "#LabQuality",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-09-1600-coa-vs-sds.jpg"
+      ],
+      "caption_file": "captions/2026-12-09-1600-coa-vs-sds.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/a23285fd0827c1b56910292e8cba31d11bea982d/posts/2026-12-09-1600-coa-vs-sds.jpg",
+      "evidence": [
+        "FDA ICH Q7 says an authentic certificate of analysis should identify the batch and list each test performed, the acceptance limits, and numerical results where applicable.",
+        "FDA notes that an API manufacturer's COA should include the material name, grade where applicable, batch or lot number, release date, tests, limits, and results.",
+        "OSHA's Hazard Communication Standard requires SDSs for hazardous chemicals and specifies a standardized 16-section structure.",
+        "OSHA Appendix D identifies SDS sections covering hazards, composition, first aid, firefighting, accidental release, handling and storage, exposure controls, physical and chemical properties, stability, toxicology, and other information.",
+        "ICH Q7 also cautions that a supplier's COA may not necessarily align with the user's own specifications."
+      ],
+      "published_at": "2026-12-10T00:08:26.000Z",
+      "instagram_media_id": "18352085191282190",
+      "instagram_permalink": "https://www.instagram.com/p/Dgv1LLAAipg/"
     }
   ],
-  "last_updated": "2026-12-09T20:00:15.000Z"
+  "last_updated": "2026-12-10T00:08:26.000Z"
 }

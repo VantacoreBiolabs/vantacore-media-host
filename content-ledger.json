@@ -10910,7 +10910,46 @@
       "published_at": "2026-12-10T00:08:26.000Z",
       "instagram_media_id": "18352085191282190",
       "instagram_permalink": "https://www.instagram.com/p/Dgv1LLAAipg/"
+    },
+    {
+      "id": "313",
+      "date": "2026-12-09",
+      "subject": "Neuropeptide W (NPW): one 165-amino-acid precursor processed into NPW-23 and NPW-30",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, three short facts, one evidence-limit card, and a simple engagement question",
+      "headline": "NEUROPEPTIDE W: ONE PRECURSOR. TWO SIGNAL LENGTHS.",
+      "angle": "A beginner-friendly identity spotlight explaining that human neuropeptide W begins as a 165-amino-acid preproprotein, is processed into NPW-23 and NPW-30, and that the shorter form matches the first 23 residues of the longer form while both activate related neuropeptide B/W receptors.",
+      "teaching_points": [
+        "The human NPW precursor is 165 amino acids long.",
+        "Processing produces two mature forms called NPW-23 and NPW-30.",
+        "NPW-23 matches the first 23 residues of NPW-30.",
+        "Both peptide forms activate related neuropeptide B/W receptors."
+      ],
+      "limitation": "The peptide forms and receptor activation are well established. Many broader roles in feeding, stress, pain, and neuroendocrine signaling still rely heavily on cell and animal studies, so human relevance should not be overstated.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#NeuropeptideW",
+        "#PeptideEducation",
+        "#Neuropeptides",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-09-2000-neuropeptide-w-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-09-2000-neuropeptide-w-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/257053eeda3c582dc9f9bc341fd4d825472f35a5/posts/2026-12-09-2000-neuropeptide-w-spotlight.jpg",
+      "evidence": [
+        "NCBI Gene identifies human NPW as a protein-coding gene whose preproprotein is processed into neuropeptide W-23 and neuropeptide W-30.",
+        "Reviewed UniProt entry Q9GZQ6 lists the human NPW precursor at 165 amino acids and annotates the two processed peptide products.",
+        "The primary discovery paper reports NPW-23 and NPW-30 as endogenous ligands and shows that NPW-23 is identical to the N-terminal 23 residues of NPW-30.",
+        "IUPHAR/BPS classifies the related neuropeptide B/W receptors as NPBWR1 and NPBWR2.",
+        "Broader physiological interpretations are based substantially on cell and animal studies and should not be treated as established human clinical benefit."
+      ],
+      "published_at": "2026-12-10T04:00:49.000Z",
+      "instagram_media_id": "18002206322994514",
+      "instagram_permalink": "https://www.instagram.com/p/DgwPxOqAt9a/"
     }
   ],
-  "last_updated": "2026-12-10T00:08:26.000Z"
+  "last_updated": "2026-12-10T04:00:49.000Z"
 }

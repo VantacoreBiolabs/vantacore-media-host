@@ -1,0 +1,14 @@
+WHY CAN A CELL SIGNAL FADE WHILE THE LIGAND IS STILL THERE?
+
+Receptor desensitization is a built-in way cells can turn down a response during ongoing or repeated stimulation.
+
+• An activated GPCR can be phosphorylated by receptor-regulating kinases.
+• That change can recruit β-arrestin and reduce coupling to G proteins.
+• β-arrestin can also help move some receptors from the cell surface into the cell.
+• Internalized receptors may recycle and regain responsiveness—or follow a different trafficking route.
+
+Evidence note: This is a common GPCR control pattern, not one universal timer. The steps, speed, and outcome vary by receptor, ligand, and cell type, and some receptors use additional mechanisms.
+
+Which signaling term should we simplify next?
+
+#VantacoreBiolabs #GPCR #CellSignaling #PeptideEducation #ResearchLiteracy

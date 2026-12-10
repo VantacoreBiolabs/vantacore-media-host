@@ -10987,7 +10987,46 @@
       "published_at": "2026-12-10T16:07:58.000Z",
       "instagram_media_id": "18503575531105399",
       "instagram_permalink": "https://www.instagram.com/p/Dgxi_lPjHwA/"
+    },
+    {
+      "id": "315",
+      "date": "2026-12-10",
+      "subject": "TIP39 (tuberoinfundibular peptide of 39 residues): a 39-amino-acid PTH2-derived neuropeptide and potent endogenous activator of PTH2R",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong named-by-length hook, three short facts, one evidence-limit card, and a simple engagement question",
+      "headline": "TIP39: THE NAME IS THE LENGTH.",
+      "angle": "A beginner-friendly identity spotlight explaining that human TIP39 begins as a 100-amino-acid precursor, is processed into a mature 39-residue neuropeptide, and acts as a potent endogenous activator of the class-B G-protein-coupled receptor PTH2R.",
+      "teaching_points": [
+        "Human TIP39 begins as a 100-amino-acid precursor protein.",
+        "Proteolytic processing releases the mature 39-amino-acid peptide.",
+        "The peptide is encoded by the PTH2 gene and shares sequence similarity with the parathyroid-hormone family.",
+        "TIP39 is a potent endogenous activator of PTH2R, a class-B G-protein-coupled receptor."
+      ],
+      "limitation": "TIP39 identity and PTH2R activation are well established. Many proposed neural and endocrine roles still come mainly from cell and animal studies, so human effects should not be overstated.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#TIP39",
+        "#PeptideEducation",
+        "#Neuropeptides",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-10-1200-tip39-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-10-1200-tip39-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/bb02a6e966256964437729513bd9b357d541cd51/posts/2026-12-10-1200-tip39-spotlight.jpg",
+      "evidence": [
+        "NCBI Gene identifies human PTH2 as the protein-coding gene for the TIP39 precursor and describes proteolytic processing to a biologically active neuropeptide.",
+        "Reviewed UniProt entry Q96A98 lists the human TIP39 precursor at 100 amino acids and confirms the recommended name tuberoinfundibular peptide of 39 residues.",
+        "Hansen et al. characterized a 30-amino-acid signal peptide, precursor-related segment, dibasic processing site, and mature 39-amino-acid TIP39 sequence (PMID 12098667).",
+        "IUPHAR/BPS classifies PTH2R as a class-B GPCR activated potently by the precursor-derived 39-amino-acid peptide TIP39.",
+        "Broader physiological interpretations remain substantially based on experimental model systems rather than established human clinical outcomes."
+      ],
+      "published_at": "2026-12-10T20:03:07.000Z",
+      "instagram_media_id": "17868284499694169",
+      "instagram_permalink": "https://www.instagram.com/p/Dgx958rkft5/"
     }
   ],
-  "last_updated": "2026-12-10T16:07:58.000Z"
+  "last_updated": "2026-12-10T20:03:07.000Z"
 }

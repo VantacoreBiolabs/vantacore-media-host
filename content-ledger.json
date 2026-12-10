@@ -10949,7 +10949,45 @@
       "published_at": "2026-12-10T04:00:49.000Z",
       "instagram_media_id": "18002206322994514",
       "instagram_permalink": "https://www.instagram.com/p/DgwPxOqAt9a/"
+    },
+    {
+      "id": "314",
+      "date": "2026-12-10",
+      "subject": "GPCR receptor desensitization: how phosphorylation, beta-arrestin recruitment, internalization, and recycling can tune down a signal",
+      "category": "Beginner peptide-signaling concept",
+      "format": "Single-image black/red/chrome three-step educational graphic with one strong hook, three short facts, one evidence-limit card, and a simple engagement question",
+      "headline": "WHY SIGNALS CAN FADE: THE LIGAND CAN STAY. THE RESPONSE CAN SHRINK.",
+      "angle": "A beginner-friendly explanation that an activated G-protein-coupled receptor can become less responsive during ongoing stimulation through receptor phosphorylation, beta-arrestin recruitment, reduced G-protein coupling, and receptor trafficking away from the cell surface.",
+      "teaching_points": [
+        "Receptor desensitization means a receptor can answer less strongly during ongoing or repeated stimulation.",
+        "Activated GPCRs can be phosphorylated by receptor-regulating kinases.",
+        "Phosphorylation can recruit beta-arrestin, reduce G-protein coupling, and help internalize some receptors.",
+        "Internalized receptors may recycle and regain responsiveness or follow other trafficking routes."
+      ],
+      "limitation": "This is a common GPCR control pattern rather than one universal timer. The steps, speed, and outcome vary by receptor, ligand, and cell type, and some receptors use additional mechanisms.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#GPCR",
+        "#CellSignaling",
+        "#PeptideEducation",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-10-0800-receptor-desensitization.jpg"
+      ],
+      "caption_file": "captions/2026-12-10-0800-receptor-desensitization.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/9350b825c0002839889ef9e6c456ad31369d1438/posts/2026-12-10-0800-receptor-desensitization.jpg",
+      "evidence": [
+        "Ferguson et al. showed that beta-arrestins contribute to GPCR desensitization by uncoupling signaling and play an integral role in agonist-promoted receptor internalization (PMID 8553074).",
+        "Oakley et al. demonstrated that beta-arrestin association with specific phosphorylated receptor-tail motifs can shape receptor dephosphorylation, recycling, and resensitization rates (PMID 10542263).",
+        "Zhang et al. found distinct dynamin- and beta-arrestin-dependent internalization behavior among GPCRs, supporting receptor-specific trafficking rather than a universal pathway (PMID 8702465).",
+        "Zhang et al. showed phosphorylation-dependent and phosphorylation-independent beta-arrestin contributions to delta-opioid receptor internalization, illustrating that additional mechanisms can exist (PMID 16181421)."
+      ],
+      "published_at": "2026-12-10T16:07:58.000Z",
+      "instagram_media_id": "18503575531105399",
+      "instagram_permalink": "https://www.instagram.com/p/Dgxi_lPjHwA/"
     }
   ],
-  "last_updated": "2026-12-10T04:00:49.000Z"
+  "last_updated": "2026-12-10T16:07:58.000Z"
 }

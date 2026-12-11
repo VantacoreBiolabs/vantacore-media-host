@@ -1,0 +1,14 @@
+GALP: 60 RESIDUES WITH A GALANIN-LIKE CORE.
+
+Galanin-like peptide (GALP) is a distinct endogenous neuropeptide—not simply a longer copy of galanin.
+
+• Human GALP begins as a 116-amino-acid precursor protein.
+• Processing releases a mature 60-amino-acid peptide.
+• GALP residues 9–21 match galanin residues 1–13.
+• GALP can engage the three galanin-receptor subtypes in experimental systems.
+
+Evidence note: GALP identity and its shared galanin-like sequence are well established. Receptor preference varies across assays and species, and many proposed metabolic and reproductive roles still rely heavily on cell and animal studies.
+
+Which peptide family should we map next?
+
+#VantacoreBiolabs #GALP #PeptideEducation #Neuropeptides #ResearchLiteracy

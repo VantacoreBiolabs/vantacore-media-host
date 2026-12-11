@@ -1,0 +1,14 @@
+NPFF: 8 RESIDUES, TWO RECEPTORS.
+
+Neuropeptide FF (NPFF) is a tiny endogenous signal from the RFamide peptide family.
+
+• Human NPFF begins as a 113-amino-acid precursor protein.
+• That precursor is processed into NPFF plus the related peptides NPSF and NPAF.
+• Mature NPFF is the eight-residue sequence FLFQPQRF-amide.
+• NPFF acts within a two-receptor GPCR family: NPFFR1 and NPFFR2.
+
+Evidence note: NPFF identity, sequence and receptor-family activity are established. Related RFamide peptides can overlap these receptors, and many proposed physiological roles still rely heavily on cell and animal research.
+
+Which short peptide should we map next?
+
+#VantacoreBiolabs #NPFF #PeptideEducation #Neuropeptides #ResearchLiteracy

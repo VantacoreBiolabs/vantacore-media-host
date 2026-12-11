@@ -11104,7 +11104,53 @@
       "published_at": "2026-12-11T04:07:09.000Z",
       "instagram_media_id": "17895853098617361",
       "instagram_permalink": "https://www.instagram.com/p/Dgy1Sbggmqg/"
+    },
+    {
+      "id": "318",
+      "date": "2026-12-11",
+      "subject": "Full agonist versus partial agonist: two receptor activators distinguished by the maximum response they produce in a specific experimental system",
+      "category": "Easy A-vs-B beginner pharmacology comparison",
+      "format": "Three-slide black/red/chrome carousel with one strong hook, four short plain-English facts, one evidence-limit slide, and a simple engagement question",
+      "headline": "SAME RECEPTOR. DIFFERENT CEILING.",
+      "angle": "A beginner-friendly comparison showing that both full and partial agonists activate receptors, while their defining difference is the response ceiling measured in a particular receptor, tissue, pathway, and assay—not simply binding or potency.",
+      "teaching_points": [
+        "Both full and partial agonists bind and activate a receptor.",
+        "In a given system, a full agonist can reach the assay's maximum response.",
+        "A partial agonist plateaus at a lower maximum even at high receptor occupancy.",
+        "Partial agonism describes efficacy and does not automatically mean lower potency."
+      ],
+      "limitation": "Full-versus-partial classification is context-dependent. Receptor density, coupling efficiency, pathway readout, tissue, species, and assay design can change the apparent response ceiling, so a ligand may look full in one system and partial in another.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#ReceptorPharmacology",
+        "#FullAgonist",
+        "#PartialAgonist",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-11-0800-full-vs-partial-agonist-1.jpg",
+        "posts/2026-12-11-0800-full-vs-partial-agonist-2.jpg",
+        "posts/2026-12-11-0800-full-vs-partial-agonist-3.jpg"
+      ],
+      "caption_file": "captions/2026-12-11-0800-full-vs-partial-agonist.txt",
+      "status": "published",
+      "public_media_urls": [
+        "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/cfa86a778fe09192fe413b0d28449b0ca2d8f520/posts/2026-12-11-0800-full-vs-partial-agonist-1.jpg",
+        "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/cfa86a778fe09192fe413b0d28449b0ca2d8f520/posts/2026-12-11-0800-full-vs-partial-agonist-2.jpg",
+        "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/cfa86a778fe09192fe413b0d28449b0ca2d8f520/posts/2026-12-11-0800-full-vs-partial-agonist-3.jpg"
+      ],
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/cfa86a778fe09192fe413b0d28449b0ca2d8f520/posts/2026-12-11-0800-full-vs-partial-agonist-1.jpg",
+      "evidence": [
+        "IUPHAR pharmacology education defines partial agonists as receptor activators that cannot produce a maximal signaling effect equivalent to a full agonist even when available receptors are occupied.",
+        "A pharmacology primer defines a full agonist by matching the maximal response capability of the assay and a partial agonist by a lower maximal response.",
+        "Guide to Pharmacology terminology specifies that partial agonism is determined in a given tissue under specific conditions relative to another agonist acting through the same receptors.",
+        "Guide to Pharmacology notes that receptor expression and assay readout can change whether a ligand appears full or partial.",
+        "Potency and efficacy are separate concepts, so a lower efficacy ceiling does not by itself establish lower potency."
+      ],
+      "published_at": "2026-12-11T16:07:31.000Z",
+      "instagram_media_id": "18437095462199890",
+      "instagram_permalink": "https://www.instagram.com/p/Dg0HvUKjibd/"
     }
   ],
-  "last_updated": "2026-12-11T04:07:09.000Z"
+  "last_updated": "2026-12-11T16:07:31.000Z"
 }

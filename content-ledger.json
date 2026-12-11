@@ -11065,7 +11065,46 @@
       "published_at": "2026-12-11T00:03:29.000Z",
       "instagram_media_id": "18133286198483189",
       "instagram_permalink": "https://www.instagram.com/p/DgyZaaojAce/"
+    },
+    {
+      "id": "317",
+      "date": "2026-12-10",
+      "subject": "Galanin-like peptide (GALP): 116-amino-acid precursor, mature 60-residue peptide, shared galanin-like core, and galanin receptor family activity",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a precursor-to-peptide illustration, three short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "GALP: 60 RESIDUES. ONE GALANIN-LIKE CORE.",
+      "angle": "A beginner-friendly individual peptide spotlight explaining that GALP is a distinct 60-residue neuropeptide released from a 116-amino-acid human precursor, with residues 9–21 identical to galanin residues 1–13 and activity across the galanin receptor family in experimental systems.",
+      "teaching_points": [
+        "Human GALP begins as a 116-amino-acid precursor protein.",
+        "Processing releases a mature 60-amino-acid peptide.",
+        "GALP residues 9–21 match galanin residues 1–13.",
+        "GALP can engage GALR1, GALR2, and GALR3 in experimental systems."
+      ],
+      "limitation": "GALP identity and its shared galanin-like sequence are well established, but receptor preference varies across assays and species. Many proposed metabolic and reproductive roles still rely heavily on cell and animal studies.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#GALP",
+        "#PeptideEducation",
+        "#Neuropeptides",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-10-2000-galp-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-10-2000-galp-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/d342b6fd9c05bc455f8c1894b9b66bbbc84c3566/posts/2026-12-10-2000-galp-spotlight.jpg",
+      "evidence": [
+        "The reviewed human GALP entry describes a 116-amino-acid preproprotein.",
+        "The original isolation paper identified mature GALP as a 60-amino-acid peptide.",
+        "GALP residues 9–21 are identical to galanin residues 1–13.",
+        "Experimental pharmacology shows activity at galanin receptor subtypes, with apparent preference dependent on assay and species.",
+        "Broader proposed metabolic and reproductive functions remain substantially preclinical."
+      ],
+      "published_at": "2026-12-11T04:07:09.000Z",
+      "instagram_media_id": "17895853098617361",
+      "instagram_permalink": "https://www.instagram.com/p/Dgy1Sbggmqg/"
     }
   ],
-  "last_updated": "2026-12-11T00:03:29.000Z"
+  "last_updated": "2026-12-11T04:07:09.000Z"
 }

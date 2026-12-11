@@ -1,0 +1,14 @@
+FULL AGONIST VS PARTIAL AGONIST: SAME RECEPTOR, DIFFERENT CEILING.
+
+Both can activate a receptor—but they do not necessarily produce the same maximum response.
+
+• Both bind and turn receptor signaling on.
+• In a given system, a full agonist can reach the assay's maximum response.
+• A partial agonist plateaus at a lower maximum, even at high receptor occupancy.
+• “Partial” describes efficacy, not potency; a partial agonist is not automatically less potent.
+
+Evidence note: full-versus-partial classification is context-dependent. Receptor density, coupling efficiency, pathway readout, tissue, species and assay design can change the apparent response ceiling. A ligand may look full in one system and partial in another.
+
+Which A-vs-B should we decode next?
+
+#VantacoreBiolabs #ReceptorPharmacology #FullAgonist #PartialAgonist #ResearchLiteracy

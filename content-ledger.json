@@ -11026,7 +11026,46 @@
       "published_at": "2026-12-10T20:03:07.000Z",
       "instagram_media_id": "17868284499694169",
       "instagram_permalink": "https://www.instagram.com/p/Dgx958rkft5/"
+    },
+    {
+      "id": "316",
+      "date": "2026-12-10",
+      "subject": "Measurement uncertainty: why a complete measurement result includes a best estimate plus information about the plausible spread of values",
+      "category": "Research and quality literacy",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a central value-plus-range visual, three short facts, one evidence-limit card, and a simple engagement question",
+      "headline": "ONE NUMBER ISN'T THE WHOLE RESULT.",
+      "angle": "A beginner-friendly explanation that measurement uncertainty is part of a measurement result and characterizes the dispersion of values reasonably attributable to the measurand, drawing on repeat data and other information such as calibration, references, and measurement models.",
+      "teaching_points": [
+        "The reported value is the best estimate produced by the measurement process.",
+        "Measurement uncertainty characterizes the spread of values reasonably attributable to what was measured.",
+        "Uncertainty may combine statistical evidence from repeated observations with information from calibration, reference standards, experience, and measurement models.",
+        "It may be expressed as a standard uncertainty or as an interval with a stated coverage probability or confidence level."
+      ],
+      "limitation": "Measurement uncertainty does not automatically remove bias, correct a poor method, or prove that a result is fit for a particular decision. The uncertainty definition, units, and coverage statement matter.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#MeasurementUncertainty",
+        "#LabQuality",
+        "#Metrology",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-10-1600-measurement-uncertainty.jpg"
+      ],
+      "caption_file": "captions/2026-12-10-1600-measurement-uncertainty.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/4c1cad9d1527efb65171393b6d8523ee54dc2631/posts/2026-12-10-1600-measurement-uncertainty.jpg",
+      "evidence": [
+        "The JCGM VIM defines measurement uncertainty as a non-negative parameter characterizing the dispersion of quantity values attributed to a measurand, based on the information used.",
+        "The JCGM VIM notes that a measurement result is generally expressed as a measured quantity value together with measurement uncertainty.",
+        "NIST explains that uncertainty components may be evaluated statistically from repeated observations or from other information such as experience, calibration, and reference standards.",
+        "NIST distinguishes standard uncertainty from expanded uncertainty and notes that an expanded uncertainty defines an interval with an associated coverage statement.",
+        "Uncertainty quantifies incomplete knowledge; it does not by itself demonstrate absence of bias or fitness for a particular use."
+      ],
+      "published_at": "2026-12-11T00:03:29.000Z",
+      "instagram_media_id": "18133286198483189",
+      "instagram_permalink": "https://www.instagram.com/p/DgyZaaojAce/"
     }
   ],
-  "last_updated": "2026-12-10T20:03:07.000Z"
+  "last_updated": "2026-12-11T00:03:29.000Z"
 }

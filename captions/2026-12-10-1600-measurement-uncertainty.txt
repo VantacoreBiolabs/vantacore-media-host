@@ -1,0 +1,14 @@
+ONE NUMBER ISN'T THE WHOLE MEASUREMENT RESULT.
+
+Measurement uncertainty describes how well the value being measured is known—not whether someone simply made a mistake.
+
+• The reported number is the best estimate from the measurement process.
+• Uncertainty describes the spread of values reasonably attributable to what was measured.
+• It can combine repeat measurements with information from calibration, reference standards, and measurement models.
+• It may be reported as a standard uncertainty or as an interval with a stated coverage level.
+
+Evidence note: Uncertainty does not automatically remove bias, correct a poor method, or prove a result is fit for a particular decision. The uncertainty definition, units, and coverage statement matter.
+
+Which lab term should we simplify next?
+
+#VantacoreBiolabs #MeasurementUncertainty #LabQuality #Metrology #ResearchLiteracy

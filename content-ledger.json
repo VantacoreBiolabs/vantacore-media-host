@@ -11150,7 +11150,46 @@
       "published_at": "2026-12-11T16:07:31.000Z",
       "instagram_media_id": "18437095462199890",
       "instagram_permalink": "https://www.instagram.com/p/Dg0HvUKjibd/"
+    },
+    {
+      "id": "319",
+      "date": "2026-12-11",
+      "subject": "Neuropeptide FF (NPFF): an eight-residue amidated RFamide peptide processed from a 113-amino-acid human precursor and acting within the NPFFR1/NPFFR2 receptor family",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a precursor-to-three-peptides illustration, three short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "NPFF: 8 RESIDUES. TWO RECEPTORS.",
+      "angle": "A beginner-friendly individual peptide spotlight showing that mature NPFF is a tiny eight-residue amidated signal produced from a larger precursor that also yields related RFamide peptides, with activity in a two-receptor GPCR family.",
+      "teaching_points": [
+        "Human NPFF begins as a 113-amino-acid precursor protein.",
+        "The precursor is processed into NPFF plus the related peptides NPSF and NPAF.",
+        "Mature NPFF is the amidated eight-residue sequence FLFQPQRF-amide.",
+        "The NPFF receptor family contains the related GPCRs NPFFR1 and NPFFR2."
+      ],
+      "limitation": "NPFF identity, sequence, and receptor-family activity are established, but related RFamide peptides overlap these receptors. Many proposed physiological roles still rely heavily on cell and animal research.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#NPFF",
+        "#PeptideEducation",
+        "#Neuropeptides",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-11-1200-npff-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-11-1200-npff-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/da82869495d6d46924e8c9fe409883f3a6dbc803/posts/2026-12-11-1200-npff-spotlight.jpg",
+      "evidence": [
+        "The reviewed human NPFF UniProt entry describes a 113-amino-acid precursor with evidence at protein level.",
+        "The human NPFF precursor is processed into neuropeptide SF, neuropeptide FF, and neuropeptide AF.",
+        "IUPHAR identifies NPFF as the amidated eight-residue sequence FLFQPQRFamide.",
+        "IUPHAR describes a two-subtype NPFF receptor family containing NPFFR1 and NPFFR2.",
+        "Related RFamide peptides can engage the same receptor family, so receptor selectivity and physiological interpretation require assay context."
+      ],
+      "published_at": "2026-12-11T20:08:25.000Z",
+      "instagram_media_id": "17908715589606164",
+      "instagram_permalink": "https://www.instagram.com/p/Dg0jToyFpab/"
     }
   ],
-  "last_updated": "2026-12-11T16:07:31.000Z"
+  "last_updated": "2026-12-11T20:08:25.000Z"
 }

@@ -11189,7 +11189,53 @@
       "published_at": "2026-12-11T20:08:25.000Z",
       "instagram_media_id": "17908715589606164",
       "instagram_permalink": "https://www.instagram.com/p/Dg0jToyFpab/"
+    },
+    {
+      "id": "320",
+      "date": "2026-12-11",
+      "subject": "Control charts: time-ordered process data, a center line, upper and lower control limits, investigation signals, and the difference between control limits and specification limits",
+      "category": "Research and quality literacy",
+      "format": "Three-slide black/red/chrome carousel with one strong hook, four short plain-English facts, one evidence-limit slide, and a simple engagement question",
+      "headline": "ONE POINT CAN BE A SIGNAL. NOT A VERDICT.",
+      "angle": "A beginner-friendly quality-literacy explainer showing how control charts distinguish routine process variation from points or patterns worth investigating, while clarifying that control limits describe process behavior and are not the same as specification limits.",
+      "teaching_points": [
+        "Control charts plot process results in time order.",
+        "The center line represents the process's typical level or mean.",
+        "Upper and lower control limits estimate expected process variation.",
+        "Points or non-random patterns beyond the limits can trigger an investigation."
+      ],
+      "limitation": "A control-chart signal does not identify the cause or automatically prove a result is unacceptable. Control limits describe process behavior; specification limits define acceptance requirements.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#ControlCharts",
+        "#LabQuality",
+        "#ProcessControl",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-11-1600-control-chart-1.jpg",
+        "posts/2026-12-11-1600-control-chart-2.jpg",
+        "posts/2026-12-11-1600-control-chart-3.jpg"
+      ],
+      "caption_file": "captions/2026-12-11-1600-control-chart.txt",
+      "status": "published",
+      "public_media_urls": [
+        "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/db439e5b7898c0ba93d2c625c5b8dd1c08bb78f9/posts/2026-12-11-1600-control-chart-1.jpg",
+        "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/db439e5b7898c0ba93d2c625c5b8dd1c08bb78f9/posts/2026-12-11-1600-control-chart-2.jpg",
+        "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/db439e5b7898c0ba93d2c625c5b8dd1c08bb78f9/posts/2026-12-11-1600-control-chart-3.jpg"
+      ],
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/db439e5b7898c0ba93d2c625c5b8dd1c08bb78f9/posts/2026-12-11-1600-control-chart-1.jpg",
+      "evidence": [
+        "NIST describes control charts as time-ordered data with a center line and upper and lower control limits.",
+        "NIST notes that three-sigma control limits are common while recognizing that the limits depend on the chart and process assumptions.",
+        "ASQ explains that points or non-random patterns can signal special-cause variation and prompt investigation.",
+        "NIST distinguishes control limits, which describe observed process behavior, from specification limits, which define product or result requirements.",
+        "A signal alone does not identify the cause or prove that a result is unacceptable."
+      ],
+      "published_at": "2026-12-12T00:05:29.000Z",
+      "instagram_media_id": "18042375884888318",
+      "instagram_permalink": "https://www.instagram.com/p/Dg0-br2CH61/"
     }
   ],
-  "last_updated": "2026-12-11T20:08:25.000Z"
+  "last_updated": "2026-12-12T00:05:29.000Z"
 }

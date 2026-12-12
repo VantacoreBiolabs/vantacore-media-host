@@ -11274,7 +11274,46 @@
       "published_at": "2026-12-12T04:07:35.000Z",
       "instagram_media_id": "17916940473585527",
       "instagram_permalink": "https://www.instagram.com/p/Dg1aIxwiK6f/"
+    },
+    {
+      "id": "322",
+      "date": "2026-12-12",
+      "subject": "Selectivity versus specificity: relative target preference compared with the stronger claim of exclusivity",
+      "category": "Easy A-vs-B beginner pharmacology comparison",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, two plain-English definitions, three short facts, one terminology limitation, and a simple engagement question",
+      "headline": "SELECTIVE ≠ SPECIFIC. PREFERENCE ISN’T EXCLUSIVITY.",
+      "angle": "A beginner-friendly pharmacology comparison explaining that selectivity is a relative, condition-dependent preference for one target over alternatives, while specificity implies exclusivity and is therefore a stronger claim.",
+      "teaching_points": [
+        "Selectivity compares relative preference across targets.",
+        "Specificity implies one target only and is a stronger claim.",
+        "A selective ligand may still engage other targets.",
+        "Apparent selectivity can change with concentration, species, tissue, pathway, and assay."
+      ],
+      "limitation": "Selectivity and specificity are used differently across pharmacology and analytical fields. Interpretation should rely on quantitative affinity or response data and defined assay conditions rather than the label alone.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#PharmacologyBasics",
+        "#LigandSelectivity",
+        "#ReceptorScience",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-12-0800-selective-vs-specific.jpg"
+      ],
+      "caption_file": "captions/2026-12-12-0800-selective-vs-specific.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/d55c566b38bf3996ffd44ff1ab4ac20c2615fd62/posts/2026-12-12-0800-selective-vs-specific.jpg",
+      "evidence": [
+        "IUPHAR pharmacology education states that receptor selectivity is relative and does not equate with specificity.",
+        "A pharmacology core-concepts consensus defines drug selectivity as a concentration-dependent preference for one target over others.",
+        "The same consensus notes that selectivity generally decreases as concentration increases.",
+        "FDA bioanalytical guidance defines selectivity and specificity in assay-specific terms focused on distinguishing an analyte from matrix components and other expected substances.",
+        "Current ICH/FDA analytical guidance permits the combined term specificity/selectivity and emphasizes demonstration through absence of interference or an orthogonal procedure."
+      ],
+      "published_at": "2026-12-12T15:59:48.000Z",
+      "instagram_media_id": "18135470857834882",
+      "instagram_permalink": "https://www.instagram.com/p/Dg2rpxXgATQ/"
     }
   ],
-  "last_updated": "2026-12-12T04:07:35.000Z"
+  "last_updated": "2026-12-12T15:59:48.000Z"
 }

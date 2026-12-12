@@ -11235,7 +11235,46 @@
       "published_at": "2026-12-12T00:05:29.000Z",
       "instagram_media_id": "18042375884888318",
       "instagram_permalink": "https://www.instagram.com/p/Dg0-br2CH61/"
+    },
+    {
+      "id": "321",
+      "date": "2026-12-11",
+      "subject": "Endomorphin-2: a four-amino-acid amidated peptide with potent μ-opioid-receptor agonist activity and an unresolved endogenous precursor",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a four-unit peptide illustration, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "ENDOMORPHIN-2: FOUR AMINO ACIDS. ONE BIG QUESTION.",
+      "angle": "A beginner-friendly individual peptide spotlight explaining endomorphin-2's four-residue amidated sequence and μ-opioid-receptor agonist pharmacology while foregrounding the unresolved question of how, or whether, mammals naturally synthesize it.",
+      "teaching_points": [
+        "Endomorphin-2 is a tetrapeptide containing four amino acids.",
+        "Its sequence is Tyr–Pro–Phe–Phe–NH₂.",
+        "The C-terminus is amidated.",
+        "In experimental systems, it acts as a potent and selective μ-opioid-receptor agonist."
+      ],
+      "limitation": "No gene, precursor protein, or established natural synthesis pathway for endomorphin-2 has been identified, so its status as an endogenous mammalian ligand remains tentative.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Endomorphin2",
+        "#PeptideEducation",
+        "#OpioidReceptors",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-11-2000-endomorphin-2-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-11-2000-endomorphin-2-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/1795ff29b45f802f26d394c4f9d4a5d90a90ffdc/posts/2026-12-11-2000-endomorphin-2-spotlight.jpg",
+      "evidence": [
+        "The original isolation report described endomorphin-2 as Tyr–Pro–Phe–Phe–NH₂ and identified potent, selective μ-opioid-receptor activity.",
+        "IUPHAR lists endomorphin-2 as a μ-receptor agonist and records its amidated tetrapeptide structure.",
+        "Human brain isolation work reported endomorphin-2-like material, supporting but not resolving its proposed endogenous role.",
+        "A proteome-wide precursor search found no human protein meeting accepted cleavage and amidation criteria for an endomorphin precursor.",
+        "IUPHAR receptor-nomenclature guidance therefore treats endomorphin endogenous-ligand status as tentative."
+      ],
+      "published_at": "2026-12-12T04:07:35.000Z",
+      "instagram_media_id": "17916940473585527",
+      "instagram_permalink": "https://www.instagram.com/p/Dg1aIxwiK6f/"
     }
   ],
-  "last_updated": "2026-12-12T00:05:29.000Z"
+  "last_updated": "2026-12-12T04:07:35.000Z"
 }

@@ -11313,7 +11313,46 @@
       "published_at": "2026-12-12T15:59:48.000Z",
       "instagram_media_id": "18135470857834882",
       "instagram_permalink": "https://www.instagram.com/p/Dg2rpxXgATQ/"
+    },
+    {
+      "id": "323",
+      "date": "2026-12-12",
+      "subject": "ELABELA/Toddler: a 54-amino-acid APELA precursor processed into shorter peptides that activate the apelin receptor",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a precursor-processing map, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "ELABELA: A 54-AA PRECURSOR. A 32-AA SIGNAL.",
+      "angle": "A beginner-friendly individual peptide spotlight showing that the human APELA gene encodes a 54-amino-acid precursor that can yield ELA-32, ELA-21, and ELA-11, peptide forms that activate the apelin receptor despite little sequence similarity to apelin.",
+      "teaching_points": [
+        "Human APELA encodes a 54-amino-acid precursor.",
+        "Processing can produce shorter forms including ELA-32, ELA-21, and ELA-11.",
+        "These peptide forms activate the apelin receptor in experimental systems.",
+        "ELABELA has little sequence similarity to apelin even though both engage the same receptor."
+      ],
+      "limitation": "Foundational developmental evidence came largely from zebrafish and other preclinical models. Which ELABELA forms predominate in humans and their full physiological roles remain under study.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#ELABELA",
+        "#PeptideEducation",
+        "#ApelinReceptor",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-12-1200-elabela-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-12-1200-elabela-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/2d0cbdbd9dc7235b677ce6a97e5efefe196b1fe5/posts/2026-12-12-1200-elabela-spotlight.jpg",
+      "evidence": [
+        "UniProt records a 54-amino-acid human APELA protein with evidence at transcript level.",
+        "IUPHAR lists Elabela/Toddler-32 as an endogenous human peptide linked to the APELA precursor.",
+        "The original discovery study described a conserved 32-amino-acid hormone and identified the apelin receptor as its cognate GPCR in zebrafish experiments.",
+        "IUPHAR pharmacology review identifies ELABELA/Toddler as a second endogenous ligand of the apelin receptor and describes shorter 32-, 21-, and 11-residue forms.",
+        "Human receptor and tissue studies support apelin-receptor activity, but physiological processing and dominant human forms remain incompletely resolved."
+      ],
+      "published_at": "2026-12-12T19:59:12.000Z",
+      "instagram_media_id": "18084073703394332",
+      "instagram_permalink": "https://www.instagram.com/p/Dg3HC-XkSuW/"
     }
   ],
-  "last_updated": "2026-12-12T15:59:48.000Z"
+  "last_updated": "2026-12-12T19:59:12.000Z"
 }

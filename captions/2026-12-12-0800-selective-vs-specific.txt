@@ -1,0 +1,14 @@
+SELECTIVE DOESN’T MEAN EXCLUSIVE.
+
+In pharmacology, “selective” and “specific” are not interchangeable.
+
+• Selectivity means a ligand prefers one target over alternatives.
+• Specificity implies one target only — a much stronger claim.
+• A selective ligand may still interact with other targets.
+• Apparent selectivity can change with concentration, species, tissue, pathway, and assay.
+
+Evidence note: these terms are used differently across fields. The safest comparison uses actual affinity or response data measured under defined conditions, not the label alone.
+
+Which pharmacology term should we simplify next?
+
+#VantacoreBiolabs #PharmacologyBasics #LigandSelectivity #ReceptorScience #ResearchLiteracy

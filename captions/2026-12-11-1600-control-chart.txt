@@ -1,0 +1,14 @@
+CONTROL CHARTS: ONE POINT CAN BE A SIGNAL—NOT A VERDICT.
+
+A control chart helps you see whether a process is behaving consistently over time.
+
+• Results are plotted in time order.
+• The center line shows the process's typical level or mean.
+• Upper and lower control limits estimate expected process variation.
+• Points or patterns beyond those limits can trigger an investigation.
+
+Evidence note: a control-chart signal does not identify the cause or automatically prove a result is unacceptable. Control limits describe process behavior; specification limits define acceptance requirements. They answer different questions.
+
+Which lab-quality concept should we decode next?
+
+#VantacoreBiolabs #ControlCharts #LabQuality #ProcessControl #ResearchLiteracy

@@ -11466,7 +11466,44 @@
       "published_at": "2026-12-13T15:59:33.000Z",
       "instagram_media_id": "18507412867105314",
       "instagram_permalink": "https://www.instagram.com/p/Dg5Qamijih_/"
+    },
+    {
+      "id": "327",
+      "date": "2026-12-13",
+      "subject": "PTD-DBM: an engineered cell-penetrating competitor peptide designed to disrupt the CXXC5–Dishevelled protein interaction",
+      "category": "Individual research-compound spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a central peptide-wedge visual, three short facts, one preclinical-evidence limitation strip, and a simple engagement question",
+      "headline": "PTD-DBM: A PEPTIDE WEDGE FOR A PROTEIN PAIR.",
+      "angle": "A beginner-friendly compound spotlight explaining that PTD-DBM combines a protein-transduction segment, flexible linker and Dishevelled-binding motif to compete with CXXC5 for Dishevelled in experimental systems.",
+      "teaching_points": [
+        "PTD-DBM is an engineered research peptide rather than a naturally occurring hormone.",
+        "Its protein-transduction segment is designed to help the construct enter cells.",
+        "A flexible linker connects the cell-entry segment to a Dishevelled-binding motif.",
+        "The binding motif competes with CXXC5 for interaction with Dishevelled, changing Wnt/β-catenin signaling in experimental models."
+      ],
+      "limitation": "Published evidence is preclinical and comes from cell systems, mouse studies and ex-vivo models; it does not establish human clinical efficacy or safety.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#PTDDBM",
+        "#PeptideResearch",
+        "#CellSignaling",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-13-1200-ptd-dbm-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-13-1200-ptd-dbm-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/6737650e7e253d4ecdedb93f8ec595cf53208463/posts/2026-12-13-1200-ptd-dbm-spotlight.jpg",
+      "evidence": [
+        "The 2015 Journal of Experimental Medicine study describes PTD-DBM as a synthetic construct containing a protein-transduction domain, linker and Dishevelled-binding motif, and reports disruption of the CXXC5–Dishevelled interaction in human dermal fibroblast and mouse wound models.",
+        "The 2017 Journal of Investigative Dermatology study reports that a CXXC5–Dishevelled competitor peptide altered Wnt/β-catenin signaling and produced hair-regrowth and wound-induced hair-neogenesis findings in preclinical models.",
+        "Later mouse and ex-vivo research remains preclinical; these findings do not establish human clinical efficacy or safety."
+      ],
+      "published_at": "2026-12-13T20:01:27.000Z",
+      "instagram_media_id": "18157730545558896",
+      "instagram_permalink": "https://www.instagram.com/p/Dg5sGOukaJh/"
     }
   ],
-  "last_updated": "2026-12-13T15:59:33.000Z"
+  "last_updated": "2026-12-13T20:01:27.000Z"
 }

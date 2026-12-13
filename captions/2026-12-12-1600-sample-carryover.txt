@@ -1,0 +1,16 @@
+THE NEXT SAMPLE SHOULDN'T REMEMBER THE LAST.
+
+Sample carryover happens when a small amount of analyte from one sample remains in the instrument and changes the signal from the next sample.
+
+• It matters most when a very high sample is followed by a blank or low sample.
+• Residue can linger in the needle, tubing, injection path, or other wetted surfaces.
+• Labs often check for it by running a blank after the highest calibration standard.
+• Wash steps and method settings can reduce it—but controls still have to prove it.
+
+Evidence note: ICH M10 defines carryover as residual analyte from a preceding sample altering a measured concentration, and recommends checking blank samples after the upper limit of quantification. Acceptance criteria are method- and analyte-specific, so one successful sequence does not rule out every possible carryover problem.
+
+Which lab-quality check should we decode next?
+
+For research education only.
+
+#VantacoreBiolabs #SampleCarryover #LabQuality #AnalyticalScience #ResearchLiteracy

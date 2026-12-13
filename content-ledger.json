@@ -11390,7 +11390,45 @@
       "published_at": "2026-12-13T00:06:52.000Z",
       "instagram_media_id": "17950411689377222",
       "instagram_permalink": "https://www.instagram.com/p/Dg3jZCtjM5T/"
+    },
+    {
+      "id": "325",
+      "date": "2026-12-12",
+      "subject": "Xenin-25: a 25-amino-acid peptide first isolated from human gastric mucosa whose sequence matches the N-terminal 25 residues of alpha-COP",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a parent-protein-to-25-residue visual, three short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "25 AMINO ACIDS. ONE UNEXPECTED PROTEIN CONNECTION.",
+      "angle": "A beginner-friendly individual peptide spotlight explaining Xenin-25's unusual sequence connection to the larger alpha-COP coatomer protein, its xenopsin/neurotensin-related C-terminal region, and the unresolved identity of a dedicated receptor.",
+      "teaching_points": [
+        "Xenin-25 is a 25-amino-acid peptide first purified from human gastric mucosa in 1992.",
+        "Its sequence matches the first 25 amino acids of alpha-COP, a COPA-encoded component of coatomer-mediated ER–Golgi transport.",
+        "Its C-terminal region resembles xenopsin and neurotensin-related peptides.",
+        "No dedicated Xenin-25 receptor has been identified; some experimental actions appear to involve neurotensin receptor 1."
+      ],
+      "limitation": "How Xenin-25 is produced in vivo and which receptor or receptors explain all of its effects remain unsettled. Much of the evidence comes from biochemical, preclinical, and small human studies.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Xenin25",
+        "#PeptideScience",
+        "#GutPeptides",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-12-2000-xenin25-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-12-2000-xenin25-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/d8346ab33901ef38e97ac44ee73f9c32b238ca74/posts/2026-12-12-2000-xenin25-spotlight.jpg",
+      "evidence": [
+        "The original 1992 Journal of Biological Chemistry study purified a 25-amino-acid peptide from human gastric mucosa, named it Xenin-25, and reported its full sequence.",
+        "NCBI Gene records that the N-terminal 25 amino acids of human alpha-COP encoded by COPA correspond to Xenin.",
+        "The original study reported six C-terminal amino acids in common with amphibian xenopsin; later reviews place Xenin within a xenopsin/neurotensin-related peptide family.",
+        "A Xenin-25-specific receptor has not been identified; experimental studies support neurotensin receptor 1 involvement for at least some actions."
+      ],
+      "published_at": "2026-12-13T04:00:12.000Z",
+      "instagram_media_id": "18396314533232318",
+      "instagram_permalink": "https://www.instagram.com/p/Dg3-FOVCHl3/"
     }
   ],
-  "last_updated": "2026-12-13T00:06:52.000Z"
+  "last_updated": "2026-12-13T04:00:12.000Z"
 }

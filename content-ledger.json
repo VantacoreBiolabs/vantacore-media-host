@@ -11352,7 +11352,45 @@
       "published_at": "2026-12-12T19:59:12.000Z",
       "instagram_media_id": "18084073703394332",
       "instagram_permalink": "https://www.instagram.com/p/Dg3HC-XkSuW/"
+    },
+    {
+      "id": "324",
+      "date": "2026-12-12",
+      "subject": "Analytical sample carryover: why a high sample can leave residual analyte that affects the next blank or low sample",
+      "category": "Research and quality literacy",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a high-to-blank instrument visual, three short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "THE NEXT SAMPLE SHOULDN'T REMEMBER THE LAST.",
+      "angle": "A beginner-friendly explanation of analytical sample carryover: residual analyte from a preceding high sample can alter the measured signal in the next blank or low sample, so laboratories assess high-to-blank sequences and validate mitigation.",
+      "teaching_points": [
+        "A high-concentration sample can leave trace analyte behind in the analytical instrument.",
+        "The following blank or low sample may then show a false residual signal.",
+        "A blank run after the highest calibration standard is a standard way to assess carryover.",
+        "Wash procedures and method settings can reduce carryover, but their effectiveness must be demonstrated."
+      ],
+      "limitation": "Acceptance criteria and mitigation are method- and analyte-specific. One successful high-to-blank sequence does not rule out carryover under every analytical condition.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#SampleCarryover",
+        "#LabQuality",
+        "#AnalyticalScience",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-12-1600-sample-carryover.jpg"
+      ],
+      "caption_file": "captions/2026-12-12-1600-sample-carryover.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/2291728b0ed233b89641d6d6d6a63b5b94ecfc1e/posts/2026-12-12-1600-sample-carryover.jpg",
+      "evidence": [
+        "ICH M10 defines carryover as an alteration of a measured concentration caused by residual analyte from a preceding sample remaining in the analytical instrument.",
+        "ICH M10 recommends assessing carryover during validation by analysing blank samples after the calibration standard at the upper limit of quantification.",
+        "The harmonised guidance recommends validated measures when carryover is unavoidable so that accuracy and precision are not affected.",
+        "FDA's November 2022 M10 guidance implements harmonised regulatory expectations for bioanalytical method validation."
+      ],
+      "published_at": "2026-12-13T00:06:52.000Z",
+      "instagram_media_id": "17950411689377222",
+      "instagram_permalink": "https://www.instagram.com/p/Dg3jZCtjM5T/"
     }
   ],
-  "last_updated": "2026-12-12T19:59:12.000Z"
+  "last_updated": "2026-12-13T00:06:52.000Z"
 }

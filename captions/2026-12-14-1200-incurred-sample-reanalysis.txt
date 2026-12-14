@@ -1,0 +1,14 @@
+REAL SAMPLES. SAME ANSWER?
+
+Incurred sample reanalysis (ISR) is a reliability check used in bioanalytical studies:
+
+• A planned subset of real study samples is tested again.
+• The repeat result is compared with the original result.
+• Real samples can behave differently from prepared calibration standards and controls.
+• ISR helps check whether reported concentrations reproduce in the actual study matrix.
+
+Evidence limit: Agreement supports confidence in the reported results, but it does not replace full method validation. Sample selection and acceptance criteria should be defined before re-testing.
+
+Would you trust a result that cannot repeat? Follow @vantacorebiolabs for fast, evidence-aware research education.
+
+#VantacoreBiolabs #Bioanalysis #LabQuality #ResearchLiteracy #DataIntegrity

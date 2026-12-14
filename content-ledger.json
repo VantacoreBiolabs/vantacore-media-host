@@ -11543,7 +11543,7 @@
     },
     {
       "id": "329",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "subject": "Prokineticin 2 (PROK2): an 81-amino-acid cysteine-rich secreted signaling protein with a critical N-terminal AVITGA sequence and activity at PROKR1/PROKR2",
       "category": "Individual peptide spotlight",
       "format": "Single-image black/red/chrome educational graphic with one strong hook, a compact disulfide-rich peptide visual, three short facts, one evidence limitation strip, and a simple engagement question",
@@ -11567,18 +11567,18 @@
         "posts/2026-12-13-2000-prokineticin-2-spotlight.jpg"
       ],
       "caption_file": "captions/2026-12-13-2000-prokineticin-2-spotlight.txt",
-      "status": "publication_failed",
+      "status": "published",
       "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/e4866d6700c818573164128ef466027272243b0e/posts/2026-12-13-2000-prokineticin-2-spotlight.jpg",
       "evidence": [
         "A primary structure-activity study reports that the conserved N-terminal AVITGA sequence and C-terminal cysteine-rich domain are critical for prokineticin receptor agonist activity.",
         "Receptor-cloning studies identify two closely related GPCRs, PROKR1 and PROKR2, that respond to prokineticins.",
         "IUPHAR describes prokineticins as cysteine-rich secreted proteins and lists PROK2 as an endogenous agonist at both prokineticin receptors."
       ],
-      "publish_attempted_at": "2026-12-14T04:10:34.000Z",
-      "publication_error": "Instagram returned an unknown media-creation error for both the verified immutable GitHub URL and a separately uploaded, verified 1080x1350 Windsor media URL. A direct account query confirmed that no matching Instagram media was created.",
-      "instagram_media_id": null,
-      "instagram_permalink": null
+      "instagram_media_id": "18124453606978422",
+      "instagram_permalink": "https://www.instagram.com/p/Dg718NCDPxE/",
+      "published_at": "2026-12-14T16:05:55.000Z",
+      "publication_note": "Published successfully on the next scheduled retry after a transient media-creation failure."
     }
   ],
-  "last_updated": "2026-12-14T04:10:34.000Z"
+  "last_updated": "2026-12-14T16:05:55.000Z"
 }

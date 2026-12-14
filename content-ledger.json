@@ -11540,7 +11540,45 @@
       "published_at": "2026-12-14T00:08:36.000Z",
       "instagram_media_id": "18166971244496872",
       "instagram_permalink": "https://www.instagram.com/p/Dg6IX5gCIny/"
+    },
+    {
+      "id": "329",
+      "date": "2026-12-13",
+      "subject": "Prokineticin 2 (PROK2): an 81-amino-acid cysteine-rich secreted signaling protein with a critical N-terminal AVITGA sequence and activity at PROKR1/PROKR2",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, a compact disulfide-rich peptide visual, three short facts, one evidence limitation strip, and a simple engagement question",
+      "headline": "PROKINETICIN 2: ITS FIRST SIX RESIDUES MATTER.",
+      "angle": "A beginner-friendly spotlight explaining that mature PROK2 is an 81-amino-acid secreted protein whose conserved N-terminal AVITGA sequence and cysteine-rich fold are important for activation of the related GPCRs PROKR1 and PROKR2.",
+      "teaching_points": [
+        "Mature human PROK2 is 81 amino acids long.",
+        "Its conserved N-terminus starts with AVITGA, and experimental changes to this region can remove receptor-activating activity.",
+        "Ten cysteines form five disulfide bridges that help stabilize its compact structure.",
+        "PROK2 activates the related G-protein-coupled receptors PROKR1 and PROKR2."
+      ],
+      "limitation": "Receptor activation and structural requirements are supported by molecular studies, but broader biological roles vary by tissue and model. Molecular activity does not establish a clinical benefit.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Prokineticin2",
+        "#PeptideScience",
+        "#GPCR",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-13-2000-prokineticin-2-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-13-2000-prokineticin-2-spotlight.txt",
+      "status": "publication_failed",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/e4866d6700c818573164128ef466027272243b0e/posts/2026-12-13-2000-prokineticin-2-spotlight.jpg",
+      "evidence": [
+        "A primary structure-activity study reports that the conserved N-terminal AVITGA sequence and C-terminal cysteine-rich domain are critical for prokineticin receptor agonist activity.",
+        "Receptor-cloning studies identify two closely related GPCRs, PROKR1 and PROKR2, that respond to prokineticins.",
+        "IUPHAR describes prokineticins as cysteine-rich secreted proteins and lists PROK2 as an endogenous agonist at both prokineticin receptors."
+      ],
+      "publish_attempted_at": "2026-12-14T04:10:34.000Z",
+      "publication_error": "Instagram returned an unknown media-creation error for both the verified immutable GitHub URL and a separately uploaded, verified 1080x1350 Windsor media URL. A direct account query confirmed that no matching Instagram media was created.",
+      "instagram_media_id": null,
+      "instagram_permalink": null
     }
   ],
-  "last_updated": "2026-12-14T00:08:36.000Z"
+  "last_updated": "2026-12-14T04:10:34.000Z"
 }

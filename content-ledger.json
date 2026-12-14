@@ -11578,7 +11578,44 @@
       "instagram_permalink": "https://www.instagram.com/p/Dg718NCDPxE/",
       "published_at": "2026-12-14T16:05:55.000Z",
       "publication_note": "Published successfully on the next scheduled retry after a transient media-creation failure."
+    },
+    {
+      "id": "330",
+      "date": "2026-12-14",
+      "subject": "Incurred sample reanalysis (ISR): re-testing a planned subset of real study samples to check whether reported bioanalytical concentrations reproduce",
+      "category": "Research and quality literacy",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, three short plain-English facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "REAL SAMPLES. SAME ANSWER?",
+      "angle": "A beginner-friendly explanation of incurred sample reanalysis: real study samples are re-tested and compared with their original results because authentic sample matrices can behave differently from prepared calibration standards and quality controls.",
+      "teaching_points": [
+        "ISR re-tests a planned subset of actual study samples.",
+        "The repeat result is compared with the original result.",
+        "Real study samples can behave differently from standards and controls prepared by spiking blank matrix.",
+        "ISR helps verify the reliability of reported analyte concentrations in the actual study samples."
+      ],
+      "limitation": "Agreement supports confidence in reported results, but ISR does not replace full method validation. Sample selection and acceptance criteria should be predefined.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Bioanalysis",
+        "#LabQuality",
+        "#ResearchLiteracy",
+        "#DataIntegrity"
+      ],
+      "media": [
+        "posts/2026-12-14-1200-incurred-sample-reanalysis.jpg"
+      ],
+      "caption_file": "captions/2026-12-14-1200-incurred-sample-reanalysis.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/453b4c1b1042460d22f5d74236595fe95706d67e/posts/2026-12-14-1200-incurred-sample-reanalysis.jpg",
+      "evidence": [
+        "ICH M10 explains that study samples can differ from calibration standards and quality controls prepared by spiking blank matrix because of factors such as protein binding, metabolite back-conversion, sample inhomogeneity, concomitant medications or other biological components.",
+        "ICH M10 states that ISR is intended to verify the reliability of reported sample analyte concentrations.",
+        "The harmonised guidance defines study contexts where ISR should be performed and expects predefined sample-selection and acceptance criteria."
+      ],
+      "published_at": "2026-12-14T20:05:43.000Z",
+      "instagram_media_id": "18116372849228447",
+      "instagram_permalink": "https://www.instagram.com/p/Dg8RYbnDDLW/"
     }
   ],
-  "last_updated": "2026-12-14T16:05:55.000Z"
+  "last_updated": "2026-12-14T20:05:43.000Z"
 }

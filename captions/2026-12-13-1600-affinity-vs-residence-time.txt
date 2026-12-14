@@ -1,0 +1,16 @@
+HOW TIGHTLY? vs HOW LONG?
+
+Binding affinity and residence time describe different parts of a ligand–target interaction.
+
+• Affinity asks how strongly the bound state is favored at equilibrium. A lower Kd usually means higher affinity.
+• Residence time asks how long the ligand–target complex lasts. For simple binding, it is often written as 1/koff.
+• Kd depends on both association and dissociation rates, so equal affinity does not guarantee equal residence time.
+• Both measurements can change with the target state, assay design, temperature and other conditions.
+
+Evidence note: a longer residence time is not automatically better. The useful kinetic profile depends on the target, desired duration, exposure and safety context.
+
+Which binding concept should we decode next?
+
+For research education only.
+
+#VantacoreBiolabs #BindingAffinity #ResidenceTime #PharmacologyBasics #ResearchLiteracy

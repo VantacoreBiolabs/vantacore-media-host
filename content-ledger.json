@@ -11691,7 +11691,45 @@
       "published_at": "2026-12-15T04:07:12.000Z",
       "instagram_media_id": "18235138978331299",
       "instagram_permalink": "https://www.instagram.com/p/Dg9IeScClEm/"
+    },
+    {
+      "id": "333",
+      "date": "2026-12-15",
+      "subject": "Neuronostatin: a 13-amino-acid noncyclic amidated peptide processed from the somatostatin preprohormone but functionally distinct from somatostatin",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational spotlight with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "ONE PRECURSOR. TWO DIFFERENT PEPTIDES.",
+      "angle": "A beginner-friendly spotlight showing that neuronostatin and somatostatin share a precursor but are distinct signaling peptides, with GPR107 presented carefully as a candidate receptor rather than a settled assignment.",
+      "teaching_points": [
+        "Neuronostatin is a short, linear peptide made of 13 amino acids with an amidated C-terminus.",
+        "Neuronostatin is processed from the same preprohormone that also produces somatostatin.",
+        "Despite that shared origin, neuronostatin did not activate the five somatostatin receptors in tested cell systems.",
+        "Knockdown experiments point to GPR107 as a candidate receptor involved in neuronostatin signaling."
+      ],
+      "limitation": "Most reported functional evidence comes from cell and animal studies. GPR107 is a promising candidate, not a fully settled receptor assignment, and human physiological relevance remains uncertain.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Neuronostatin",
+        "#PeptideScience",
+        "#CellSignaling",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-15-0800-neuronostatin-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-15-0800-neuronostatin-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/1e4528ea80701422e03d0952c75b71f893f076c7/posts/2026-12-15-0800-neuronostatin-spotlight.jpg",
+      "evidence": [
+        "The original 2008 discovery study identified neuronostatin as a 13-amino-acid amidated peptide encoded by the somatostatin preprohormone.",
+        "The discovery study reported that neuronostatin did not activate the five known somatostatin receptors in the tested cell systems.",
+        "A later knockdown study identified GPR107 as a candidate receptor involved in neuronostatin signaling.",
+        "Current functional evidence remains largely preclinical, and definitive receptor pharmacology and human physiological relevance remain uncertain."
+      ],
+      "published_at": "2026-12-15T16:02:36.000Z",
+      "instagram_media_id": "18069821369521023",
+      "instagram_permalink": "https://www.instagram.com/p/Dg-aWnOjubZ/"
     }
   ],
-  "last_updated": "2026-12-15T04:07:12.000Z"
+  "last_updated": "2026-12-15T16:02:36.000Z"
 }

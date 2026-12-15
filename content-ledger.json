@@ -11729,7 +11729,45 @@
       "published_at": "2026-12-15T16:02:36.000Z",
       "instagram_media_id": "18069821369521023",
       "instagram_permalink": "https://www.instagram.com/p/Dg-aWnOjubZ/"
+    },
+    {
+      "id": "334",
+      "date": "2026-12-15",
+      "subject": "Bioanalytical parallelism: checking whether dilution-corrected results from a real study sample remain consistent across multiple dilutions",
+      "category": "Research and quality literacy",
+      "format": "Single-image black/red/chrome educational explainer with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "DILUTE THE SAMPLE. KEEP THE ANSWER?",
+      "angle": "A beginner-friendly explanation of parallelism as a real-sample dilution consistency check, including what similar corrected results suggest and why nonparallel results are a clue rather than a diagnosis.",
+      "teaching_points": [
+        "A real study sample is measured at several dilutions.",
+        "Each result is corrected using its dilution factor, then compared.",
+        "Similar corrected results suggest the sample behaves consistently across the tested dilution range.",
+        "Nonparallel results can be a clue that matrix effects, binding partners, or differences between the sample and reference standard are affecting the measurement."
+      ],
+      "limitation": "The design and acceptance criteria depend on the assay and its intended use. Parallel results support measurement consistency, but they do not prove that every part of an assay is accurate.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Bioanalysis",
+        "#AssayValidation",
+        "#ResearchQuality",
+        "#LabLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-15-1200-parallelism-basics.jpg"
+      ],
+      "caption_file": "captions/2026-12-15-1200-parallelism-basics.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/d68c251c369a5f18992d0c57184898ffe5eedaa4/posts/2026-12-15-1200-parallelism-basics.jpg",
+      "evidence": [
+        "ICH M10 bioanalytical method validation guidance describes parallelism evaluation for relevant assays and emphasizes method suitability for intended use.",
+        "FDA bioanalytical guidance identifies parallelism as an investigation relevant to endogenous products in ligand-binding assays.",
+        "Bioanalytical best-practice literature distinguishes parallelism, which uses incurred samples, from dilutional linearity experiments commonly performed with spiked material.",
+        "A lack of parallelism can reflect sample-matrix effects, endogenous binding partners, assay specificity, or differences between endogenous analyte and the reference standard."
+      ],
+      "published_at": "2026-12-15T20:04:14.000Z",
+      "instagram_media_id": "18118471625140155",
+      "instagram_permalink": "https://www.instagram.com/p/Dg-2AdplkOt/"
     }
   ],
-  "last_updated": "2026-12-15T16:02:36.000Z"
+  "last_updated": "2026-12-15T20:04:14.000Z"
 }

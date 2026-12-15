@@ -11653,7 +11653,45 @@
       "published_at": "2026-12-15T00:01:35.000Z",
       "instagram_media_id": "18364179184220565",
       "instagram_permalink": "https://www.instagram.com/p/Dg8sX7oDQ6O/"
+    },
+    {
+      "id": "332",
+      "date": "2026-12-14",
+      "subject": "Dose versus concentration: total quantity introduced compared with the amount present per unit volume at a particular place and time",
+      "category": "Easy A-vs-B beginner pharmacology comparison",
+      "format": "Single-image black/red/chrome educational comparison with one strong hook, a same-amount/different-volume visual, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "SAME AMOUNT. DIFFERENT CONCENTRATION.",
+      "angle": "A beginner-friendly comparison separating dose as a total quantity from concentration as quantity per volume, while showing why volume, time, distribution and elimination prevent a simple one-to-one conversion.",
+      "teaching_points": [
+        "Dose is the total quantity of a substance introduced, taken up or absorbed.",
+        "Concentration describes how much substance is present per unit volume.",
+        "The same total amount in a larger volume produces a lower concentration.",
+        "Absorption, distribution and elimination can change measured concentration over time after a dose."
+      ],
+      "limitation": "Dose cannot be converted into concentration without context such as volume, timing, distribution, bioavailability and the matrix being measured. This is conceptual education, not dosing guidance.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#PharmacologyBasics",
+        "#DoseVsConcentration",
+        "#ResearchLiteracy",
+        "#ScienceExplained"
+      ],
+      "media": [
+        "posts/2026-12-14-2000-dose-vs-concentration.jpg"
+      ],
+      "caption_file": "captions/2026-12-14-2000-dose-vs-concentration.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/7b19ec7d94399373b60aae4b8fbbe23b5f39f200/posts/2026-12-14-2000-dose-vs-concentration.jpg",
+      "evidence": [
+        "The IUPAC Gold Book defines dose as the total quantity of a substance administered to, taken up or absorbed by an organism, organ or tissue.",
+        "The IUPAC Gold Book defines amount concentration as the amount of a constituent divided by the volume of the mixture.",
+        "Pharmacokinetic references describe concentration as time-dependent and influenced by absorption, distribution, metabolism and elimination.",
+        "Volume of distribution illustrates that total amount and measured plasma concentration are related through additional system-specific context rather than being interchangeable."
+      ],
+      "published_at": "2026-12-15T04:07:12.000Z",
+      "instagram_media_id": "18235138978331299",
+      "instagram_permalink": "https://www.instagram.com/p/Dg9IeScClEm/"
     }
   ],
-  "last_updated": "2026-12-15T00:01:35.000Z"
+  "last_updated": "2026-12-15T04:07:12.000Z"
 }

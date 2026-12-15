@@ -11615,7 +11615,45 @@
       "published_at": "2026-12-14T20:05:43.000Z",
       "instagram_media_id": "18116372849228447",
       "instagram_permalink": "https://www.instagram.com/p/Dg8RYbnDDLW/"
+    },
+    {
+      "id": "331",
+      "date": "2026-12-14",
+      "subject": "Cortistatin-14 (CST-14): a 14-amino-acid rodent neuropeptide that shares 11 residues with somatostatin-14 while coming from a separate gene",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational graphic with one strong hook, four short facts, one preclinical-evidence limitation strip, and a simple engagement question",
+      "headline": "11 OF 14 MATCH. DIFFERENT GENE.",
+      "angle": "A beginner-friendly peptide spotlight distinguishing cortistatin-14 from somatostatin-14: close sequence similarity and shared somatostatin-receptor binding, but separate genes and a longer commonly described human cortistatin form.",
+      "teaching_points": [
+        "CST-14 is the 14-amino-acid cortistatin form characterized in foundational rodent studies.",
+        "CST-14 shares 11 of its 14 residues with somatostatin-14, while cortistatin and somatostatin are encoded by separate genes.",
+        "Experimental binding studies found high-affinity interaction with all five recombinant human somatostatin receptor subtypes.",
+        "Human cortistatin is commonly described as CST-17, an N-terminally extended form of rodent CST-14."
+      ],
+      "limitation": "Distinctive sleep, movement and neuronal findings are largely from animal or laboratory models. Receptor binding and preclinical observations do not establish human clinical benefit.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Cortistatin14",
+        "#PeptideScience",
+        "#SomatostatinReceptors",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-14-1600-cortistatin-14-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-14-1600-cortistatin-14-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/e0b8d6c80aafe45719034996e55642b4d7123985/posts/2026-12-14-1600-cortistatin-14-spotlight.jpg",
+      "evidence": [
+        "A primary structure-function study reports that rodent CST-14 shares 11 of 14 residues with somatostatin-14 and examines differences in sleep, locomotor and hippocampal effects.",
+        "A recombinant-receptor binding study found high-affinity binding of a CST-14 analogue at all five human somatostatin receptor subtypes.",
+        "IUPHAR describes rodent cortistatin as CST-14 and the human form as CST-17, an N-terminally extended peptide produced from a separate gene from somatostatin.",
+        "Foundational distinctive sleep and behavioral observations were generated in rodent models and do not establish human clinical benefit."
+      ],
+      "published_at": "2026-12-15T00:01:35.000Z",
+      "instagram_media_id": "18364179184220565",
+      "instagram_permalink": "https://www.instagram.com/p/Dg8sX7oDQ6O/"
     }
   ],
-  "last_updated": "2026-12-14T20:05:43.000Z"
+  "last_updated": "2026-12-15T00:01:35.000Z"
 }

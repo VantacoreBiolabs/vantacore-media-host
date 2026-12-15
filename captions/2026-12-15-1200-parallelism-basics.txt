@@ -1,0 +1,14 @@
+DILUTE THE SAMPLE. KEEP THE ANSWER?
+
+Parallelism is a consistency check used in bioanalytical assays:
+
+• A real study sample is measured at several dilutions.
+• Each result is corrected using its dilution factor, then compared.
+• Similar corrected results suggest the sample behaves consistently across the tested dilution range.
+• Nonparallel results can be a clue that matrix effects, binding partners, or differences between the sample and reference standard are affecting the measurement.
+
+Evidence limit: The design and acceptance criteria depend on the assay and its intended use. Parallel results support measurement consistency, but they do not prove that every part of an assay is accurate.
+
+Same sample. Several dilutions. Which lab concept should we simplify next? Follow @vantacorebiolabs.
+
+#VantacoreBiolabs #Bioanalysis #AssayValidation #ResearchQuality #LabLiteracy

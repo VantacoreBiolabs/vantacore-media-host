@@ -11805,7 +11805,45 @@
       "published_at": "2026-12-16T00:06:18.000Z",
       "instagram_media_id": "18125266049067706",
       "instagram_permalink": "https://www.instagram.com/p/Dg_RtZoDk7r/"
+    },
+    {
+      "id": "336",
+      "date": "2026-12-15",
+      "subject": "EC50 versus IC50: the concentration producing half of a compound's maximal measured response compared with the concentration reducing a specified activity or response by 50%",
+      "category": "Easy A-vs-B beginner pharmacology comparison",
+      "format": "Single-image black/red/chrome educational comparison with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "BOTH SAY 50%. THEY ASK DIFFERENT QUESTIONS.",
+      "angle": "A beginner-friendly comparison separating EC50 from IC50 while emphasizing that both are assay-dependent concentration metrics rather than human doses or proof of safety or benefit.",
+      "teaching_points": [
+        "EC50 is the concentration that produces half of a compound's maximum measured response in an assay.",
+        "IC50 is the concentration that reduces a specified activity or response by 50%.",
+        "A lower value can suggest greater apparent potency only when the assay conditions and endpoints are properly matched.",
+        "Neither value is a human dose, administration protocol, or proof of safety or clinical benefit."
+      ],
+      "limitation": "Relative and absolute definitions, controls, curve fitting, and experimental conditions can change the reported value. Compare EC50 or IC50 results only when the methods and endpoints align.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#EC50",
+        "#IC50",
+        "#PharmacologyBasics",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-15-2000-ec50-vs-ic50.jpg"
+      ],
+      "caption_file": "captions/2026-12-15-2000-ec50-vs-ic50.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/08ba08281fb3e4e89ed07519f86f9c456aa4f657/posts/2026-12-15-2000-ec50-vs-ic50.jpg",
+      "evidence": [
+        "The NIH Assay Guidance Manual defines EC50 as the agonist concentration producing 50% of its maximum possible effect and IC50 as a concentration producing 50% inhibition in the specified assay.",
+        "IUPAC defines IC50 as the inhibitor or antagonist concentration reducing enzyme activity or agonist response by 50%.",
+        "Both EC50 and IC50 depend on experimental conditions, controls, curve-fitting approach, and whether relative or absolute definitions are used.",
+        "These values describe concentration-response behavior within an assay and are not equivalent to a human dose or clinical outcome."
+      ],
+      "published_at": "2026-12-16T04:01:25.000Z",
+      "instagram_media_id": "18128949778723979",
+      "instagram_permalink": "https://www.instagram.com/p/Dg_smzECgio/"
     }
   ],
-  "last_updated": "2026-12-16T00:06:18.000Z"
+  "last_updated": "2026-12-16T04:01:25.000Z"
 }

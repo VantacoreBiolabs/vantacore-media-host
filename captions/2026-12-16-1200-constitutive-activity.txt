@@ -1,0 +1,14 @@
+NO LIGAND. STILL SIGNALING.
+
+Receptors are not always completely “off” while they wait for a signal.
+
+• Some receptors can shift into an active shape without an agonist bound.
+• The resulting ligand-free baseline signal is called constitutive activity.
+• This behavior is commonly studied in G protein-coupled receptors, or GPCRs.
+• An inverse agonist can reduce constitutive activity, while a neutral antagonist generally blocks agonist-driven signaling without lowering that baseline.
+
+Evidence check: constitutive activity is often detected in controlled laboratory assays. Receptor abundance, cell type, coupling efficiency, endogenous ligands, and background noise can all affect the apparent baseline—so results may not transfer directly between experimental systems.
+
+Which receptor concept should we simplify next?
+
+#VantacoreBiolabs #ConstitutiveActivity #ReceptorBiology #PharmacologyBasics #ResearchLiteracy

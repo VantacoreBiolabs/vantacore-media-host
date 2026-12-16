@@ -11767,7 +11767,45 @@
       "published_at": "2026-12-15T20:04:14.000Z",
       "instagram_media_id": "18118471625140155",
       "instagram_permalink": "https://www.instagram.com/p/Dg-2AdplkOt/"
+    },
+    {
+      "id": "335",
+      "date": "2026-12-15",
+      "subject": "Vasostatin-1: the 76-amino-acid N-terminal fragment of chromogranin A produced by proteolytic processing",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational spotlight with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "A 76-AA SIGNAL, CUT FROM A BIGGER PROTEIN.",
+      "angle": "A beginner-friendly spotlight explaining vasostatin-1 as a 76-residue fragment cut from chromogranin A, with its disulfide-stabilized structure and vascular research context presented without treatment claims.",
+      "teaching_points": [
+        "Vasostatin-1 is a 76-amino-acid fragment from the N-terminal end of chromogranin A.",
+        "It is created when enzymes cut the larger precursor protein into smaller fragments.",
+        "A disulfide bridge between two cysteines helps stabilize part of its structure.",
+        "Researchers have examined vasostatin-1 in endothelial and vascular cell and animal models."
+      ],
+      "limitation": "Most mechanistic findings remain preclinical. Its physiological roles in humans and the receptor pathways involved are not fully settled.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Vasostatin1",
+        "#PeptideScience",
+        "#ProteinProcessing",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-15-1600-vasostatin1-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-15-1600-vasostatin1-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/5c114cd12dfcf6ae2ec7ac82647e7104da14592b/posts/2026-12-15-1600-vasostatin1-spotlight.jpg",
+      "evidence": [
+        "Reviewed human UniProt annotation lists vasostatin-1 as a processed chain of chromogranin A.",
+        "Published studies identify vasostatin-1 as chromogranin A residues 1–76.",
+        "Structural reviews describe a disulfide bridge between cysteine residues 17 and 38 within vasostatin-1.",
+        "Experimental work has examined vasostatin-1 in endothelial-cell, isolated-vessel, and animal models, while receptor mechanisms remain incompletely defined."
+      ],
+      "published_at": "2026-12-16T00:06:18.000Z",
+      "instagram_media_id": "18125266049067706",
+      "instagram_permalink": "https://www.instagram.com/p/Dg_RtZoDk7r/"
     }
   ],
-  "last_updated": "2026-12-15T20:04:14.000Z"
+  "last_updated": "2026-12-16T00:06:18.000Z"
 }

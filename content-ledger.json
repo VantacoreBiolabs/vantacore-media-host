@@ -11881,7 +11881,45 @@
       "published_at": "2026-12-16T16:01:42.000Z",
       "instagram_media_id": "18193745815416694",
       "instagram_permalink": "https://www.instagram.com/p/DhA--a7AEQR/"
+    },
+    {
+      "id": "338",
+      "date": "2026-12-16",
+      "subject": "Constitutive receptor activity: ligand-independent baseline signaling produced when receptors spontaneously adopt active conformations",
+      "category": "Beginner receptor-signaling concept",
+      "format": "Single-image black/red/chrome educational concept post with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "NO LIGAND. STILL SIGNALING.",
+      "angle": "A beginner-friendly explanation of constitutive activity as receptor signaling without an agonist bound, including the distinction between inverse agonists and neutral antagonists and a clear warning that apparent baseline activity depends on the experimental system.",
+      "teaching_points": [
+        "Some receptors can briefly adopt an active shape without an agonist bound.",
+        "The resulting ligand-free baseline signal is called constitutive activity.",
+        "Constitutive activity is commonly studied in G protein-coupled receptors.",
+        "An inverse agonist can reduce constitutive activity, while a neutral antagonist generally does not lower that baseline."
+      ],
+      "limitation": "Constitutive activity is often detected in controlled laboratory assays. Receptor abundance, cell type, coupling efficiency, endogenous ligands, and background noise can all affect the apparent baseline and limit comparisons between systems.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#ConstitutiveActivity",
+        "#ReceptorBiology",
+        "#PharmacologyBasics",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-16-1200-constitutive-activity.jpg"
+      ],
+      "caption_file": "captions/2026-12-16-1200-constitutive-activity.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/b57d56e19c92cc04f5955c8c850ab6a592d3c3ad/posts/2026-12-16-1200-constitutive-activity.jpg",
+      "evidence": [
+        "IUPHAR defines constitutive activity as receptor signaling in the absence of a ligand and notes that inverse agonists can reduce this signaling.",
+        "Pharmacology reviews describe receptors as able to spontaneously adopt active conformations without agonist binding.",
+        "A neutral antagonist blocks agonist-driven activity without necessarily reducing constitutive baseline signaling, whereas an inverse agonist reduces the active receptor fraction.",
+        "Apparent constitutive activity depends on receptor density, receptor-effector coupling, cell context, endogenous agonist tone, assay readout, and background noise."
+      ],
+      "published_at": "2026-12-16T20:06:28.000Z",
+      "instagram_media_id": "17982970836150894",
+      "instagram_permalink": "https://www.instagram.com/p/DhBbAEVjHNx/"
     }
   ],
-  "last_updated": "2026-12-16T16:01:42.000Z"
+  "last_updated": "2026-12-16T20:06:28.000Z"
 }

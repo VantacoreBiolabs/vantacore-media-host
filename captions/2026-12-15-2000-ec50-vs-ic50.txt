@@ -1,0 +1,14 @@
+BOTH SAY 50%. THEY ASK DIFFERENT QUESTIONS.
+
+EC50 vs IC50, in plain English:
+
+• EC50 is the concentration that produces half of a compound’s maximum measured response in an assay.
+• IC50 is the concentration that reduces a specified activity or response by 50%.
+• A lower value can suggest greater apparent potency—but only when the assay conditions and endpoints are properly matched.
+• Neither value is a human dose, administration protocol, or proof of safety or clinical benefit.
+
+Evidence limit: Relative and absolute definitions, controls, curve fitting, and experimental conditions can change the reported value. Compare EC50 or IC50 results only when the methods and endpoints align.
+
+Fifty percent is the midpoint—not the whole story. Which research term should we decode next? Follow @vantacorebiolabs.
+
+#VantacoreBiolabs #EC50 #IC50 #PharmacologyBasics #ResearchLiteracy

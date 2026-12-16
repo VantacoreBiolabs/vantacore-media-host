@@ -11843,7 +11843,45 @@
       "published_at": "2026-12-16T04:01:25.000Z",
       "instagram_media_id": "18128949778723979",
       "instagram_permalink": "https://www.instagram.com/p/Dg_smzECgio/"
+    },
+    {
+      "id": "337",
+      "date": "2026-12-16",
+      "subject": "Hemopressin: a 9-amino-acid peptide fragment derived from the alpha chain of hemoglobin and studied as a CB1 receptor ligand",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational spotlight with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "A 9-AA PEPTIDE CUT FROM A MUCH BIGGER PROTEIN.",
+      "angle": "A beginner-friendly spotlight explaining hemopressin as a nine-residue hemoglobin-alpha fragment, its original isolation from rat brain extracts, and its CB1 research context while clearly flagging uncertainty around the endogenous nine-residue form.",
+      "teaching_points": [
+        "Hemopressin is a nine-amino-acid peptide fragment.",
+        "Its sequence comes from the alpha chain of hemoglobin.",
+        "It was first isolated from rat brain extracts.",
+        "Cell and binding studies link hemopressin to the CB1 cannabinoid receptor."
+      ],
+      "limitation": "The nine-amino-acid form was characterized in laboratory studies, but whether it is naturally produced in that exact form remains debated. Longer related peptides have been detected and can show different receptor behavior.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Hemopressin",
+        "#PeptideScience",
+        "#CannabinoidResearch",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-16-0800-hemopressin-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-16-0800-hemopressin-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/34d6c158ec31956072d8efa40652eea78c87bf47/posts/2026-12-16-0800-hemopressin-spotlight.jpg",
+      "evidence": [
+        "The original literature describes hemopressin as the nonapeptide PVNFKFLSH isolated from rat brain homogenates and derived from the alpha-1 chain of hemoglobin.",
+        "A 2007 study reported selective CB1 receptor binding plus antagonist and inverse-agonist behavior in experimental assays.",
+        "Reviewed UniProt annotation lists hemopressin as a processed product of human hemoglobin subunit alpha and associates it with CNR1 antagonism.",
+        "Later peptidomics work detected longer N-terminally extended hemopressin-related peptides; reviews note uncertainty over whether the exact nine-residue form may arise during extraction."
+      ],
+      "published_at": "2026-12-16T16:01:42.000Z",
+      "instagram_media_id": "18193745815416694",
+      "instagram_permalink": "https://www.instagram.com/p/DhA--a7AEQR/"
     }
   ],
-  "last_updated": "2026-12-16T04:01:25.000Z"
+  "last_updated": "2026-12-16T16:01:42.000Z"
 }

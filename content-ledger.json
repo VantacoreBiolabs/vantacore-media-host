@@ -11957,7 +11957,45 @@
       "published_at": "2026-12-17T00:03:05.000Z",
       "instagram_media_id": "18175345804475775",
       "instagram_permalink": "https://www.instagram.com/p/DhB2CRKCFpP/"
+    },
+    {
+      "id": "340",
+      "date": "2026-12-16",
+      "subject": "Specific versus nonspecific binding: target-site binding compared with off-target interactions in a binding assay",
+      "category": "Easy A-vs-B beginner binding comparison",
+      "format": "Single-image black/red/chrome educational comparison with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "NOT ALL BINDING MEANS THE SAME THING.",
+      "angle": "A beginner-friendly comparison explaining specific binding as the target-site portion of an assay signal and nonspecific binding as interactions with other proteins, membranes, filters, tubes, or assay components, while emphasizing that subtraction cannot rescue weak assay controls.",
+      "teaching_points": [
+        "Specific binding is the portion associated with the receptor or site being studied.",
+        "Specific binding is commonly expected to be saturable and displaceable by a suitable competitor.",
+        "Nonspecific binding includes interactions with other proteins, membranes, filters, tubes, or other assay components.",
+        "Researchers commonly estimate specific binding by subtracting measured nonspecific binding from total binding."
+      ],
+      "limitation": "The result depends on assay design. Competitor identity and concentration, incubation time, washing, surfaces, receptor amount, and ligand properties can change apparent background; subtraction cannot rescue a poorly controlled assay.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#BindingAssay",
+        "#ReceptorBiology",
+        "#PharmacologyBasics",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-16-2000-specific-vs-nonspecific-binding.jpg"
+      ],
+      "caption_file": "captions/2026-12-16-2000-specific-vs-nonspecific-binding.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/036bd5e9f811e2376541ff9c762f63f79467d121/posts/2026-12-16-2000-specific-vs-nonspecific-binding.jpg",
+      "evidence": [
+        "The NIH Assay Guidance Manual describes specific binding as total binding minus nonspecific binding measured in the presence of a sufficiently high concentration of unlabeled ligand.",
+        "Specific binding is generally characterized as saturable and displaceable, while nonspecific binding reflects ligand association with non-target sites and assay materials.",
+        "Assay design factors including competitor conditions, incubation, washing, surfaces, receptor amount, and ligand properties can influence apparent nonspecific binding and the calculated specific component.",
+        "A calculated difference supports interpretation only within a controlled, validated assay and cannot compensate for poor experimental design."
+      ],
+      "published_at": "2026-12-17T04:02:08.000Z",
+      "instagram_media_id": "18103870430408172",
+      "instagram_permalink": "https://www.instagram.com/p/DhCRXSVCNd2/"
     }
   ],
-  "last_updated": "2026-12-17T00:03:05.000Z"
+  "last_updated": "2026-12-17T04:02:08.000Z"
 }

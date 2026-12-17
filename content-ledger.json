@@ -11995,7 +11995,45 @@
       "published_at": "2026-12-17T04:02:08.000Z",
       "instagram_media_id": "18103870430408172",
       "instagram_permalink": "https://www.instagram.com/p/DhCRXSVCNd2/"
+    },
+    {
+      "id": "341",
+      "date": "2026-12-17",
+      "subject": "Endothelin-3: a 21-amino-acid peptide ligand for the endothelin B receptor studied in neural-crest-derived cell development",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational spotlight with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "A 21-AA SIGNAL WITH A DEVELOPMENTAL ROLE.",
+      "angle": "A beginner-friendly spotlight explaining Endothelin-3 as a 21-residue processed peptide, one of three endothelins, and an ETB receptor ligand studied in melanocyte and enteric-neuron development without extending pathway findings to treatment claims.",
+      "teaching_points": [
+        "The active Endothelin-3 peptide is 21 amino acids long and is cut from a larger precursor.",
+        "Endothelin-3 is one of three structurally similar endothelin peptides.",
+        "Endothelin-3 binds and activates endothelin receptor type B, also called ETB or EDNRB.",
+        "Researchers study the EDN3–ETB pathway in the development of neural-crest-derived cells, including melanocytes and enteric neurons."
+      ],
+      "limitation": "The developmental picture comes from human genetics together with cell and animal studies. Effects depend on receptor, cell type, tissue, and developmental stage; a pathway finding does not automatically establish a human intervention.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Endothelin3",
+        "#PeptideScience",
+        "#DevelopmentalBiology",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-17-0800-endothelin3-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-17-0800-endothelin3-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/47cf37ebb63841aac8bf756bb20809b83b6a3f8a/posts/2026-12-17-0800-endothelin3-spotlight.jpg",
+      "evidence": [
+        "The NCBI human EDN3 gene record states that the active peptide is 21 amino acids long and is processed from a precursor protein.",
+        "The endothelin family comprises three structurally similar 21-amino-acid peptides that signal through two G-protein-coupled endothelin receptors.",
+        "Human gene annotations and experimental receptor studies identify Endothelin-3 as a ligand for endothelin receptor type B.",
+        "Genetic, cellular, and animal studies support roles for EDN3–EDNRB signaling in neural-crest-derived melanocyte and enteric nervous system development, while effects vary with biological context."
+      ],
+      "published_at": "2026-12-17T16:01:32.000Z",
+      "instagram_media_id": "18186694129434813",
+      "instagram_permalink": "https://www.instagram.com/p/DhDjv7YDSp6/"
     }
   ],
-  "last_updated": "2026-12-17T04:02:08.000Z"
+  "last_updated": "2026-12-17T16:01:32.000Z"
 }

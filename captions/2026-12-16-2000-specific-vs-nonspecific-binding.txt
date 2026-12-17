@@ -1,0 +1,14 @@
+NOT ALL BINDING MEANS THE SAME THING.
+
+In a binding assay, the measured signal can include more than the target interaction:
+
+• Specific binding is the portion associated with the receptor or site being studied.
+• It is commonly expected to be saturable and displaceable by a suitable competitor.
+• Nonspecific binding includes interactions with other proteins, membranes, filters, tubes, or other assay components.
+• Researchers commonly estimate specific binding by subtracting measured nonspecific binding from total binding.
+
+Evidence check: the result depends on the assay design. Competitor identity and concentration, incubation time, washing, surfaces, receptor amount, and ligand properties can all change the apparent background. Subtraction cannot rescue a poorly controlled assay.
+
+Which assay term should we unpack next?
+
+#VantacoreBiolabs #BindingAssay #ReceptorBiology #PharmacologyBasics #ResearchLiteracy

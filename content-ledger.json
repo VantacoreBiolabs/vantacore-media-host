@@ -11919,7 +11919,45 @@
       "published_at": "2026-12-16T20:06:28.000Z",
       "instagram_media_id": "17982970836150894",
       "instagram_permalink": "https://www.instagram.com/p/DhBbAEVjHNx/"
+    },
+    {
+      "id": "339",
+      "date": "2026-12-16",
+      "subject": "Little SAAS: a proSAAS-derived peptide studied in preclinical circadian-clock signaling experiments",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational spotlight with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "A SMALL PEPTIDE WITH A CLOCK CONNECTION.",
+      "angle": "A beginner-friendly spotlight explaining Little SAAS as one of several peptides produced from the proSAAS precursor, its naming from a Ser-Ala-Ala-Ser motif, and its preclinical circadian research context without extending findings to human outcomes.",
+      "teaching_points": [
+        "Little SAAS is a peptide cut from the larger proSAAS precursor.",
+        "Its name comes from a Ser-Ala-Ala-Ser sequence motif.",
+        "Rodent experiments detected Little SAAS release in the suprachiasmatic nucleus.",
+        "Added Little SAAS shifted the timing of peak neuronal activity in brain-slice studies."
+      ],
+      "limitation": "The strongest functional evidence is preclinical, including rodent tissue and brain-slice experiments. No receptor for Little SAAS has been confirmed, and its physiological role in humans is not established.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#LittleSAAS",
+        "#PeptideScience",
+        "#CircadianResearch",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-16-1600-little-saas-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-16-1600-little-saas-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/ff1292b7086ab9396e88437105c9f90574c8f45a/posts/2026-12-16-1600-little-saas-spotlight.jpg",
+      "evidence": [
+        "Reviewed UniProt annotation lists Little SAAS as a processed chain of human proSAAS encoded by PCSK1N.",
+        "Neuroendocrine-cell studies detected proSAAS processing products including Little SAAS and reported regulated secretion of the smaller peptides.",
+        "Mass-spectrometry studies detected stimulus-linked Little SAAS release from the rodent suprachiasmatic nucleus and observed phase delays after exogenous application in brain slices.",
+        "Later reviews state that Little SAAS has preclinical circadian evidence but no identified receptor."
+      ],
+      "published_at": "2026-12-17T00:03:05.000Z",
+      "instagram_media_id": "18175345804475775",
+      "instagram_permalink": "https://www.instagram.com/p/DhB2CRKCFpP/"
     }
   ],
-  "last_updated": "2026-12-16T20:06:28.000Z"
+  "last_updated": "2026-12-17T00:03:05.000Z"
 }

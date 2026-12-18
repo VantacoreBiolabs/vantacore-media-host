@@ -12147,7 +12147,45 @@
       "published_at": "2026-12-18T04:01:35.000Z",
       "instagram_media_id": "18028413605930342",
       "instagram_permalink": "https://www.instagram.com/p/DhE2OHkCLSt/"
+    },
+    {
+      "id": "345",
+      "date": "2026-12-18",
+      "subject": "Alamandine: a seven-amino-acid renin–angiotensin-system peptide differing from angiotensin-(1–7) at its N-terminal residue and studied as an MrgD ligand",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational spotlight with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "ONE AMINO ACID CHANGED THE SIGNALING STORY.",
+      "angle": "A beginner-friendly spotlight explaining Alamandine as a seven-residue peptide, its one-amino-acid difference from angiotensin-(1–7), its proposed formation routes, and its preclinical MrgD receptor research without extending findings to human clinical outcomes.",
+      "teaching_points": [
+        "Alamandine is a heptapeptide—seven amino acids long—and a component proposed within the renin–angiotensin system.",
+        "Its sequence is Ala–Arg–Val–Tyr–Ile–His–Pro.",
+        "It differs from angiotensin-(1–7) at the first amino acid, where alanine replaces aspartate.",
+        "Laboratory and animal studies link Alamandine to Mas-related G-protein-coupled receptor D, or MrgD."
+      ],
+      "limitation": "The original report detected Alamandine in human blood and studied its formation and receptor in laboratory and animal models. Its exact biosynthesis, normal physiological role, and clinical relevance in humans remain uncertain.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Alamandine",
+        "#PeptideScience",
+        "#ReninAngiotensinSystem",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-18-0800-alamandine-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-18-0800-alamandine-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/5282484e6302f155ed52934f71f63890c335daa5/posts/2026-12-18-0800-alamandine-spotlight.jpg",
+      "evidence": [
+        "The 2013 discovery paper described Alamandine as a heptapeptide component of the renin–angiotensin system and reported its detection in human blood by mass spectrometry.",
+        "NLM MeSH lists the sequence Ala-Arg-Val-Tyr-Ile-His-Pro and describes proposed formation through ACE2 action on angiotensin A or directly from angiotensin-(1–7).",
+        "The discovery study linked Alamandine signaling to Mas-related G-protein-coupled receptor D using receptor-transfected cells and pharmacological experiments.",
+        "Most reported functional findings are from laboratory and animal models; the exact physiological formation pathway and clinical relevance in humans remain uncertain."
+      ],
+      "published_at": "2026-12-18T16:03:07.000Z",
+      "instagram_media_id": "17914226259598645",
+      "instagram_permalink": "https://www.instagram.com/p/DhGIzO8DT5B/"
     }
   ],
-  "last_updated": "2026-12-18T04:01:35.000Z"
+  "last_updated": "2026-12-18T16:03:07.000Z"
 }

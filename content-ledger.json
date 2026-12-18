@@ -12071,7 +12071,45 @@
       "published_at": "2026-12-17T20:00:31.000Z",
       "instagram_media_id": "17909676711353446",
       "instagram_permalink": "https://www.instagram.com/p/DhD_G4MjssB/"
+    },
+    {
+      "id": "343",
+      "date": "2026-12-17",
+      "subject": "Endomorphin-1: a four-amino-acid amidated peptide with high μ-opioid receptor selectivity and an unresolved biosynthetic precursor",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational spotlight with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "4 AMINO ACIDS. ONE UNRESOLVED ORIGIN.",
+      "angle": "A beginner-friendly spotlight explaining Endomorphin-1 as an amidated tetrapeptide, its sequence and high μ-opioid receptor affinity/selectivity in laboratory assays, while clearly flagging the unresolved precursor-gene and endogenous-status question.",
+      "teaching_points": [
+        "Endomorphin-1 is an amidated tetrapeptide—four amino acids long.",
+        "Its sequence is Tyr–Pro–Trp–Phe–NH2.",
+        "Laboratory binding studies show high affinity and selectivity for the μ-opioid receptor.",
+        "It was reported in bovine and human brain tissue, but a confirmed precursor gene has not been identified."
+      ],
+      "limitation": "The synthetic peptide’s receptor pharmacology is well studied. Its natural biosynthesis and status as an endogenous human peptide remain debated, and most functional findings come from preclinical research.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Endomorphin1",
+        "#PeptideScience",
+        "#OpioidResearch",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-17-1600-endomorphin1-spotlight.jpg"
+      ],
+      "caption_file": "captions/2026-12-17-1600-endomorphin1-spotlight.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/98075f971935aa551af24fad4b3f0256934c4d3e/posts/2026-12-17-1600-endomorphin1-spotlight.jpg",
+      "evidence": [
+        "The 1997 discovery literature described Endomorphin-1 as Tyr-Pro-Trp-Phe-NH2 isolated from bovine brain and reported high affinity and selectivity for the μ-opioid receptor.",
+        "Follow-up work reported isolation of Endomorphin-1 from human brain cortex.",
+        "Laboratory receptor-binding and functional studies have extensively characterized the synthetic peptide's μ-opioid receptor pharmacology.",
+        "Proteome searches and later reviews have not confirmed a biosynthetic precursor gene, so the natural origin and endogenous status of the exact peptide remain debated."
+      ],
+      "published_at": "2026-12-18T00:00:14.000Z",
+      "instagram_media_id": "18290366251295015",
+      "instagram_permalink": "https://www.instagram.com/p/DhEam2Mjcsd/"
     }
   ],
-  "last_updated": "2026-12-17T20:00:31.000Z"
+  "last_updated": "2026-12-18T00:00:14.000Z"
 }

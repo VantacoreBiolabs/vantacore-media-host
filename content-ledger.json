@@ -12109,7 +12109,45 @@
       "published_at": "2026-12-18T00:00:14.000Z",
       "instagram_media_id": "18290366251295015",
       "instagram_permalink": "https://www.instagram.com/p/DhEam2Mjcsd/"
+    },
+    {
+      "id": "344",
+      "date": "2026-12-17",
+      "subject": "Competitive versus noncompetitive enzyme inhibition: mutually exclusive substrate binding compared with equal binding to free enzyme and enzyme–substrate complex",
+      "category": "Easy A-vs-B beginner enzyme-kinetics comparison",
+      "format": "Single-image black/red/chrome educational comparison with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "SAME GOAL. DIFFERENT WAY OF BLOCKING.",
+      "angle": "A beginner-friendly comparison of the classic competitive and pure noncompetitive inhibition models, emphasizing substrate competition and the different apparent Km and Vmax patterns while warning that real inhibitors often show mixed or other behavior.",
+      "teaching_points": [
+        "A competitive inhibitor binds only to the free enzyme, often where the substrate binds.",
+        "Increasing substrate can reduce competitive inhibition in the classic model.",
+        "A pure noncompetitive inhibitor binds equally well to the free enzyme and the enzyme–substrate complex.",
+        "In the classic model, competitive inhibition raises apparent Km without changing Vmax, while pure noncompetitive inhibition lowers Vmax without changing apparent Km."
+      ],
+      "limitation": "These are idealized kinetic models. Real inhibitors may show mixed, uncompetitive, time-dependent, or other behavior. Binding location alone does not prove the pattern; researchers test reaction rates across multiple substrate and inhibitor concentrations.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#EnzymeKinetics",
+        "#CompetitiveInhibition",
+        "#BiochemistryBasics",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-17-2000-competitive-vs-noncompetitive.jpg"
+      ],
+      "caption_file": "captions/2026-12-17-2000-competitive-vs-noncompetitive.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/d169406e436ba777fa80428d1a5643e542118397/posts/2026-12-17-2000-competitive-vs-noncompetitive.jpg",
+      "evidence": [
+        "The NIH Assay Guidance Manual describes competitive inhibition as inhibitor binding only to free enzyme, with substrate and inhibitor binding mutually exclusive.",
+        "The same manual defines pure noncompetitive inhibition as equal inhibitor affinity for free enzyme and the enzyme–substrate complex at a site distinct from the substrate-binding site.",
+        "In the classic steady-state models, competitive inhibition increases apparent Km without changing Vmax, whereas pure noncompetitive inhibition lowers Vmax without changing apparent Km.",
+        "Unequal affinity for free enzyme and enzyme–substrate complex produces mixed inhibition; binding location alone is insufficient to establish kinetic modality."
+      ],
+      "published_at": "2026-12-18T04:01:35.000Z",
+      "instagram_media_id": "18028413605930342",
+      "instagram_permalink": "https://www.instagram.com/p/DhE2OHkCLSt/"
     }
   ],
-  "last_updated": "2026-12-18T00:00:14.000Z"
+  "last_updated": "2026-12-18T04:01:35.000Z"
 }

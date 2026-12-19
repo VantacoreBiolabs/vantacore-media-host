@@ -12261,7 +12261,45 @@
       "published_at": "2026-12-19T00:00:48.000Z",
       "instagram_media_id": "18121401752134436",
       "instagram_permalink": "https://www.instagram.com/p/DhG_dm8DER3/"
+    },
+    {
+      "id": "348",
+      "date": "2026-12-18",
+      "subject": "Primary versus orthogonal assays: initial high-throughput hit finding compared with independent detection-method confirmation",
+      "category": "Easy A-vs-B research-quality comparison",
+      "format": "Single-image black/red/chrome educational comparison with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "SAME BIOLOGY. DIFFERENT MEASUREMENT.",
+      "angle": "A beginner-friendly comparison explaining how a primary assay finds possible hits with one main readout and an orthogonal assay retests the same biology using a different detection method, while emphasizing that agreement raises confidence without proving mechanism or relevance.",
+      "teaching_points": [
+        "A primary assay is used for the initial high-throughput screen.",
+        "The primary assay identifies possible hits using one main readout.",
+        "An orthogonal assay asks the same biological question using a different detection technology.",
+        "Agreement across methods raises confidence that the result is not simply tied to the first assay technology."
+      ],
+      "limitation": "Matching primary and orthogonal results make a method-specific artifact less likely, but they do not prove the exact mechanism, selectivity, or biological relevance. Additional confirmation and counterscreens are still needed.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#AssayScience",
+        "#DrugDiscovery",
+        "#ResearchLiteracy",
+        "#LabMethods"
+      ],
+      "media": [
+        "posts/2026-12-18-2000-primary-vs-orthogonal-assay.jpg"
+      ],
+      "caption_file": "posts/2026-12-18-2000-primary-vs-orthogonal-assay-caption.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/0416b50b4e337ecdf79da764068bd2a32902ff35/posts/2026-12-18-2000-primary-vs-orthogonal-assay.jpg",
+      "evidence": [
+        "The NIH Assay Guidance Manual defines the primary assay as the assay used for the high-throughput screen.",
+        "The same manual defines an orthogonal assay as a follow-up assay that changes a component such as the detection method while addressing the same target biology, helping distinguish false positives from genuine activity.",
+        "NIH guidance notes that a positive orthogonal result supports activity independent of the original detection technology, while a negative result can indicate dependence on the primary method or format.",
+        "Agreement between primary and orthogonal assays does not itself establish the desired mechanism; further binding, selectivity, interference, and biological-relevance studies may be required."
+      ],
+      "published_at": "2026-12-19T04:05:28.000Z",
+      "instagram_media_id": "18655462987060309",
+      "instagram_permalink": "https://www.instagram.com/p/DhHbdNbinHf/"
     }
   ],
-  "last_updated": "2026-12-19T00:00:48.000Z"
+  "last_updated": "2026-12-19T04:05:28.000Z"
 }

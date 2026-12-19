@@ -12299,7 +12299,45 @@
       "published_at": "2026-12-19T04:05:28.000Z",
       "instagram_media_id": "18655462987060309",
       "instagram_permalink": "https://www.instagram.com/p/DhHbdNbinHf/"
+    },
+    {
+      "id": "349",
+      "date": "2026-12-19",
+      "subject": "Tuftsin: a four-amino-acid antibody-derived peptide studied in phagocytic immune-cell biology",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational spotlight with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "4 AMINO ACIDS. CUT FROM AN ANTIBODY.",
+      "angle": "A beginner-friendly spotlight explaining Tuftsin as the tetrapeptide Thr–Lys–Pro–Arg, its location within the IgG heavy-chain Fc region and release through enzymatic processing, and its classic study in phagocytic immune-cell biology, while keeping functional claims within biochemical, cell, and animal evidence.",
+      "teaching_points": [
+        "Tuftsin is a tetrapeptide—four amino acids long.",
+        "Its sequence is Thr–Lys–Pro–Arg.",
+        "The Tuftsin sequence sits within the Fc region of an IgG antibody heavy chain and is released through enzymatic processing.",
+        "Classic laboratory research linked Tuftsin to phagocytic immune cells, including neutrophils and macrophages."
+      ],
+      "limitation": "Tuftsin’s sequence and antibody origin are well established, but most functional evidence comes from biochemical, cell, and animal research. Immune-cell activity in those settings does not establish a clinical benefit in humans.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Tuftsin",
+        "#PeptideScience",
+        "#ImmunologyResearch",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-19-0800-tuftsin-spotlight.jpg"
+      ],
+      "caption_file": "posts/2026-12-19-0800-tuftsin-spotlight-caption.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/4d1c59525c72fe5628ce18cc8be6b0357bc20408/posts/2026-12-19-0800-tuftsin-spotlight.jpg",
+      "evidence": [
+        "PubChem identifies Tuftsin as the tetrapeptide H-Thr-Lys-Pro-Arg-OH.",
+        "NCBI MeSH and review literature describe Tuftsin as a naturally occurring sequence within the Fc portion of an IgG heavy chain that is released through enzymatic processing.",
+        "Classic research literature describes Tuftsin activity in phagocytic cells, including neutrophils and macrophages.",
+        "Most functional findings are biochemical, cellular, or preclinical and do not establish human clinical benefit."
+      ],
+      "published_at": "2026-12-19T16:04:20.000Z",
+      "instagram_media_id": "17970944928216585",
+      "instagram_permalink": "https://www.instagram.com/p/DhItuXbCHWx/"
     }
   ],
-  "last_updated": "2026-12-19T04:05:28.000Z"
+  "last_updated": "2026-12-19T16:04:20.000Z"
 }

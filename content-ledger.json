@@ -12337,7 +12337,45 @@
       "published_at": "2026-12-19T16:04:20.000Z",
       "instagram_media_id": "17970944928216585",
       "instagram_permalink": "https://www.instagram.com/p/DhItuXbCHWx/"
+    },
+    {
+      "id": "350",
+      "date": "2026-12-19",
+      "subject": "Vehicle controls: matching the solvent or carrier without the test compound to distinguish compound signals from vehicle effects",
+      "category": "Beginner concept and research-quality literacy",
+      "format": "Single-image black/red/chrome educational explainer with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "THE SOLVENT NEEDS A CONTROL, TOO.",
+      "angle": "A beginner-friendly explanation of vehicle controls: what a vehicle is, why the comparison receives the same carrier without the test compound, why concentration and handling should match, and how the comparison helps separate compound-related signals from vehicle-related effects.",
+      "teaching_points": [
+        "A vehicle is the liquid or carrier used to dissolve or deliver a test compound.",
+        "A vehicle control receives the same carrier but no test compound.",
+        "The final vehicle concentration and handling should match the test condition.",
+        "Comparison with a vehicle control helps distinguish compound-related signals from vehicle-related effects."
+      ],
+      "limitation": "A clean vehicle control rules out one possible confounder, not every confounder. Appropriate positive or untreated controls, matched conditions, and replication may still be needed.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#VehicleControl",
+        "#ExperimentalDesign",
+        "#LabMethods",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-19-1200-vehicle-control.jpg"
+      ],
+      "caption_file": "posts/2026-12-19-1200-vehicle-control-caption.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/6c246cbaa462be542b957e223db43cd2d5ce5199/posts/2026-12-19-1200-vehicle-control.jpg",
+      "evidence": [
+        "The NIH/NCATS Assay Guidance Manual recommends untreated or untreated-plus-vehicle controls as assay baselines when appropriate.",
+        "Assay Guidance Manual chapters advise determining solvent tolerance and keeping final vehicle concentration consistent across compared wells to reduce variability and artifacts.",
+        "NIH guidance for receptor-binding assays states that the chosen solvent level should be included in further testing, including controls.",
+        "Vehicle controls isolate one source of variation; they do not replace positive, untreated, or other design-appropriate controls."
+      ],
+      "published_at": "2026-12-19T20:00:54.000Z",
+      "instagram_media_id": "18119428553162283",
+      "instagram_permalink": "https://www.instagram.com/p/DhJIzo1jTXi/"
     }
   ],
-  "last_updated": "2026-12-19T16:04:20.000Z"
+  "last_updated": "2026-12-19T20:00:54.000Z"
 }

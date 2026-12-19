@@ -12223,7 +12223,45 @@
       "published_at": "2026-12-18T20:08:30.000Z",
       "instagram_media_id": "18139857916590581",
       "instagram_permalink": "https://www.instagram.com/p/DhGk3n4iOUv/"
+    },
+    {
+      "id": "347",
+      "date": "2026-12-18",
+      "subject": "Angiotensin IV (Ang-(3–8)): a six-amino-acid angiotensin fragment and high-affinity ligand at the IRAP-associated AT4 binding site",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational spotlight with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "6 AMINO ACIDS. ONE UNUSUAL TARGET.",
+      "angle": "A beginner-friendly spotlight explaining Angiotensin IV as the six-residue Ang-(3–8) fragment, its sequence and processing origin, and the identification of its high-affinity AT4 binding site as insulin-regulated aminopeptidase (IRAP), while keeping functional claims within preclinical evidence.",
+      "teaching_points": [
+        "Angiotensin IV is a hexapeptide—six amino acids long.",
+        "Its sequence is Val–Tyr–Ile–His–Pro–Phe.",
+        "It is also called Ang-(3–8), reflecting residues 3 through 8 of angiotensin II and its formation through aminopeptidase processing.",
+        "The high-affinity AT4 binding site for Angiotensin IV was identified as insulin-regulated aminopeptidase, or IRAP."
+      ],
+      "limitation": "Angiotensin IV and related compounds are used to study IRAP and angiotensin-fragment biology, but most functional findings come from laboratory and animal research. Binding to IRAP does not establish a clinical benefit in humans.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#AngiotensinIV",
+        "#PeptideScience",
+        "#IRAP",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-18-1600-angiotensin-iv-spotlight.jpg"
+      ],
+      "caption_file": "posts/2026-12-18-1600-angiotensin-iv-spotlight-caption.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/c19ee2343591cc74d86d62a00225a15f260f32d6/posts/2026-12-18-1600-angiotensin-iv-spotlight.jpg",
+      "evidence": [
+        "PubChem lists Angiotensin IV as the hexapeptide H-Val-Tyr-Ile-His-Pro-Phe-OH with sequence VYIHPF.",
+        "Renin–angiotensin-system literature describes Angiotensin IV as Ang-(3–8), produced by aminopeptidase processing of Angiotensin III or through direct processing of Angiotensin II.",
+        "Albiston et al. identified the high-affinity AT4 binding site by protein purification and peptide sequencing as insulin-regulated aminopeptidase (IRAP) and showed binding and catalytic inhibition in transfected-cell and biochemical experiments.",
+        "Reported cognitive and other functional findings are predominantly laboratory and animal research and do not establish human clinical efficacy."
+      ],
+      "published_at": "2026-12-19T00:00:48.000Z",
+      "instagram_media_id": "18121401752134436",
+      "instagram_permalink": "https://www.instagram.com/p/DhG_dm8DER3/"
     }
   ],
-  "last_updated": "2026-12-18T20:08:30.000Z"
+  "last_updated": "2026-12-19T00:00:48.000Z"
 }

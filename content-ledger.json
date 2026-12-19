@@ -12375,7 +12375,45 @@
       "published_at": "2026-12-19T20:00:54.000Z",
       "instagram_media_id": "18119428553162283",
       "instagram_permalink": "https://www.instagram.com/p/DhJIzo1jTXi/"
+    },
+    {
+      "id": "351",
+      "date": "2026-12-19",
+      "subject": "Salusin-beta: a 20-amino-acid endogenous peptide with unusual adhesion to common laboratory materials",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational spotlight with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "20 AMINO ACIDS. ONE STICKY LAB CHALLENGE.",
+      "angle": "A beginner-friendly spotlight explaining Salusin-beta as a 20-amino-acid peptide identified alongside 28-amino-acid salusin-alpha, with special emphasis on its strong adhesion to common laboratory materials and the resulting measurement challenge.",
+      "teaching_points": [
+        "Salusin-beta is a naturally occurring peptide made from 20 amino acids.",
+        "It was identified alongside salusin-alpha, a related 28-amino-acid peptide produced from the same precursor.",
+        "Salusin-beta can strongly adhere to polypropylene, glass, and polystyrene.",
+        "Most functional research has used biochemical, cell, and animal models involving cardiovascular signaling."
+      ],
+      "limitation": "The exact human receptor for salusin-beta remains unresolved, and most functional findings are preclinical. Its tendency to stick to labware can also complicate preparation and measurement.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#SalusinBeta",
+        "#PeptideScience",
+        "#LabMethods",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-19-1600-salusin-beta-spotlight.jpg"
+      ],
+      "caption_file": "posts/2026-12-19-1600-salusin-beta-spotlight-caption.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/8b7298a80ecb2805b5392c53008e642d78e96afb/posts/2026-12-19-1600-salusin-beta-spotlight.jpg",
+      "evidence": [
+        "The original discovery paper identified salusin-alpha and salusin-beta as related peptides of 28 and 20 amino acids, respectively.",
+        "The reported human salusin-beta sequence contains 20 residues.",
+        "A physicochemical study found that salusin-beta adheres to polypropylene, glass, and polystyrene, creating technical challenges in solution handling and measurement.",
+        "Review literature notes that the specific human receptor remains unidentified and that much of the functional evidence is biochemical, cellular, or animal research."
+      ],
+      "published_at": "2026-12-19T23:58:30.000Z",
+      "instagram_media_id": "18193384105412114",
+      "instagram_permalink": "https://www.instagram.com/p/DhJj_7NjI1c/"
     }
   ],
-  "last_updated": "2026-12-19T20:00:54.000Z"
+  "last_updated": "2026-12-19T23:58:30.000Z"
 }

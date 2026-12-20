@@ -12413,7 +12413,45 @@
       "published_at": "2026-12-19T23:58:30.000Z",
       "instagram_media_id": "18193384105412114",
       "instagram_permalink": "https://www.instagram.com/p/DhJj_7NjI1c/"
+    },
+    {
+      "id": "352",
+      "date": "2026-12-19",
+      "subject": "Cell passage number: tracking repeated subculture to manage passage-related changes and improve reproducibility",
+      "category": "Research and quality literacy",
+      "format": "Single-image black/red/chrome educational explainer with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "SAME CELL LINE. DIFFERENT PASSAGE.",
+      "angle": "A beginner-friendly explanation of passage number as the count of repeated cell subcultures, why cell characteristics can drift over time, and why recording a validated passage range supports more consistent cell-based experiments.",
+      "teaching_points": [
+        "Passage number generally counts how many times cells have been transferred into a fresh culture vessel.",
+        "With repeated passaging, cell morphology, growth rate, protein expression, and experimental responses can change.",
+        "Recording passage number makes experiments easier to compare and reproduce.",
+        "Using a tested passage range helps maintain more consistent cell performance."
+      ],
+      "limitation": "There is no universal passage number that is too high. The useful range depends on the cell line, culture conditions, and assay, and passage tracking does not replace cell-line authentication or contamination checks.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#CellCulture",
+        "#PassageNumber",
+        "#LabQuality",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-19-2000-cell-passage-number.jpg"
+      ],
+      "caption_file": "posts/2026-12-19-2000-cell-passage-number-caption.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/dc434f64a62544da6a25690ee8f77cdafeaafb3b/posts/2026-12-19-2000-cell-passage-number.jpg",
+      "evidence": [
+        "ATCC defines passage number generally as the number of times cells have been transferred from vessel to vessel or subcultured into a new vessel.",
+        "ATCC notes that high-passage cell lines can show changes in morphology, response to stimuli, growth rate, protein expression, and transfection efficiency.",
+        "ATCC recommends recording passage number and determining an acceptable passage range for consistent performance.",
+        "Guidelines emphasize that passage effects depend on cell line, origin, culture conditions, and application, so there is no universal cutoff."
+      ],
+      "published_at": "2026-12-20T04:06:25.000Z",
+      "instagram_media_id": "18123610460097918",
+      "instagram_permalink": "https://www.instagram.com/p/DhKAXmwDItf/"
     }
   ],
-  "last_updated": "2026-12-19T23:58:30.000Z"
+  "last_updated": "2026-12-20T04:06:25.000Z"
 }

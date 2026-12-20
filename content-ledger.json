@@ -12489,7 +12489,45 @@
       "published_at": "2026-12-20T16:06:58.000Z",
       "instagram_media_id": "18142759495643023",
       "instagram_permalink": "https://www.instagram.com/p/DhLS1Fvjv3u/"
+    },
+    {
+      "id": "354",
+      "date": "2026-12-20",
+      "subject": "Temperature excursions: why exposure outside a specified storage or transport range requires time-temperature history and product-specific stability evidence",
+      "category": "Research and quality literacy",
+      "format": "Single-image black/red/chrome educational explainer with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "OUTSIDE THE RANGE. NOT AUTOMATICALLY RUINED.",
+      "angle": "A beginner-friendly explanation that a temperature excursion is time outside a specified range, that both temperature and duration matter, and that formulation, packaging, full exposure history, and product-specific stability data are needed for a defensible quality assessment.",
+      "teaching_points": [
+        "A temperature excursion is exposure outside a specified storage or transport temperature range.",
+        "Both the temperature reached and the duration of exposure matter.",
+        "Formulation, packaging, and container closure can change how temperature exposure affects stability.",
+        "The complete exposure history should be compared with product-specific stability data."
+      ],
+      "limitation": "One temperature value cannot prove that product quality was preserved or lost. A defensible excursion assessment needs the full exposure history and stability evidence for the specific product and package.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#TemperatureExcursion",
+        "#ColdChain",
+        "#QualityControl",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-20-1200-temperature-excursion-literacy.jpg"
+      ],
+      "caption_file": "posts/2026-12-20-1200-temperature-excursion-literacy-caption.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/854a3df31d9b689a1d38b19e923fcb816daf167e/posts/2026-12-20-1200-temperature-excursion-literacy.jpg",
+      "evidence": [
+        "WHO defines a temperature excursion as exposure outside the prescribed storage or transport range, with ranges determined by the manufacturer from stability data.",
+        "USP notes that degradation depends on product stability, storage and shipping conditions, and packaging.",
+        "FDA explains that accelerated stability data can support evaluation of short-term excursions outside labeled storage conditions.",
+        "A single reading is insufficient because excursion assessment depends on the product-specific time-temperature history and relevant stability evidence."
+      ],
+      "published_at": "2026-12-20T20:01:32.000Z",
+      "instagram_media_id": "18040135469750310",
+      "instagram_permalink": "https://www.instagram.com/p/DhLtrJvjq3I/"
     }
   ],
-  "last_updated": "2026-12-20T16:06:58.000Z"
+  "last_updated": "2026-12-20T20:01:32.000Z"
 }

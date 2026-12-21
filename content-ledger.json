@@ -12603,6 +12603,45 @@
       "published_at": "2026-12-21T04:07:50.000Z",
       "instagram_media_id": "17908799562607376",
       "instagram_permalink": "https://www.instagram.com/p/DhMlUT0CnG2/"
+    },
+    {
+      "id": "357",
+      "date": "2026-12-21",
+      "subject": "Hepcidin: a 25-amino-acid liver peptide hormone that regulates cellular iron export through ferroportin",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome spotlight with one strong hook, four short plain-English facts, one evidence-limit panel, and a simple engagement question",
+      "headline": "HEPCIDIN: IRON’S TRAFFIC SIGNAL",
+      "angle": "A beginner-friendly spotlight on mature hepcidin as a 25-amino-acid peptide hormone produced mainly by hepatocytes and its interaction with the cellular iron exporter ferroportin.",
+      "teaching_points": [
+        "The mature form contains 25 amino acids.",
+        "Hepatocytes in the liver are its main source.",
+        "Hepcidin binds ferroportin, the cellular iron-export protein.",
+        "The interaction reduces iron movement from certain cells into the bloodstream.",
+        "Iron status, inflammation, and red-blood-cell production can influence hepcidin signaling."
+      ],
+      "limitation": "A hepcidin result is not a stand-alone explanation of iron status. Inflammation, kidney clearance, biological timing, and differences between assay methods can affect interpretation.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Hepcidin",
+        "#PeptideResearch",
+        "#IronBiology",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "2026-12-21-0800-hepcidin-spotlight.jpg"
+      ],
+      "caption_file": "2026-12-21-0800-hepcidin-spotlight-caption.txt",
+      "status": "published",
+      "public_media_url": "https://connectors.windsor.ai/media/u/Eh4dFUQhp4JlwKg4fYkS_w.jpg",
+      "evidence": [
+        "NCBI physiology guidance describes hepcidin as a liver-produced peptide hormone whose mature form has 25 amino acids.",
+        "Peer-reviewed reviews describe ferroportin as the cellular iron exporter and the hepcidin receptor.",
+        "Hepcidin binding promotes ferroportin internalization or degradation and reduces cellular iron export.",
+        "Hepcidin regulation and measured concentration are context-dependent, including iron status, inflammation, erythropoietic activity, renal clearance, and assay method."
+      ],
+      "published_at": "2026-12-21T16:06:12.000Z",
+      "instagram_media_id": "18136813102828111",
+      "instagram_permalink": "https://www.instagram.com/p/DhN3iTxDju0/"
     }
   ],
   "last_updated": "2026-12-21T04:07:50.000Z"

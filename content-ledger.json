@@ -12527,7 +12527,45 @@
       "published_at": "2026-12-20T20:01:32.000Z",
       "instagram_media_id": "18040135469750310",
       "instagram_permalink": "https://www.instagram.com/p/DhLtrJvjq3I/"
+    },
+    {
+      "id": "355",
+      "date": "2026-12-20",
+      "subject": "Endothelin-1 (ET-1): a 21-amino-acid, two-disulfide-bridge endogenous peptide processed from a 212-amino-acid precursor and signaling through ET-A and ET-B receptors",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome educational spotlight with one strong hook, four short facts, one evidence-limit strip, and a simple engagement question",
+      "headline": "21 AMINO ACIDS. TWO BRIDGES. TWO RECEPTORS.",
+      "angle": "A beginner-friendly introduction to Endothelin-1 as a compact 21-amino-acid endogenous signaling peptide, its two disulfide bridges, processing from a 212-amino-acid precursor through a big-endothelin intermediate, and activation of the ET-A and ET-B receptor subtypes.",
+      "teaching_points": [
+        "Mature human Endothelin-1 is 21 amino acids long.",
+        "Four cysteines form two intramolecular disulfide bridges.",
+        "ET-1 is processed from a larger 212-amino-acid precursor through a big-endothelin intermediate.",
+        "ET-1 activates two G-protein-coupled receptor subtypes, ET-A and ET-B."
+      ],
+      "limitation": "ET-1 responses depend on receptor subtype, tissue, concentration, and experimental model. A receptor mechanism or preclinical finding does not by itself establish a clinical outcome in humans.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Endothelin1",
+        "#PeptideScience",
+        "#ReceptorBiology",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-20-1600-endothelin-1-spotlight.jpg"
+      ],
+      "caption_file": "posts/2026-12-20-1600-endothelin-1-spotlight-caption.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/71900a244b9157a4a14032e4f945e615eb6d89f3/posts/2026-12-20-1600-endothelin-1-spotlight.jpg",
+      "evidence": [
+        "UniProt lists human preproendothelin-1 as a reviewed 212-amino-acid precursor that is processed into big endothelin-1 and mature endothelin-1.",
+        "Structural studies describe mature ET-1 as a 21-amino-acid peptide with two intramolecular disulfide bridges.",
+        "IUPHAR identifies endothelins as endogenous 21-amino-acid peptides that activate the ET-A and ET-B G-protein-coupled receptor family.",
+        "Observed effects depend on receptor subtype, tissue, concentration, and study model, so mechanistic findings should not be treated as established human clinical outcomes."
+      ],
+      "published_at": "2026-12-21T00:01:19.000Z",
+      "instagram_media_id": "18085678673383658",
+      "instagram_permalink": "https://www.instagram.com/p/DhMJGpsiB8_/"
     }
   ],
-  "last_updated": "2026-12-20T20:01:32.000Z"
+  "last_updated": "2026-12-21T00:01:19.000Z"
 }

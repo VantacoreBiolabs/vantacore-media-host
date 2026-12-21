@@ -12642,6 +12642,44 @@
       "published_at": "2026-12-21T16:06:12.000Z",
       "instagram_media_id": "18136813102828111",
       "instagram_permalink": "https://www.instagram.com/p/DhN3iTxDju0/"
+    },
+    {
+      "id": "358",
+      "date": "2026-12-21",
+      "subject": "Pipette calibration: checking delivered volume, accuracy, precision, and gravimetric verification",
+      "category": "Research and quality literacy",
+      "format": "Single-image black/red/chrome laboratory infographic with one strong hook, four short plain-English facts, one evidence-limit panel, and a simple engagement question",
+      "headline": "MICROLITERS. MAJOR CONSEQUENCES.",
+      "angle": "A beginner-friendly explanation of why pipette calibration matters, distinguishing accuracy from precision and introducing gravimetric volume checks.",
+      "teaching_points": [
+        "Calibration checks whether the selected volume matches the volume actually delivered.",
+        "Accuracy describes closeness to the intended target.",
+        "Precision describes repeatability across transfers.",
+        "Gravimetric checks can determine delivered volume by weighing water and accounting for density."
+      ],
+      "limitation": "There is no universal recalibration interval for every pipette. The appropriate schedule depends on use, instrument stability, environmental conditions, method requirements, and quality-system procedures.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#PipetteCalibration",
+        "#LabQuality",
+        "#ResearchBasics",
+        "#AssayDevelopment"
+      ],
+      "media": [
+        "2026-12-21-1200-pipette-calibration.jpg"
+      ],
+      "caption_file": "2026-12-21-1200-pipette-calibration-caption.txt",
+      "status": "published",
+      "public_media_url": "https://connectors.windsor.ai/media/u/KPt2CBx3TsS0JpiehuM6Mg.jpg",
+      "evidence": [
+        "ISO 8655-2:2022 specifies metrological requirements and maximum permissible errors for piston-operated pipettes.",
+        "ISO 8655-6:2022 specifies a gravimetric reference measurement procedure for determining delivered volume.",
+        "NIST guidance explains that volumetric transfer performance depends on pipette type, tip selection, technique, liquid properties, and operating conditions.",
+        "NIST does not prescribe one universal recalibration interval; intervals depend on requirements, stability, environment, and measurement assurance data."
+      ],
+      "published_at": "2026-12-21T20:02:57.000Z",
+      "instagram_media_id": "18088649744713474",
+      "instagram_permalink": "https://www.instagram.com/p/DhOSoV5DJkW/"
     }
   ],
   "last_updated": "2026-12-21T04:07:50.000Z"

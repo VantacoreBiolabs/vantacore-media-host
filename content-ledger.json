@@ -12565,7 +12565,45 @@
       "published_at": "2026-12-21T00:01:19.000Z",
       "instagram_media_id": "18085678673383658",
       "instagram_permalink": "https://www.instagram.com/p/DhMJGpsiB8_/"
+    },
+    {
+      "id": "356",
+      "date": "2026-12-20",
+      "subject": "Kinetic versus endpoint assays: repeated measurements that reveal reaction progress and rate compared with one measurement at a defined time",
+      "category": "Easy A-vs-B assay comparison",
+      "format": "Single-image black/red/chrome side-by-side comparison with one strong hook, three paired plain-English distinctions, one evidence-limit strip, and a simple engagement question",
+      "headline": "SAME REACTION. DIFFERENT VIEW.",
+      "angle": "A beginner-friendly comparison of kinetic assays, which repeatedly measure a signal over time to reveal reaction progress and rate, with endpoint assays, which capture one signal value at a defined time for a simpler final snapshot.",
+      "teaching_points": [
+        "A kinetic assay reads the signal repeatedly over time.",
+        "Repeated readings can show reaction progress, curve shape, and rate.",
+        "An endpoint assay takes one measurement at a defined time.",
+        "An endpoint snapshot can simplify the workflow, but the chosen timing still matters."
+      ],
+      "limitation": "Neither format is automatically better for every assay. The right choice depends on the reaction, validated measurement window, signal stability, sampling frequency, and instrument capability.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#KineticAssay",
+        "#EndpointAssay",
+        "#AssayDevelopment",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "posts/2026-12-20-2000-kinetic-vs-endpoint-assay.jpg"
+      ],
+      "caption_file": "posts/2026-12-20-2000-kinetic-vs-endpoint-assay-caption.txt",
+      "status": "published",
+      "public_media_url": "https://raw.githubusercontent.com/VantacoreBiolabs/vantacore-media-host/1446291cfd2cf92340788c8c448d51ec74bc1abd/posts/2026-12-20-2000-kinetic-vs-endpoint-assay.jpg",
+      "evidence": [
+        "The NIH Assay Guidance Manual describes real-time or continuous read modalities as serial measurements of the same reaction vessel, enabling multiple time points.",
+        "The same guidance notes that endpoint approaches require a separate final measurement and can conceal time-dependent reaction behavior.",
+        "Instrument guidance defines kinetic response from several measurement points and endpoint response from one measurement point.",
+        "Format choice depends on reaction kinetics, sampling frequency, signal stability, assay window, and instrument capability."
+      ],
+      "published_at": "2026-12-21T04:07:50.000Z",
+      "instagram_media_id": "17908799562607376",
+      "instagram_permalink": "https://www.instagram.com/p/DhMlUT0CnG2/"
     }
   ],
-  "last_updated": "2026-12-21T00:01:19.000Z"
+  "last_updated": "2026-12-21T04:07:50.000Z"
 }

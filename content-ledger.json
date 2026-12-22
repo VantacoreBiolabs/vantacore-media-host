@@ -12757,6 +12757,45 @@
       "published_at": "2026-12-22T04:05:53.000Z",
       "instagram_media_id": "18121162643595692",
       "instagram_permalink": "https://www.instagram.com/p/DhPJ5kdDGDD/"
+    },
+    {
+      "id": "361",
+      "date": "2026-12-22",
+      "subject": "Met-enkephalin ([Met5]enkephalin): a five-amino-acid endogenous opioid neuropeptide processed from proenkephalin",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome spotlight with one strong hook, five short plain-English facts, one evidence-limit panel, and a simple engagement question",
+      "headline": "FIVE AMINO ACIDS. ONE NATIVE SIGNAL.",
+      "angle": "A beginner-friendly sequence-first spotlight on Met-enkephalin as the Tyr–Gly–Gly–Phe–Met pentapeptide processed from proenkephalin and rapidly degraded by peptidases.",
+      "teaching_points": [
+        "Met-enkephalin has the sequence Tyr–Gly–Gly–Phe–Met.",
+        "It is processed from the larger proenkephalin precursor.",
+        "Endogenous opioid means it is a body-made signaling peptide, not an outside drug.",
+        "It can interact with delta and mu opioid receptors.",
+        "Peptidase enzymes rapidly break down the native peptide."
+      ],
+      "limitation": "Receptor activity and preclinical findings do not establish a treatment or predict a clinical outcome. Met-enkephalin is short-lived, and its biology depends on where, when, and how it is released.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#MetEnkephalin",
+        "#Neuropeptide",
+        "#PeptideResearch",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "2026-12-22-0800-met-enkephalin-spotlight.jpg"
+      ],
+      "caption_file": "2026-12-22-0800-met-enkephalin-spotlight-caption.txt",
+      "status": "published",
+      "public_media_url": "https://connectors.windsor.ai/media/u/Ik6nlLmNTePhEZlwsoloEw.jpg",
+      "evidence": [
+        "NCBI physiology guidance identifies Met-enkephalin as the pentapeptide Tyr-Gly-Gly-Phe-Met.",
+        "The human PENK gene encodes a precursor processed into Met-enkephalin and other peptide products.",
+        "Met-enkephalin interacts with delta- and mu-type opioid receptors.",
+        "Enkephalins are rapidly hydrolyzed by several peptide-degrading enzymes, making native signaling short-lived."
+      ],
+      "published_at": "2026-12-22T16:05:47.000Z",
+      "instagram_media_id": "18155928856658634",
+      "instagram_permalink": "https://www.instagram.com/p/DhQcSR1jjo5/"
     }
   ],
   "last_updated": "2026-12-21T04:07:50.000Z"

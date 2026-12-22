@@ -12719,6 +12719,44 @@
       "published_at": "2026-12-22T00:04:38.000Z",
       "instagram_media_id": "18112386724952368",
       "instagram_permalink": "https://www.instagram.com/p/DhOuR5ECgb6/"
+    },
+    {
+      "id": "360",
+      "date": "2026-12-21",
+      "subject": "Affinity versus avidity: the strength of one binding-site interaction compared with the combined strength of multiple binding contacts",
+      "category": "Easy A-vs-B beginner binding comparison",
+      "format": "Single-image black/red/chrome side-by-side comparison with one strong hook, three plain-English distinctions, one evidence-limit panel, and a simple engagement question",
+      "headline": "AFFINITY ≠ AVIDITY",
+      "angle": "A beginner-friendly comparison of affinity as one binding site interacting with one target site and avidity as the combined hold created by multiple simultaneous interactions.",
+      "teaching_points": [
+        "Affinity is the strength of one binding site interacting with one target site.",
+        "Avidity is the combined strength created by multiple binding interactions.",
+        "High avidity can arise from several modest-affinity contacts working together.",
+        "Valency, binding-site spacing, and target density can all influence avidity."
+      ],
+      "limitation": "Avidity is strongly affected by assay format, surface density, and molecular geometry. Values measured in different experimental setups are not automatically interchangeable.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Affinity",
+        "#Avidity",
+        "#AntibodyResearch",
+        "#ResearchBasics"
+      ],
+      "media": [
+        "2026-12-21-2000-affinity-vs-avidity.jpg"
+      ],
+      "caption_file": "2026-12-21-2000-affinity-vs-avidity-caption.txt",
+      "status": "published",
+      "public_media_url": "https://connectors.windsor.ai/media/u/6Gh7l-EBY9M96vHZ9b07zg.jpg",
+      "evidence": [
+        "NCBI Immunobiology defines antibody affinity as the strength of a monovalent ligand binding to a single antigen-binding site.",
+        "The same source defines avidity as the overall binding strength of the whole antibody-antigen interaction.",
+        "Multivalent binding can produce high avidity even when each individual binding site has modest affinity.",
+        "Avidity depends on valency, binding-site arrangement, antigen density, and experimental format."
+      ],
+      "published_at": "2026-12-22T04:05:53.000Z",
+      "instagram_media_id": "18121162643595692",
+      "instagram_permalink": "https://www.instagram.com/p/DhPJ5kdDGDD/"
     }
   ],
   "last_updated": "2026-12-21T04:07:50.000Z"

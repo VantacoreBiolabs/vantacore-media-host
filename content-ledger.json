@@ -12796,7 +12796,43 @@
       "published_at": "2026-12-22T16:05:47.000Z",
       "instagram_media_id": "18155928856658634",
       "instagram_permalink": "https://www.instagram.com/p/DhQcSR1jjo5/"
+    },
+    {
+      "id": "362",
+      "date": "2026-12-22",
+      "subject": "Autofluorescence: why a sample can glow before the assay signal",
+      "category": "Beginner concept and research-quality literacy",
+      "format": "Single-image black/red/chrome explainer with one strong hook, four short plain-English facts, one evidence-limit panel, and a simple engagement question",
+      "headline": "THE SAMPLE GLOWED FIRST.",
+      "angle": "A beginner-friendly explanation of endogenous sample fluorescence as assay background, why it can hide dim signals, and how an unstained control at matching settings reveals it.",
+      "teaching_points": [
+        "Some cells, tissues, and compounds can emit fluorescence without an added label.",
+        "That natural glow becomes background in a fluorescence measurement.",
+        "High background can reduce contrast and mask a weak assay signal.",
+        "An unstained or untreated control imaged with the same settings helps measure what was already glowing."
+      ],
+      "limitation": "Autofluorescence varies with sample type, preparation, wavelength, and instrument settings, so any correction or separation method must be validated for the specific assay.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Autofluorescence",
+        "#FluorescenceMicroscopy",
+        "#LabQuality",
+        "#ResearchBasics"
+      ],
+      "media": [
+        "2026-12-22-autofluorescence-basics.jpg"
+      ],
+      "status": "published",
+      "public_media_url": "https://connectors.windsor.ai/media/u/IjOVJ15zShqcPJ43Q4SU3g.jpg",
+      "evidence": [
+        "NCBI Bookshelf: Interference and Artifacts in High-content Screening—intrinsic autofluorescence can reduce signal window and sensitivity; unstained and untreated controls are recommended.",
+        "Designing a rigorous microscopy experiment (PMC6504886)—unlabeled controls are required to distinguish autofluorescence from intended label.",
+        "Controls for Immunocytochemistry (PMC3201116)—control slides should be evaluated using the same microscope intensity and exposure settings as labeled samples."
+      ],
+      "published_at": "2026-12-22T20:07:25.000Z",
+      "instagram_media_id": "18019010132763310",
+      "instagram_permalink": "https://www.instagram.com/p/DhQ37ZhiGme/"
     }
   ],
-  "last_updated": "2026-12-21T04:07:50.000Z"
+  "last_updated": "2026-12-22T20:07:25.000Z"
 }

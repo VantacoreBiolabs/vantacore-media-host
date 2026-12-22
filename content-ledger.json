@@ -12680,6 +12680,45 @@
       "published_at": "2026-12-21T20:02:57.000Z",
       "instagram_media_id": "18088649744713474",
       "instagram_permalink": "https://www.instagram.com/p/DhOSoV5DJkW/"
+    },
+    {
+      "id": "359",
+      "date": "2026-12-21",
+      "subject": "RFRP-3 (neuropeptide VF): an eight-amino-acid amidated RFamide peptide cleaved from the NPVF precursor and signaling through GPR147/NPFFR1",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome spotlight with one strong hook, five short plain-English facts, one evidence-limit panel, and a simple engagement question",
+      "headline": "8 AMINO ACIDS. STILL A BIG MYSTERY.",
+      "angle": "A beginner-friendly spotlight on human RFRP-3 as an eight-amino-acid RFamide neuropeptide derived from the NPVF precursor and studied in hypothalamic-pituitary signaling.",
+      "teaching_points": [
+        "Human RFRP-3 is an eight-amino-acid amidated peptide.",
+        "Its sequence ends with the RF-amide motif.",
+        "It is cleaved from a larger precursor encoded by the NPVF gene.",
+        "It binds GPR147, also known as NPFFR1.",
+        "Researchers study this signaling system in the hypothalamic-pituitary network."
+      ],
+      "limitation": "Human tissue studies confirm RFRP-3 and its receptor, but much of the detailed functional evidence comes from animal models and cultured cells. Results can vary by species and physiological context.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#RFRP3",
+        "#Neuropeptide",
+        "#PeptideResearch",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "2026-12-21-1600-rfrp3-spotlight.jpg"
+      ],
+      "caption_file": "2026-12-21-1600-rfrp3-spotlight-caption.txt",
+      "status": "published",
+      "public_media_url": "https://connectors.windsor.ai/media/u/AaHurfvhe_nAX78Fb1VDSQ.jpg",
+      "evidence": [
+        "A primary human hypothalamic study identified RFRP-3 as VPNLPQRF-NH2 by mass spectrometry.",
+        "The reviewed human NPVF precursor is processed into multiple peptide chains including neuropeptide VF/RFRP-3.",
+        "Human hypothalamus and pituitary express the cognate receptor GPR147/NPFFR1.",
+        "Much of the functional evidence for reproductive-axis modulation derives from animal models and cultured cells, with species- and context-dependent results."
+      ],
+      "published_at": "2026-12-22T00:04:38.000Z",
+      "instagram_media_id": "18112386724952368",
+      "instagram_permalink": "https://www.instagram.com/p/DhOuR5ECgb6/"
     }
   ],
   "last_updated": "2026-12-21T04:07:50.000Z"

@@ -12948,7 +12948,39 @@
       "published_at": "2026-12-23T16:02:16.000Z",
       "instagram_media_id": "17942099196406620",
       "instagram_permalink": "https://www.instagram.com/p/DhTAqk-CBkj/"
+    },
+    {
+      "id": "366",
+      "date": "2026-12-23",
+      "subject": "Fold change: reading a ratio against a baseline",
+      "category": "Beginner concept and research literacy",
+      "format": "Single-image black/red/chrome explainer",
+      "headline": "TWO-FOLD OF WHAT?",
+      "angle": "1×, 2× and 0.5× at a glance; equal fold changes can hide different absolute increases.",
+      "teaching_points": [
+        "Fold change is a comparison to a reference value.",
+        "1× is unchanged, 2× is double, and 0.5× is half.",
+        "5 to 10 and 50 to 100 both double."
+      ],
+      "limitation": "A ratio alone does not show the absolute increase or the reliability of the result.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#FoldChange",
+        "#DataLiteracy",
+        "#ResearchBasics",
+        "#ScienceExplained"
+      ],
+      "media": [
+        "2026-12-23-fold-change.jpg"
+      ],
+      "status": "published",
+      "evidence": [
+        "Utah State University Bioinformatics Facility FAQ: https://bioinfocore.usu.edu/faq"
+      ],
+      "published_at": "2026-12-23T20:03:40.000Z",
+      "instagram_media_id": "17984159613154334",
+      "instagram_permalink": "https://www.instagram.com/p/DhTcS3mCHo5/"
     }
   ],
-  "last_updated": "2026-12-23T16:02:16.000Z"
+  "last_updated": "2026-12-23T20:03:40.000Z"
 }

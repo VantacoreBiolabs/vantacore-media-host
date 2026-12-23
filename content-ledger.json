@@ -12911,7 +12911,44 @@
       "published_at": "2026-12-23T04:00:42.000Z",
       "instagram_media_id": "17903589600395071",
       "instagram_permalink": "https://www.instagram.com/p/DhRuGmsjKSR/"
+    },
+    {
+      "id": "365",
+      "date": "2026-12-23",
+      "subject": "Galanin: a 30-amino-acid non-amidated human neuropeptide processed from preprogalanin and signaling through GALR1, GALR2, and GALR3",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome spotlight with one strong hook, four short plain-English facts, one species-specific evidence-limit panel, and a simple engagement question",
+      "headline": "30 AMINO ACIDS. 3 RECEPTORS.",
+      "angle": "A beginner-friendly human-galanin spotlight emphasizing its 30-residue non-amidated structure, 123-residue precursor, conserved N-terminal region, and three-receptor GPCR family.",
+      "teaching_points": [
+        "Human galanin is a 30-amino-acid neuropeptide.",
+        "Unlike many nonhuman galanins, human galanin is not C-terminally amidated.",
+        "A 123-residue preprogalanin precursor is processed into the mature signal.",
+        "The N-terminal 14–15 residues are highly conserved across many species.",
+        "Galanin signals through the GPCRs GALR1, GALR2, and GALR3."
+      ],
+      "limitation": "Species matters: many nonhuman galanins are 29 residues long and C-terminally amidated. Findings from one species may not translate directly to another, and receptor activity alone does not establish a treatment.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Galanin",
+        "#Neuropeptide",
+        "#PeptideResearch",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "2026-12-23-0800-galanin-spotlight.jpg"
+      ],
+      "status": "published",
+      "public_media_url": "https://connectors.windsor.ai/media/u/jUBD65EZ1_uKE4ULgKIjuQ.jpg",
+      "evidence": [
+        "Bersani et al., FEBS Letters (1991), PMID 1722333: pituitary human galanin is a 30-residue nonamidated neuropeptide.",
+        "IUPHAR/BPS Concise Guide to Pharmacology 2025/26: human galanin is 30 amino acids and non-amidated, with GALR1, GALR2, and GALR3 receptor-family pharmacology.",
+        "Neuropeptidergic Control of Feeding: Focus on the Galanin Family (PMCID PMC7961366): the human GAL gene is translated as a 123-amino-acid precursor containing galanin and GMAP."
+      ],
+      "published_at": "2026-12-23T16:02:16.000Z",
+      "instagram_media_id": "17942099196406620",
+      "instagram_permalink": "https://www.instagram.com/p/DhTAqk-CBkj/"
     }
   ],
-  "last_updated": "2026-12-23T04:00:42.000Z"
+  "last_updated": "2026-12-23T16:02:16.000Z"
 }

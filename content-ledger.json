@@ -12868,7 +12868,50 @@
       "published_at": "2026-12-23T00:05:58.000Z",
       "instagram_media_id": "18042504566903796",
       "instagram_permalink": "https://www.instagram.com/p/DhRTPEujYj2/"
+    },
+    {
+      "id": "364",
+      "date": "2026-12-22",
+      "subject": "Intra-assay versus inter-assay precision: agreement among repeated measurements within one analytical run compared with consistency across separate runs",
+      "category": "Easy A-vs-B research-quality comparison",
+      "format": "Three-slide black/red/chrome carousel: comparison hook, same-run precision, between-run precision with evidence-limit panel",
+      "headline": "ONE RUN ≠ MANY RUNS.",
+      "angle": "A beginner-friendly comparison of short-term within-run repeatability with broader between-run consistency across days, analysts, equipment, or other assay conditions.",
+      "teaching_points": [
+        "Intra-assay precision asks whether repeated measurements agree within the same analytical run.",
+        "Inter-assay precision asks whether results remain consistent across separate runs.",
+        "Within-run measurements reveal short-term repeatability under closely matched conditions.",
+        "Between-run measurements can reveal drift or variation across days, analysts, equipment, or reagent conditions.",
+        "Coefficient of variation or standard deviation commonly summarizes imprecision."
+      ],
+      "limitation": "An assay can look precise within one run yet shift between runs. Both should be evaluated, and acceptable variation depends on the method, concentration level, and intended purpose.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#AssayValidation",
+        "#LabQuality",
+        "#ResearchMethods",
+        "#ScienceExplained"
+      ],
+      "media": [
+        "2026-12-22-2000-intra-inter-01.jpg",
+        "2026-12-22-2000-intra-inter-02.jpg",
+        "2026-12-22-2000-intra-inter-03.jpg"
+      ],
+      "status": "published",
+      "public_media_urls": [
+        "https://connectors.windsor.ai/media/u/RwPxS_j0asgPABew9GUOhA.jpg",
+        "https://connectors.windsor.ai/media/u/-XmabI7igbPs_iqiY02O2Q.jpg",
+        "https://connectors.windsor.ai/media/u/hElPnSVkH773X4BwLNrzOg.jpg"
+      ],
+      "evidence": [
+        "EMA bioanalytical method-validation guideline: precision is the closeness of repeated analyte measurements and should be demonstrated within one run and between different runs.",
+        "ICH M10 / FDA bioanalytical method-validation guidance: bioanalytical assays should be appropriately characterized and validated for their intended purpose.",
+        "Verification of quantitative analytical methods in medical laboratories (PMCID PMC8199534): precision can be assessed as within-run repeatability and between-run intermediate precision using SD and CV."
+      ],
+      "published_at": "2026-12-23T04:00:42.000Z",
+      "instagram_media_id": "17903589600395071",
+      "instagram_permalink": "https://www.instagram.com/p/DhRuGmsjKSR/"
     }
   ],
-  "last_updated": "2026-12-23T00:05:58.000Z"
+  "last_updated": "2026-12-23T04:00:42.000Z"
 }

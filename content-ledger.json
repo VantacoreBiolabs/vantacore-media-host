@@ -12832,7 +12832,43 @@
       "published_at": "2026-12-22T20:07:25.000Z",
       "instagram_media_id": "18019010132763310",
       "instagram_permalink": "https://www.instagram.com/p/DhQ37ZhiGme/"
+    },
+    {
+      "id": "363",
+      "date": "2026-12-22",
+      "subject": "Gastrin-releasing peptide (GRP): a 27-amino-acid C-terminally amidated bombesin-family neuropeptide processed from preproGRP and signaling mainly through GRPR/BB2",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome spotlight with one strong hook, four short plain-English facts, one evidence-limit panel, and a simple engagement question",
+      "headline": "27 AMINO ACIDS. ONE RECEPTOR SIGNAL.",
+      "angle": "A beginner-friendly structure-to-receptor introduction to mature GRP, its larger precursor, bombesin-family relationship, and principal GRPR/BB2 receptor.",
+      "teaching_points": [
+        "Mature gastrin-releasing peptide is 27 amino acids long and C-terminally amidated.",
+        "Cells process GRP from a much larger preproGRP precursor.",
+        "GRP belongs to the mammalian bombesin-like peptide family.",
+        "Its principal receptor, GRPR/BB2, is a seven-transmembrane G-protein-coupled receptor."
+      ],
+      "limitation": "A peptide–receptor match explains a signaling pathway, not a treatment. GRP biology and experimental findings vary by tissue, model, and context.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#GastrinReleasingPeptide",
+        "#Neuropeptide",
+        "#PeptideResearch",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "2026-12-22-1600-grp-spotlight.jpg"
+      ],
+      "status": "published",
+      "public_media_url": "https://connectors.windsor.ai/media/u/D0vsvLojhz2qv5-PuxBGbA.jpg",
+      "evidence": [
+        "Spindel et al., PNAS (1984), PMID 6207529: human GRP mRNA encodes a 148-amino-acid precursor containing 27- or 28-amino-acid GRP and a glycine used for C-terminal amidation.",
+        "Peptide processing and biology in human disease (PMCID PMC2652633): proGRP processing produces amidated GRP1-27.",
+        "NCBI Bookshelf: GRP is a 27-amino-acid mammalian bombesin-like peptide and GRPR/BB2 is a seven-transmembrane G-protein-coupled receptor."
+      ],
+      "published_at": "2026-12-23T00:05:58.000Z",
+      "instagram_media_id": "18042504566903796",
+      "instagram_permalink": "https://www.instagram.com/p/DhRTPEujYj2/"
     }
   ],
-  "last_updated": "2026-12-22T20:07:25.000Z"
+  "last_updated": "2026-12-23T00:05:58.000Z"
 }

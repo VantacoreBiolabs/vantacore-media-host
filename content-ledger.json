@@ -12980,7 +12980,40 @@
       "published_at": "2026-12-23T20:03:40.000Z",
       "instagram_media_id": "17984159613154334",
       "instagram_permalink": "https://www.instagram.com/p/DhTcS3mCHo5/"
+    },
+    {
+      "id": "367",
+      "date": "2026-12-23",
+      "subject": "Carnosine: a naturally occurring muscle dipeptide made of beta-alanine and histidine",
+      "category": "Individual peptide spotlight",
+      "format": "Single-image black/red/chrome spotlight",
+      "headline": "TWO BUILDING BLOCKS. ONE MUSCLE BUFFER.",
+      "angle": "Use carnosine to explain what a dipeptide is and how a chemical buffer in muscle is distinct from proof of improved performance.",
+      "teaching_points": [
+        "Beta-alanine and histidine are linked to make carnosine.",
+        "Carnosine occurs naturally in skeletal muscle.",
+        "Carnosine helps buffer changes in acidity."
+      ],
+      "limitation": "A buffering role alone does not establish an exercise performance benefit.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Carnosine",
+        "#Dipeptide",
+        "#MusclePhysiology",
+        "#PeptideEducation"
+      ],
+      "media": [
+        "2026-12-23-carnosine-spotlight.jpg"
+      ],
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/28106620/",
+        "https://pubmed.ncbi.nlm.nih.gov/3968004/"
+      ],
+      "status": "published",
+      "published_at": "2026-12-23T23:57:12.000Z",
+      "instagram_media_id": "18480042214143888",
+      "instagram_permalink": "https://www.instagram.com/p/DhT3BOIiCGK/"
     }
   ],
-  "last_updated": "2026-12-23T20:03:40.000Z"
+  "last_updated": "2026-12-23T23:57:12.000Z"
 }

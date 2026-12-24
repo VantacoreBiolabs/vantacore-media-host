@@ -13120,6 +13120,42 @@
       "published_at": "2026-12-24T16:03:55.000Z",
       "instagram_media_id": "18457634686135553",
       "instagram_permalink": "https://www.instagram.com/p/DhVlpt0CBbE/"
+    },
+    {
+      "id": "371",
+      "date": "2026-12-24",
+      "subject": "GHK-Cu: the chemistry behind its blue color",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome cinematic educational infographic with blue copper accent",
+      "headline": "WHY IS IT BLUE?",
+      "angle": "Revisit GHK-Cu from the optical chemistry angle: copper binding and visible absorption, variable appearance, and why color alone is not quality evidence.",
+      "teaching_points": [
+        "GHK contains glycine, histidine and lysine.",
+        "GHK binds copper(II).",
+        "The copper complex absorbs visible light and can appear blue or blue-violet.",
+        "Shade may vary with concentration and chemical conditions."
+      ],
+      "limitation": "Color does not demonstrate chemical identity, purity, sterility or effectiveness. Human safety data for injectable GHK-Cu are limited according to FDA.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#GHKCu",
+        "#CopperPeptides",
+        "#PeptideEducation",
+        "#PeptideScience"
+      ],
+      "media": [
+        "generated_images/exec-4bf85224-4c52-432b-b2df-05d51a36bf3d.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/HcyJqUMS9zuVjk7xbTNDAw.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/21780203/",
+        "https://www.nature.com/articles/s41467-025-61141-1",
+        "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+      ],
+      "status": "published",
+      "published_at": "2026-12-24T20:06:59.000Z",
+      "instagram_media_id": "18050578148835462",
+      "instagram_permalink": "https://www.instagram.com/p/DhWBen4jOcT/"
     }
   ],
   "last_updated": "2026-12-24T04:03:46.000Z"

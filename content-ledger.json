@@ -13013,7 +13013,41 @@
       "published_at": "2026-12-23T23:57:12.000Z",
       "instagram_media_id": "18480042214143888",
       "instagram_permalink": "https://www.instagram.com/p/DhT3BOIiCGK/"
+    },
+    {
+      "id": "368",
+      "date": "2026-12-23",
+      "subject": "Photobleaching: when imaging light itself makes a fluorescent label fade",
+      "category": "Research and quality literacy",
+      "format": "Single black/red/chrome image",
+      "headline": "WHY DID THE GLOW FADE?",
+      "angle": "Bright and dim versions of the same illustrative sample highlight how light exposure can mimic a loss of the measured target in time-lapse images.",
+      "teaching_points": [
+        "Fluorescent labels glow when illuminated.",
+        "Illumination can permanently reduce their glow.",
+        "Later frames can dim without a change in the target amount.",
+        "Less light exposure can help slow the fading."
+      ],
+      "limitation": "A fading image alone does not identify the cause; a stable fluorescent control can help assess photobleaching.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Photobleaching",
+        "#FluorescenceMicroscopy",
+        "#ResearchLiteracy",
+        "#LabBasics"
+      ],
+      "media": [
+        "2026-12-23-photobleaching.jpg"
+      ],
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/27485088/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6504886/"
+      ],
+      "status": "published",
+      "published_at": "2026-12-24T04:03:46.000Z",
+      "instagram_media_id": "18075249047613963",
+      "instagram_permalink": "https://www.instagram.com/p/DhUTPLViKGI/"
     }
   ],
-  "last_updated": "2026-12-23T23:57:12.000Z"
+  "last_updated": "2026-12-24T04:03:46.000Z"
 }

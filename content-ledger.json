@@ -13156,7 +13156,43 @@
       "published_at": "2026-12-24T20:06:59.000Z",
       "instagram_media_id": "18050578148835462",
       "instagram_permalink": "https://www.instagram.com/p/DhWBen4jOcT/"
+    },
+    {
+      "id": "372",
+      "date": "2026-12-24",
+      "subject": "Tirzepatide: what the SURMOUNT-OSA human trials measured",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "WHAT DID SLEEP APNEA TRIALS MEASURE?",
+      "angle": "Explains AHI, two human randomized trials, 52-week follow-up and approved Zepbound indication, distinguishing unapproved formulations.",
+      "teaching_points": [
+        "Two randomized placebo-controlled human trials included 469 adults with obesity and moderate to severe obstructive sleep apnea.",
+        "Researchers counted breathing interruptions per hour of sleep using AHI.",
+        "At 52 weeks, AHI reductions were greater with tirzepatide than placebo.",
+        "Tirzepatide activates GIP and GLP-1 receptors; weight reduction is an important part of the observed improvement."
+      ],
+      "limitation": "FDA approval applies only to approved product and specified conditions; unapproved versions not reviewed, individual results and safety vary.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Tirzepatide",
+        "#PeptideEducation",
+        "#SleepApnea",
+        "#ClinicalResearch"
+      ],
+      "media": [
+        "generated_images/exec-9d2b3aa8-6c8f-487d-b33d-2ab947c2d55c.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/P5z1BxY47m0lbiT0vyrrDQ.jpg",
+      "evidence": [
+        "https://www.fda.gov/news-events/press-announcements/fda-approves-first-medication-obstructive-sleep-apnea",
+        "https://pubmed.ncbi.nlm.nih.gov/38912654/",
+        "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
+      ],
+      "status": "published",
+      "published_at": "2026-12-24T23:57:36.000Z",
+      "instagram_media_id": "17975766959961527",
+      "instagram_permalink": "https://www.instagram.com/p/DhWb2_GiOBG/"
     }
   ],
-  "last_updated": "2026-12-24T04:03:46.000Z"
+  "last_updated": "2026-12-24T23:57:36.000Z"
 }

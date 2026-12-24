@@ -13083,6 +13083,43 @@
       "published_at": "2026-12-24T04:51:28.000Z",
       "instagram_media_id": "18192122320420375",
       "instagram_permalink": "https://www.instagram.com/p/DhUYtKsDcw6/"
+    },
+    {
+      "id": "370",
+      "date": "2026-12-24",
+      "subject": "TB-500 fragment versus full-length thymosin β4",
+      "category": "Direct peptide comparison",
+      "format": "Single black/red/chrome cinematic infographic",
+      "headline": "A FRAGMENT IS NOT THE WHOLE.",
+      "angle": "Compare the chemically defined seven-residue TB-500 fragment with 43-residue thymosin β4, highlighting sequence identity, ambiguous labels, and why evidence cannot transfer between distinct molecules.",
+      "teaching_points": [
+        "Full-length thymosin β4 is 43 amino acids.",
+        "Chemically defined TB-500 is a seven-amino-acid fragment.",
+        "The sequence corresponds to positions 17–23 of thymosin β4, in a region involved in actin interaction.",
+        "Analyses have reported inconsistent contents under the TB-500 label."
+      ],
+      "limitation": "Full-length peptide findings do not establish safety or effectiveness for the fragment. TB-500 is not FDA-approved and FDA identified inadequate human data.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#TB500",
+        "#ThymosinBeta4",
+        "#PeptideEducation",
+        "#PeptideScience"
+      ],
+      "media": [
+        "generated_images/exec-4cd31ac3-d554-46d3-be3e-a294eee2a06f.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/c3EStOChgIX6AEHV7zZSRw.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/22962027/",
+        "https://www.fda.gov/media/193349/download",
+        "https://www.fda.gov/media/193773/download",
+        "https://www.mdpi.com/2306-5354/13/12/1603"
+      ],
+      "status": "published",
+      "published_at": "2026-12-24T16:03:55.000Z",
+      "instagram_media_id": "18457634686135553",
+      "instagram_permalink": "https://www.instagram.com/p/DhVlpt0CBbE/"
     }
   ],
   "last_updated": "2026-12-24T04:03:46.000Z"

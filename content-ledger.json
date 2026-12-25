@@ -13265,7 +13265,42 @@
       "published_at": "2026-12-25T15:57:17.000Z",
       "instagram_media_id": "18442870957151591",
       "instagram_permalink": "https://www.instagram.com/p/DhYJsplDPpf/"
+    },
+    {
+      "id": "375",
+      "date": "2026-12-25",
+      "subject": "What is a peptide analog? Natural GLP-1 and semaglutide as an illustrative example",
+      "category": "Beginner peptide concept",
+      "format": "Single black/red/chrome educational infographic with conceptual peptide diagram",
+      "headline": "WHAT IS A PEPTIDE ANALOG?",
+      "angle": "Define peptide analog using natural GLP-1 and semaglutide, focusing on how changed sequence and lipid side chain alter breakdown and albumin binding; distinguish approved medicines from unapproved versions.",
+      "teaching_points": [
+        "An analog resembles another molecule with structural changes.",
+        "Semaglutide activates GLP-1 receptors like natural GLP-1.",
+        "A sequence change helps resist DPP-4 breakdown.",
+        "A fatty-acid chain helps bind albumin and prolong circulation."
+      ],
+      "limitation": "Structural changes do not inherently demonstrate greater safety or effectiveness. FDA approval applies to specific medicines, not unapproved versions.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#PeptideEducation",
+        "#GLP1",
+        "#Semaglutide",
+        "#PeptideScience"
+      ],
+      "media": [
+        "generated_images/exec-69e06c6b-f459-4d28-bf4b-6534e57fa362.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/aso1KkjwW8O7kfUrK28ajQ.jpg",
+      "evidence": [
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42bdd912-2393-44c4-b7e0-47672ca28991",
+        "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
+      ],
+      "status": "published",
+      "published_at": "2026-12-25T20:01:08.000Z",
+      "instagram_media_id": "18114683117117483",
+      "instagram_permalink": "https://www.instagram.com/p/DhYlmpLDv5j/"
     }
   ],
-  "last_updated": "2026-12-25T15:57:17.000Z"
+  "last_updated": "2026-12-25T20:01:08.000Z"
 }

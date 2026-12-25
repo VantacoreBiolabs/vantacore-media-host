@@ -13229,7 +13229,43 @@
       "published_at": "2026-12-25T04:05:35.000Z",
       "instagram_media_id": "18134041358313734",
       "instagram_permalink": "https://www.instagram.com/p/DhW4QIPDPmE/"
+    },
+    {
+      "id": "374",
+      "date": "2026-12-25",
+      "subject": "BPC-157: cell migration is not cell proliferation in rat tendon-cell research",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome educational infographic with paired cell schematics",
+      "headline": "CELL MOVEMENT ≠ CELL GROWTH",
+      "angle": "Revisits BPC-157 through a specific 2011 rat Achilles tendon cell study, distinguishing migration and spreading from proliferation and highlighting FAK and paxillin.",
+      "teaching_points": [
+        "BPC-157 is a 15-amino-acid research peptide.",
+        "Fibroblasts help build and maintain connective tissue.",
+        "Rat tendon cells showed increased migration and spreading but no directly detected increase in proliferation in a laboratory study.",
+        "FAK and paxillin are proteins involved in cell attachment and movement; their phosphorylation changed in the study."
+      ],
+      "limitation": "Rat tissue and cell results do not establish human tendon repair. BPC-157 is not FDA-approved; FDA highlights limited safety data and potential risks.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#BPC157",
+        "#PeptideEducation",
+        "#CellBiology",
+        "#PreclinicalResearch"
+      ],
+      "media": [
+        "generated_images/exec-eb669213-c560-4801-a151-dc6ace8b600d.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/3aAMhm9AhgudNkCeFqt22g.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/21030672/",
+        "https://www.fda.gov/media/193773/download",
+        "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+      ],
+      "status": "published",
+      "published_at": "2026-12-25T15:57:17.000Z",
+      "instagram_media_id": "18442870957151591",
+      "instagram_permalink": "https://www.instagram.com/p/DhYJsplDPpf/"
     }
   ],
-  "last_updated": "2026-12-25T04:05:35.000Z"
+  "last_updated": "2026-12-25T15:57:17.000Z"
 }

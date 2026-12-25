@@ -13192,7 +13192,44 @@
       "published_at": "2026-12-24T23:57:36.000Z",
       "instagram_media_id": "17975766959961527",
       "instagram_permalink": "https://www.instagram.com/p/DhWb2_GiOBG/"
+    },
+    {
+      "id": "373",
+      "date": "2026-12-24",
+      "subject": "KPV versus alpha-MSH: three amino acids versus thirteen",
+      "category": "Direct peptide comparison",
+      "format": "Single black/red/chrome educational infographic with sequence schematic",
+      "headline": "KPV vs. α-MSH — 3 amino acids vs. 13",
+      "angle": "Compare KPV and its parent peptide alpha-MSH: sequence length, distinct pigment activity, uncertain molecular targets, FDA July 2026 human evidence review.",
+      "teaching_points": [
+        "Alpha-MSH is a 13-amino-acid signaling peptide involved in pigmentation.",
+        "KPV consists of the last three amino acids of alpha-MSH: lysine, proline and valine.",
+        "Preclinical studies did not show the same pigment-related activity for KPV.",
+        "KPV is studied in inflammatory signaling; exact molecular targets remain uncertain."
+      ],
+      "limitation": "FDA's July 2026 review identified no human clinical studies or exposure data for KPV drug products; human safety and effectiveness are not established.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#KPVPeptide",
+        "#AlphaMSH",
+        "#PeptideEducation",
+        "#PeptideScience"
+      ],
+      "media": [
+        "generated_images/exec-ceb8a8a7-5055-4c2f-9532-e1621a5d565a.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/qT7E-Lwgxxa9iu-LjI_70Q.jpg",
+      "evidence": [
+        "https://www.fda.gov/media/193773/download",
+        "https://www.fda.gov/media/193346/download",
+        "https://pubmed.ncbi.nlm.nih.gov/18061177/",
+        "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+      ],
+      "status": "published",
+      "published_at": "2026-12-25T04:05:35.000Z",
+      "instagram_media_id": "18134041358313734",
+      "instagram_permalink": "https://www.instagram.com/p/DhW4QIPDPmE/"
     }
   ],
-  "last_updated": "2026-12-24T23:57:36.000Z"
+  "last_updated": "2026-12-25T04:05:35.000Z"
 }

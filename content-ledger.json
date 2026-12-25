@@ -13300,7 +13300,42 @@
       "published_at": "2026-12-25T20:01:08.000Z",
       "instagram_media_id": "18114683117117483",
       "instagram_permalink": "https://www.instagram.com/p/DhYlmpLDv5j/"
+    },
+    {
+      "id": "376",
+      "date": "2026-12-25",
+      "subject": "Semax: what BDNF and TrkB mean in rat hippocampus research",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome educational infographic with rat and neuron schematic",
+      "headline": "WHAT IS BDNF?",
+      "angle": "Define BDNF and TrkB in plain English, looking at a specific 2006 rat hippocampus study and distinguishing molecular measurements from proven human memory benefit.",
+      "teaching_points": [
+        "Semax is a seven-amino-acid synthetic peptide.",
+        "BDNF is a protein involved in nerve-cell survival and adaptation.",
+        "TrkB is a receptor through which BDNF signals.",
+        "A 2006 rat hippocampus study observed changes in BDNF and TrkB-related measurements."
+      ],
+      "limitation": "Animal measurements do not establish human cognitive benefits. Semax is not FDA-approved in the United States; FDA notes limited safety data and potential immune-related risks for compounded products.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Semax",
+        "#PeptideEducation",
+        "#Neuroscience",
+        "#PreclinicalResearch"
+      ],
+      "media": [
+        "generated_images/exec-29c0dbf7-8e4c-4206-a906-04fc33e42d45.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/TlBkaM6aC1ePzrRPL9xLVg.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/16996037/",
+        "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+      ],
+      "status": "published",
+      "published_at": "2026-12-25T23:58:57.000Z",
+      "instagram_media_id": "18065739062802165",
+      "instagram_permalink": "https://www.instagram.com/p/DhZAz1tCqPT/"
     }
   ],
-  "last_updated": "2026-12-25T20:01:08.000Z"
+  "last_updated": "2026-12-25T23:58:57.000Z"
 }

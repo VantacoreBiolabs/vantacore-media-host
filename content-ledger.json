@@ -13371,7 +13371,42 @@
       "published_at": "2026-12-26T04:03:22.000Z",
       "instagram_media_id": "18108505463418163",
       "instagram_permalink": "https://www.instagram.com/p/DhZcyKOCNZM/"
+    },
+    {
+      "id": "378",
+      "date": "2026-12-26",
+      "subject": "Selank: different brain-chemistry results in two genetically distinct mouse strains",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome educational infographic with illustrative mouse-strain comparison",
+      "headline": "SAME PEPTIDE, DIFFERENT RESULTS?",
+      "angle": "A specific 2008 mouse study showed strain-dependent opposite changes in some dopamine metabolites, illustrating why animal results cannot automatically be generalized to humans.",
+      "teaching_points": [
+        "Selank is a synthetic seven-amino-acid peptide.",
+        "Researchers compared two genetically distinct mouse strains.",
+        "Brain chemistry including dopamine and its breakdown products was measured.",
+        "Some dopamine metabolites changed in opposite directions in the two strains depending on brain region."
+      ],
+      "limitation": "Animal brain-chemistry measurements do not establish human anxiety or cognitive benefits. Selank is not FDA-approved in the United States; FDA reports important gaps in safety information and potential immune-related risks for compounded Selank acetate.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Selank",
+        "#PeptideEducation",
+        "#Neuroscience",
+        "#AnimalResearch"
+      ],
+      "media": [
+        "generated_images/exec-22f2f2ea-eac4-4f65-98ba-489bce6085ec.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/jPZ3BYcru5F7VIZZdJo87g.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/19093364/",
+        "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+      ],
+      "status": "published",
+      "published_at": "2026-12-26T16:01:00.000Z",
+      "instagram_media_id": "17893768875478720",
+      "instagram_permalink": "https://www.instagram.com/p/Dhau6qLjbrC/"
     }
   ],
-  "last_updated": "2026-12-26T04:03:22.000Z"
+  "last_updated": "2026-12-26T16:01:00.000Z"
 }

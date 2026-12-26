@@ -13406,7 +13406,45 @@
       "published_at": "2026-12-26T16:01:00.000Z",
       "instagram_media_id": "17893768875478720",
       "instagram_permalink": "https://www.instagram.com/p/Dhau6qLjbrC/"
+    },
+    {
+      "id": "379",
+      "date": "2026-12-26",
+      "subject": "MOTS-c versus SS-31 (elamipretide): mitochondrial peptide comparison",
+      "category": "Direct peptide comparison",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "MOTS-c vs SS-31: Same organelle. Different peptides.",
+      "angle": "Compare mitochondrial DNA-encoded signaling peptide MOTS-c with synthetic cardiolipin-binding SS-31, distinguishing mechanisms and evidence/approval status.",
+      "teaching_points": [
+        "MOTS-c is a 16-amino-acid peptide encoded in mitochondrial DNA.",
+        "Cell studies examined MOTS-c signaling to the nucleus during metabolic stress.",
+        "SS-31 is a synthetic four-amino-acid peptide.",
+        "SS-31 binds cardiolipin in the inner mitochondrial membrane.",
+        "Forzinity received FDA accelerated approval in 2025 for improving muscle strength in Barth syndrome patients weighing at least 30 kg."
+      ],
+      "limitation": "MOTS-c is not FDA-approved; FDA reports a lack of human exposure data for drug products containing MOTS-c. Forzinity’s specific approval requires confirmation of clinical benefit and does not establish general energy or anti-aging benefits.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#MOTSc",
+        "#Elamipretide",
+        "#PeptideEducation",
+        "#Mitochondria"
+      ],
+      "media": [
+        "generated_images/exec-2fedced4-4ba9-4922-aec0-049b692b5a8d.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/DmZftZ6zLOpo6Gk2QPS5oA.jpg",
+      "evidence": [
+        "https://doi.org/10.1016/j.cmet.2015.02.009",
+        "https://doi.org/10.1016/j.cmet.2018.06.008",
+        "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215244s000lbl.pdf",
+        "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+      ],
+      "status": "published",
+      "published_at": "2026-12-26T20:01:38.000Z",
+      "instagram_media_id": "18041671403856900",
+      "instagram_permalink": "https://www.instagram.com/p/DhbKcyMCEkc/"
     }
   ],
-  "last_updated": "2026-12-26T16:01:00.000Z"
+  "last_updated": "2026-12-26T20:01:38.000Z"
 }

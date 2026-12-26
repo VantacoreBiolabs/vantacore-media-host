@@ -13335,7 +13335,43 @@
       "published_at": "2026-12-25T23:58:57.000Z",
       "instagram_media_id": "18065739062802165",
       "instagram_permalink": "https://www.instagram.com/p/DhZAz1tCqPT/"
+    },
+    {
+      "id": "377",
+      "date": "2026-12-25",
+      "subject": "Retatrutide: Phase 3 clinical trials do not equal FDA approval",
+      "category": "Peptide-specific safety and quality literacy",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "PHASE 3 ≠ FDA APPROVAL",
+      "angle": "Use recently published November 2026 Phase 3 osteoarthritis studies as a concrete example of the distinction between clinical trial results, safety assessment, regulatory approval, and independently marketed products.",
+      "teaching_points": [
+        "Retatrutide is a triple receptor investigational peptide.",
+        "Two Phase 3 studies in adults with obesity or overweight and painful knee osteoarthritis were published November 2026.",
+        "Studies compared retatrutide with placebo and assessed outcomes and safety.",
+        "Serious adverse events were more frequent with retatrutide in both studies; gastrointestinal events were most common."
+      ],
+      "limitation": "As of December 25, 2026, retatrutide is not FDA-approved; FDA states it cannot be used in compounding under federal law and warns against purchasing unapproved products labeled for research use.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Retatrutide",
+        "#PeptideEducation",
+        "#ClinicalTrials",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "generated_images/exec-739090fa-283f-44f6-be06-422f0be61e13.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/llbKbayQSSUyMXP1U94tXg.jpg",
+      "evidence": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2610676",
+        "https://clinicaltrials.gov/study/NCT05931367",
+        "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
+      ],
+      "status": "published",
+      "published_at": "2026-12-26T04:03:22.000Z",
+      "instagram_media_id": "18108505463418163",
+      "instagram_permalink": "https://www.instagram.com/p/DhZcyKOCNZM/"
     }
   ],
-  "last_updated": "2026-12-25T23:58:57.000Z"
+  "last_updated": "2026-12-26T04:03:22.000Z"
 }

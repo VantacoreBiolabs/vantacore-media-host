@@ -13514,7 +13514,44 @@
       "published_at": "2026-12-27T16:03:09.000Z",
       "instagram_media_id": "18138845047743449",
       "instagram_permalink": "https://www.instagram.com/p/DhdT9AGjol2/"
+    },
+    {
+      "id": "382",
+      "date": "2026-12-27",
+      "subject": "BPC-157: angiogenesis and VEGFR2 signaling in 2017 preclinical research",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "BPC-157: Blood vessel research",
+      "angle": "Explain the specific 2017 study of VEGFR2 versus VEGF-A expression, vessel formation and rat blood flow, separating lab measurements from human healing evidence.",
+      "teaching_points": [
+        "BPC-157 is a 15-amino-acid peptide.",
+        "Angiogenesis is new blood vessel formation.",
+        "VEGFR2 participates in vessel-growth signaling.",
+        "Cultured human vascular cells showed increased VEGFR2 expression but not VEGF-A.",
+        "Laboratory vessel formation and rat blood flow were studied."
+      ],
+      "limitation": "Human-derived cells in culture are not clinical human trials. These data do not establish healing or blood flow improvements in humans. BPC-157 is not FDA-approved; FDA July 2026 review identified insufficient clinical safety information.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#BPC157",
+        "#PeptideEducation",
+        "#PreclinicalResearch",
+        "#Angiogenesis"
+      ],
+      "media": [
+        "generated_images/exec-e27cb94c-f486-4f4f-9d69-34eb1676bd10.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/ZVx4bkuzj-xJj4uc82S1hQ.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/27847966/",
+        "https://www.fda.gov/media/193773/download",
+        "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+      ],
+      "status": "published",
+      "published_at": "2026-12-27T19:57:31.000Z",
+      "instagram_media_id": "18006754248019870",
+      "instagram_permalink": "https://www.instagram.com/p/Dhdux6ykZnC/"
     }
   ],
-  "last_updated": "2026-12-27T16:03:09.000Z"
+  "last_updated": "2026-12-27T19:57:31.000Z"
 }

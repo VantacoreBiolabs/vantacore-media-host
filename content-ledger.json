@@ -13444,7 +13444,42 @@
       "published_at": "2026-12-26T20:01:38.000Z",
       "instagram_media_id": "18041671403856900",
       "instagram_permalink": "https://www.instagram.com/p/DhbKcyMCEkc/"
+    },
+    {
+      "id": "380",
+      "date": "2026-12-26",
+      "subject": "GHK-Cu: collagen production independent of cell number in cultured fibroblasts",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "GHK-Cu: More collagen, not more cells?",
+      "angle": "Specific 1988 fibroblast culture study separating collagen production from changes in cell number, rather than general skin biology or copper-associated appearance.",
+      "teaching_points": [
+        "GHK-Cu forms when a three-amino-acid peptide binds copper.",
+        "Fibroblasts make collagen, a structural protein.",
+        "A 1988 cell culture study measured increased collagen production with GHK-Cu.",
+        "The collagen increase was independent of changes in cell number."
+      ],
+      "limitation": "Cultured-cell results do not prove skin rejuvenation or wound healing in humans. GHK-Cu is not an FDA-approved injectable drug; FDA identifies limited human safety data and potential immunogenicity risks for compounded injectable GHK-Cu.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#GHKCu",
+        "#PeptideEducation",
+        "#CollagenResearch",
+        "#CellBiology"
+      ],
+      "media": [
+        "generated_images/exec-eca84faa-f61b-4df4-b23c-3c56711f63f5.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/kVoQHgupgZ7_YVJby1bfEA.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/3169264/",
+        "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+      ],
+      "status": "published",
+      "published_at": "2026-12-27T00:07:11.000Z",
+      "instagram_media_id": "18248072008316099",
+      "instagram_permalink": "https://www.instagram.com/p/DhbmjrTDq4T/"
     }
   ],
-  "last_updated": "2026-12-26T20:01:38.000Z"
+  "last_updated": "2026-12-27T00:07:11.000Z"
 }

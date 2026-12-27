@@ -13479,7 +13479,42 @@
       "published_at": "2026-12-27T00:07:11.000Z",
       "instagram_media_id": "18248072008316099",
       "instagram_permalink": "https://www.instagram.com/p/DhbmjrTDq4T/"
+    },
+    {
+      "id": "381",
+      "date": "2026-12-27",
+      "subject": "Albumin binding: why a fatty side chain helps tirzepatide persist in circulation",
+      "category": "Beginner peptide concept",
+      "format": "Single black/red/chrome three-step educational infographic",
+      "headline": "Why does a peptide hitch a ride?",
+      "angle": "Explain the albumin-binding design principle with tirzepatide as an example: lipid-like side chain, carrier blood protein and longer persistence, not increased strength.",
+      "teaching_points": [
+        "Albumin is a natural blood protein that carries fatty molecules.",
+        "Tirzepatide's fatty side chain enables albumin binding.",
+        "Binding helps extend circulating half-life.",
+        "The FDA label reports about 99% plasma albumin binding."
+      ],
+      "limitation": "Longer half-life does not necessarily mean stronger effect. FDA-approved tirzepatide products have defined indications; data cannot establish efficacy or safety for unapproved formulations or other peptides. Diagram is conceptual.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#PeptideEducation",
+        "#Tirzepatide",
+        "#AlbuminBinding",
+        "#PeptideScience"
+      ],
+      "media": [
+        "generated_images/exec-24cf4ca6-3615-43f4-8b5a-553b4b3261c4.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/BGl_1uMiBPrDIHNri-r05w.jpg",
+      "evidence": [
+        "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s037lbl.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6644573/"
+      ],
+      "status": "published",
+      "published_at": "2026-12-27T16:03:09.000Z",
+      "instagram_media_id": "18138845047743449",
+      "instagram_permalink": "https://www.instagram.com/p/DhdT9AGjol2/"
     }
   ],
-  "last_updated": "2026-12-27T00:07:11.000Z"
+  "last_updated": "2026-12-27T16:03:09.000Z"
 }

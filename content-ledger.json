@@ -13551,7 +13551,42 @@
       "published_at": "2026-12-27T19:57:31.000Z",
       "instagram_media_id": "18006754248019870",
       "instagram_permalink": "https://www.instagram.com/p/Dhdux6ykZnC/"
+    },
+    {
+      "id": "383",
+      "date": "2026-12-27",
+      "subject": "Tirzepatide: gastric emptying effect can diminish over time",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "Tirzepatide: One effect can fade",
+      "angle": "Explain the gastric emptying effect and its time dependence using a 2020 human study and FDA label. One effect changing does not establish loss of every effect.",
+      "teaching_points": [
+        "Gastric emptying is movement of food from stomach into small intestine.",
+        "Tirzepatide activates GIP and GLP-1 receptors.",
+        "An early-stage 2020 human study estimated gastric emptying using marker drug absorption.",
+        "The slowing effect diminished over time, with residual slowing in certain participants with type 2 diabetes."
+      ],
+      "limitation": "A change in gastric emptying does not establish loss of all other effects. FDA-approved tirzepatide medicines have defined indications and safety labeling; evidence does not establish safety or efficacy of unapproved formulations.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Tirzepatide",
+        "#PeptideEducation",
+        "#GastricEmptying",
+        "#PeptideScience"
+      ],
+      "media": [
+        "generated_images/exec-af75ebbd-0e8e-4b6a-a15b-60ca102f4382.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/DSCZia7qnCIScV7XOse_vw.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/32519795/",
+        "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s041lbl.pdf"
+      ],
+      "status": "published",
+      "published_at": "2026-12-28T04:03:15.000Z",
+      "instagram_media_id": "18117497534271028",
+      "instagram_permalink": "https://www.instagram.com/p/DhemW0JiAcV/"
     }
   ],
-  "last_updated": "2026-12-27T19:57:31.000Z"
+  "last_updated": "2026-12-28T04:03:15.000Z"
 }

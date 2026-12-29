@@ -13694,7 +13694,44 @@
       "published_at": "2026-12-29T16:08:56.000Z",
       "instagram_media_id": "18041883824886390",
       "instagram_permalink": "https://www.instagram.com/p/DhieM1kCEn8/"
+    },
+    {
+      "id": "387",
+      "date": "2026-12-29",
+      "subject": "Decode the peptide alphabet: GHK-Cu and KPV one-letter amino acid codes",
+      "category": "Beginner peptide concept",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "Decode the peptide alphabet",
+      "angle": "Teach one-letter amino acid nomenclature through two recognizable peptides and distinguish copper's chemical symbol from amino-acid sequence notation.",
+      "teaching_points": [
+        "One-letter symbols represent amino acids.",
+        "GHK stands for glycine, histidine and lysine.",
+        "KPV stands for lysine, proline and valine.",
+        "Cu denotes copper, not another amino acid; both chains contain three residues."
+      ],
+      "limitation": "Names and sequences do not establish purity, safety or clinical benefits. KPV is not FDA-approved; human safety data for injectable GHK-Cu are limited.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#PeptideEducation",
+        "#GHKCu",
+        "#KPVPeptide",
+        "#AminoAcids"
+      ],
+      "media": [
+        "generated_images/exec-da121c61-0193-4377-a756-004db5cfc723.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/x63aZDceLsu5jueiKfMQaA.jpg",
+      "evidence": [
+        "https://iupac.qmul.ac.uk/AminoAcid/AA212.html",
+        "https://pubmed.ncbi.nlm.nih.gov/43111330/",
+        "https://www.fda.gov/media/193346/download",
+        "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+      ],
+      "status": "published",
+      "published_at": "2026-12-29T20:00:36.000Z",
+      "instagram_media_id": "18119701448142597",
+      "instagram_permalink": "https://www.instagram.com/p/Dhi4uK5jRZ9/"
     }
   ],
-  "last_updated": "2026-12-29T16:08:56.000Z"
+  "last_updated": "2026-12-29T20:00:36.000Z"
 }

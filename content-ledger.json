@@ -13658,7 +13658,43 @@
       "published_at": "2026-12-29T04:00:29.000Z",
       "instagram_media_id": "18357745519271322",
       "instagram_permalink": "https://www.instagram.com/p/DhhK15risXi/"
+    },
+    {
+      "id": "386",
+      "date": "2026-12-29",
+      "subject": "Semax: gene activity changes in a 2014 rat brain blood-flow study",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "Semax: Gene activity is not proof of benefit",
+      "angle": "Specific 2014 rat focal ischemia gene expression study; immune and vascular gene activity versus clinical outcomes, distinct from prior BDNF/TrkB spotlight.",
+      "teaching_points": [
+        "Semax is a synthetic seven-amino-acid peptide.",
+        "The 2014 study examined rat brain tissue after experimentally reduced blood flow.",
+        "Immune response and blood vessel-related gene activity changed.",
+        "Gene expression measures activity of genetic instructions, not clinical recovery."
+      ],
+      "limitation": "Rat gene-expression changes do not establish therapeutic benefit in humans. Semax is not FDA-approved in the US; FDA identifies insufficient safety information.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Semax",
+        "#PeptideEducation",
+        "#NeuroscienceResearch",
+        "#EvidenceLiteracy"
+      ],
+      "media": [
+        "generated_images/exec-d2347552-df4f-419c-a18e-c867af5e8252.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/dEL_WKKh8LNaC9MItYNtbg.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/24661604/",
+        "https://www.fda.gov/media/193348/download",
+        "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+      ],
+      "status": "published",
+      "published_at": "2026-12-29T16:08:56.000Z",
+      "instagram_media_id": "18041883824886390",
+      "instagram_permalink": "https://www.instagram.com/p/DhieM1kCEn8/"
     }
   ],
-  "last_updated": "2026-12-29T04:00:29.000Z"
+  "last_updated": "2026-12-29T16:08:56.000Z"
 }

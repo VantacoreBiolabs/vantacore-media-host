@@ -13622,7 +13622,43 @@
       "published_at": "2026-12-29T01:25:04.000Z",
       "instagram_media_id": "18424279852089809",
       "instagram_permalink": "https://www.instagram.com/p/Dhg5DM4iFLJ/"
+    },
+    {
+      "id": "385",
+      "date": "2026-12-28",
+      "subject": "MOTS-c: exercise-related trend in naturally circulating peptide levels",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "MOTS-c: A trend is not proof",
+      "angle": "Specific 2021 randomized 30-person endurance/resistance/control study distinguishes a non-significant MOTS-c trend from proven effects and measuring endogenous peptide from testing a drug.",
+      "teaching_points": [
+        "MOTS-c is encoded by mitochondrial DNA.",
+        "Thirty participants were randomly assigned to endurance, resistance or control groups.",
+        "Researchers measured naturally occurring MOTS-c in blood; they did not administer MOTS-c.",
+        "The group-by-time difference was not statistically significant."
+      ],
+      "limitation": "The study does not establish that exercise reliably raises MOTS-c levels or that a MOTS-c drug improves fitness. MOTS-c is investigational and not FDA-approved; human drug safety evidence is limited.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#MOTSc",
+        "#PeptideEducation",
+        "#ExerciseResearch",
+        "#EvidenceLiteracy"
+      ],
+      "media": [
+        "generated_images/exec-dc982d4e-c5e6-4522-9672-8732bf7ab011.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/9qE9BDfAPZ_4a4tljHYN2A.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/34351816/",
+        "https://journals.physiology.org/doi/10.1152/japplphysiol.00706.2019",
+        "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+      ],
+      "status": "published",
+      "published_at": "2026-12-29T04:00:29.000Z",
+      "instagram_media_id": "18357745519271322",
+      "instagram_permalink": "https://www.instagram.com/p/DhhK15risXi/"
     }
   ],
-  "last_updated": "2026-12-29T01:25:04.000Z"
+  "last_updated": "2026-12-29T04:00:29.000Z"
 }

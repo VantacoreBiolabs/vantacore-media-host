@@ -13586,7 +13586,43 @@
       "published_at": "2026-12-28T04:03:15.000Z",
       "instagram_media_id": "18117497534271028",
       "instagram_permalink": "https://www.instagram.com/p/DhemW0JiAcV/"
+    },
+    {
+      "id": "384",
+      "date": "2026-12-28",
+      "subject": "Tirzepatide versus retatrutide: two receptor targets versus three",
+      "category": "Direct peptide comparison",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "2 receptors vs 3",
+      "angle": "Compare two peptide receptor targets with three, explain receptor signals in plain language and clarify why number of targets does not establish better human clinical outcomes.",
+      "teaching_points": [
+        "Tirzepatide activates GIP and GLP-1 receptors.",
+        "Retatrutide also targets the glucagon receptor.",
+        "GIP and GLP-1 participate in glucose regulation; GLP-1 is involved in appetite signaling.",
+        "Glucagon signaling participates in energy regulation and liver glucose release."
+      ],
+      "limitation": "Receptor count does not establish superiority or safety. Tirzepatide is FDA-approved for defined uses in specific medicines; retatrutide is investigational and not FDA-approved. FDA warns that unapproved retatrutide products pose potential harm and cannot be used in compounding under federal law.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#PeptideEducation",
+        "#Tirzepatide",
+        "#Retatrutide",
+        "#ReceptorScience"
+      ],
+      "media": [
+        "generated_images/exec-63342189-470f-4777-997a-6e48fc7cf7c6.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/t0i2qAkelmNRSK4QwyzrtA.jpg",
+      "evidence": [
+        "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s037lbl.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/37366315/",
+        "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
+      ],
+      "status": "published",
+      "published_at": "2026-12-29T01:25:04.000Z",
+      "instagram_media_id": "18424279852089809",
+      "instagram_permalink": "https://www.instagram.com/p/Dhg5DM4iFLJ/"
     }
   ],
-  "last_updated": "2026-12-28T04:03:15.000Z"
+  "last_updated": "2026-12-29T01:25:04.000Z"
 }

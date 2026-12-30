@@ -13802,7 +13802,43 @@
       "published_at": "2026-12-30T04:02:53.000Z",
       "instagram_media_id": "17896254978460209",
       "instagram_permalink": "https://www.instagram.com/p/Dhjv583ijI1/"
+    },
+    {
+      "id": "390",
+      "date": "2026-12-30",
+      "subject": "Semaglutide versus cagrilintide: GLP-1 versus amylin and calcitonin receptor signals",
+      "category": "Direct peptide comparison",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "Semaglutide vs. cagrilintide: Different peptide signals",
+      "angle": "Timely comparison of GLP-1 and amylin/calcitonin receptor pathways following December 17, 2026 FDA approval of the specific Glemway combination product, distinguishing product-specific authorization from unapproved formulations.",
+      "teaching_points": [
+        "Semaglutide activates GLP-1 receptors involved in appetite and blood sugar regulation.",
+        "Cagrilintide is an amylin analog acting on amylin and calcitonin receptors.",
+        "Human Phase 3 trials evaluated the specific combination.",
+        "FDA approval of Glemway dates to December 17, 2026 and covers its specific labeled indication."
+      ],
+      "limitation": "Approval applies to the specific medicine and labeled use, not standalone marketed cagrilintide or other unapproved formulations; meaningful safety risks include gastrointestinal risks and boxed thyroid tumor warning.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#PeptideEducation",
+        "#Semaglutide",
+        "#Cagrilintide",
+        "#Amylin"
+      ],
+      "media": [
+        "generated_images/exec-c228dbb9-4a00-4f60-b31c-6016af9c5e0f.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/bpIhO8UM7RLcRENxqpGbQA.jpg",
+      "evidence": [
+        "https://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance",
+        "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf",
+        "https://www.fda.gov/drugs/news-events-human-drugs/notable-approvals-drugs"
+      ],
+      "status": "published",
+      "published_at": "2026-12-30T16:02:10.000Z",
+      "instagram_media_id": "17872243941694347",
+      "instagram_permalink": "https://www.instagram.com/p/DhlCO3tDJKz/"
     }
   ],
-  "last_updated": "2026-12-30T04:02:53.000Z"
+  "last_updated": "2026-12-30T16:02:10.000Z"
 }

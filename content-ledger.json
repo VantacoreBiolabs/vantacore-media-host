@@ -13838,7 +13838,43 @@
       "published_at": "2026-12-30T16:02:10.000Z",
       "instagram_media_id": "17872243941694347",
       "instagram_permalink": "https://www.instagram.com/p/DhlCO3tDJKz/"
+    },
+    {
+      "id": "391",
+      "date": "2026-12-30",
+      "subject": "KPV: skin barrier and passive peptide passage below detection in a 2017 isolated human skin study",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "KPV: 3 amino acids, one big barrier",
+      "angle": "Explore limited passive diffusion across isolated human skin, rather than repeating KPV amino-acid naming or gut inflammatory signaling; distinguish tissue studies from clinical trials.",
+      "teaching_points": [
+        "KPV contains lysine, proline and valine.",
+        "The stratum corneum is a protective outer skin layer.",
+        "In the 2017 isolated human skin experiment passive KPV permeation was below detection.",
+        "Isolated human tissue research does not establish clinical effects in people."
+      ],
+      "limitation": "KPV is not FDA-approved; FDA July 2026 evaluation identified insufficient human clinical safety and efficacy evidence for wound healing and inflammatory conditions.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#KPVPeptide",
+        "#PeptideEducation",
+        "#SkinScience",
+        "#EvidenceLiteracy"
+      ],
+      "media": [
+        "generated_images/exec-f2df798d-9392-4e0d-9f83-2ec6f5213b37.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/lfmEzLT9EXWfv3jIPXbnxg.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/28343991/",
+        "https://www.fda.gov/media/193346/download",
+        "https://www.fda.gov/media/193773/download"
+      ],
+      "status": "published",
+      "published_at": "2026-12-30T19:59:19.000Z",
+      "instagram_media_id": "18201521431392397",
+      "instagram_permalink": "https://www.instagram.com/p/DhldXr_EV18/"
     }
   ],
-  "last_updated": "2026-12-30T16:02:10.000Z"
+  "last_updated": "2026-12-30T19:59:19.000Z"
 }

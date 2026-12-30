@@ -13766,7 +13766,43 @@
       "published_at": "2026-12-30T00:03:39.000Z",
       "instagram_media_id": "18163827691513881",
       "instagram_permalink": "https://www.instagram.com/p/DhjUiVfDQEF/"
+    },
+    {
+      "id": "389",
+      "date": "2026-12-29",
+      "subject": "Retatrutide: why HbA1c was measured in the TRANSCEND-T2D-1 Phase 3 study",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "Retatrutide: Why measure HbA1c?",
+      "angle": "Explain HbA1c as a measure reflecting average glucose over several months, and the 537-person 2026 Phase 3 diabetes study's primary outcome at 40 weeks; separate clinical-trial results from regulatory approval.",
+      "teaching_points": [
+        "Retatrutide targets GIP, GLP-1 and glucagon receptors.",
+        "HbA1c reflects blood glucose over roughly two to three months.",
+        "537 adults with type 2 diabetes were randomly assigned in the 2026 Phase 3 study.",
+        "The primary endpoint was HbA1c change at 40 weeks; digestive adverse events were common."
+      ],
+      "limitation": "Retatrutide remains investigational and is not FDA-approved; federal law does not permit retatrutide compounding. Trial evidence does not establish the quality or safety of products marketed outside trials.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Retatrutide",
+        "#PeptideEducation",
+        "#HbA1c",
+        "#ClinicalResearch"
+      ],
+      "media": [
+        "generated_images/exec-ffa8bea2-8707-44a6-90d7-2629a2b3e8c8.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/oIRquodgVLsWuURQrrihJw.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/42250575/",
+        "https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test",
+        "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
+      ],
+      "status": "published",
+      "published_at": "2026-12-30T04:02:53.000Z",
+      "instagram_media_id": "17896254978460209",
+      "instagram_permalink": "https://www.instagram.com/p/Dhjv583ijI1/"
     }
   ],
-  "last_updated": "2026-12-30T00:03:39.000Z"
+  "last_updated": "2026-12-30T04:02:53.000Z"
 }

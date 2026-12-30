@@ -13731,7 +13731,42 @@
       "published_at": "2026-12-29T20:00:36.000Z",
       "instagram_media_id": "18119701448142597",
       "instagram_permalink": "https://www.instagram.com/p/Dhi4uK5jRZ9/"
+    },
+    {
+      "id": "388",
+      "date": "2026-12-29",
+      "subject": "Tesamorelin: visceral fat measured by CT versus total body weight",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "Tesamorelin: Visceral fat ≠ body weight",
+      "angle": "Explain visceral versus subcutaneous fat, the 2007 randomized human CT-imaging study in adults with HIV, and the narrow FDA-approved indication rather than general weight loss.",
+      "teaching_points": [
+        "Tesamorelin mimics growth hormone-releasing hormone and signals the pituitary.",
+        "Visceral fat surrounds internal organs; subcutaneous fat sits beneath skin.",
+        "The 412-person randomized human study used CT imagery to measure visceral fat.",
+        "Approved tesamorelin medicines are indicated for excess abdominal fat in adults with HIV-associated lipodystrophy, not weight management."
+      ],
+      "limitation": "The results do not establish general fat loss or bodybuilding benefits or apply to unapproved formulations. Long-term cardiovascular safety remains unestablished.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Tesamorelin",
+        "#PeptideEducation",
+        "#VisceralFat",
+        "#ClinicalResearch"
+      ],
+      "media": [
+        "generated_images/exec-c70d48e6-df2e-4bd3-964f-3d0c5e86146b.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/p2LxRop18tH_ElLZc7RcGA.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/18057338/",
+        "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022505s020lbl.pdf"
+      ],
+      "status": "published",
+      "published_at": "2026-12-30T00:03:39.000Z",
+      "instagram_media_id": "18163827691513881",
+      "instagram_permalink": "https://www.instagram.com/p/DhjUiVfDQEF/"
     }
   ],
-  "last_updated": "2026-12-29T20:00:36.000Z"
+  "last_updated": "2026-12-30T00:03:39.000Z"
 }

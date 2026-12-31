@@ -13874,7 +13874,43 @@
       "published_at": "2026-12-30T19:59:19.000Z",
       "instagram_media_id": "18201521431392397",
       "instagram_permalink": "https://www.instagram.com/p/DhldXr_EV18/"
+    },
+    {
+      "id": "392",
+      "date": "2026-12-30",
+      "subject": "TB-500: seven-amino-acid fragment and aged-mouse skin wound repair research",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "TB-500: 7 amino acids — What did researchers actually find?",
+      "angle": "Explain the LKKTETQ fragment's actin-associated region and the specific 2003 aged-mouse skin wound repair finding, distinct from earlier comparison with full-length thymosin beta-4.",
+      "teaching_points": [
+        "TB-500 is a seven-amino-acid fragment of thymosin beta-4.",
+        "The sequence contains a region associated with actin, a protein involved in cell movement.",
+        "A 2003 aged-mouse study reported improved skin wound repair for the fragment.",
+        "Animal findings do not establish human benefit or safety."
+      ],
+      "limitation": "TB-500 is not FDA-approved. FDA reports no identified human exposure data for drug products containing the fragment; safety and benefit in people are not established.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#TB500",
+        "#PeptideScience",
+        "#PeptideEducation",
+        "#ResearchLiteracy"
+      ],
+      "media": [
+        "generated_images/exec-fd7a7898-d3b7-46ad-80f1-e7bade0c7958.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/NLe8XpTMxpDFox7RK_C5Ag.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/12581423/",
+        "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+        "https://www.fda.gov/media/193773/download"
+      ],
+      "status": "published",
+      "published_at": "2026-12-30T23:59:49.000Z",
+      "instagram_media_id": "18117619115238031",
+      "instagram_permalink": "https://www.instagram.com/p/Dhl44lrCKED/"
     }
   ],
-  "last_updated": "2026-12-30T19:59:19.000Z"
+  "last_updated": "2026-12-30T23:59:49.000Z"
 }

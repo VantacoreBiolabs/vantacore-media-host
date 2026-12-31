@@ -13985,7 +13985,44 @@
       "published_at": "2026-12-31T16:05:27.000Z",
       "instagram_media_id": "18111940640367222",
       "instagram_permalink": "https://www.instagram.com/p/DhnnZlwjab9/"
+    },
+    {
+      "id": "395",
+      "date": "2026-12-31",
+      "subject": "DPP-4 peptide cleavage: natural GLP-1 versus tirzepatide's Aib at position 2",
+      "category": "Beginner peptide concept",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "Why do some peptides last longer?",
+      "angle": "Explain DPP-4 enzyme cleavage with symbolic first-three-residue diagrams, emphasizing tirzepatide position-2 Aib and distinguishing enzyme resistance from the prior albumin-binding concept.",
+      "teaching_points": [
+        "Natural GLP-1 is a short-lived hormone.",
+        "DPP-4 removes its first two amino acids, reducing GLP-1 receptor activation.",
+        "Tirzepatide uses Aib at position 2 to resist DPP-4 cleavage.",
+        "Enzyme resistance is one factor contributing to peptide persistence."
+      ],
+      "limitation": "Longer persistence does not establish safety or superiority; approval applies to specific FDA-approved products and indications, not unapproved versions.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#PeptideEducation",
+        "#Tirzepatide",
+        "#GLP1",
+        "#PeptideScience"
+      ],
+      "media": [
+        "generated_images/exec-dde674a2-c662-4686-b277-abf5fac6fc1a.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/KopaE9uE3pQyahTix5dOBw.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/12445864/",
+        "https://pubmed.ncbi.nlm.nih.gov/30473097/",
+        "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2024.1402583/full",
+        "https://www.fda.gov/news-events/press-announcements/fda-approves-new-medication-chronic-weight-management"
+      ],
+      "status": "published",
+      "published_at": "2026-12-31T20:11:34.000Z",
+      "instagram_media_id": "18173854009488257",
+      "instagram_permalink": "https://www.instagram.com/p/DhoDjd_iKZE/"
     }
   ],
-  "last_updated": "2026-12-31T16:05:27.000Z"
+  "last_updated": "2026-12-31T20:11:34.000Z"
 }

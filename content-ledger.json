@@ -13948,7 +13948,44 @@
       "published_at": "2026-12-31T04:01:16.000Z",
       "instagram_media_id": "17937295494164212",
       "instagram_permalink": "https://www.instagram.com/p/DhmUgvZCLb1/"
+    },
+    {
+      "id": "394",
+      "date": "2026-12-31",
+      "subject": "Semaglutide: SELECT trial cardiovascular outcomes and absolute event-rate difference",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "SEMAGLUTIDE — Beyond the scale: what did SELECT measure?",
+      "angle": "Teach absolute difference between event rates in a large randomized human trial and distinguish a specific FDA-approved indication from general promises.",
+      "teaching_points": [
+        "Semaglutide activates GLP-1 receptors.",
+        "SELECT enrolled 17,604 adults with established cardiovascular disease and overweight or obesity without diabetes.",
+        "Major cardiovascular event rates were 6.5% versus 8.0% over approximately 40 months.",
+        "Absolute difference was 1.5 percentage points.",
+        "Adverse events led to discontinuation in 16.6% versus 8.2%."
+      ],
+      "limitation": "Results apply to the trial population and do not guarantee individual benefit. FDA's March 2024 Wegovy approval is product- and indication-specific and does not extend to unapproved or compounded products.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Semaglutide",
+        "#PeptideScience",
+        "#GLP1",
+        "#ClinicalResearch"
+      ],
+      "media": [
+        "generated_images/exec-0af7203c-a394-46e4-a054-fe0833d0e82b.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/07mH1fzgTrZYuHLwXIvjKg.jpg",
+      "evidence": [
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2307563",
+        "https://pubmed.ncbi.nlm.nih.gov/37952131/",
+        "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-reduce-risk-serious-heart-problems-specifically-adults-obesity-or"
+      ],
+      "status": "published",
+      "published_at": "2026-12-31T16:05:27.000Z",
+      "instagram_media_id": "18111940640367222",
+      "instagram_permalink": "https://www.instagram.com/p/DhnnZlwjab9/"
     }
   ],
-  "last_updated": "2026-12-31T04:01:16.000Z"
+  "last_updated": "2026-12-31T16:05:27.000Z"
 }

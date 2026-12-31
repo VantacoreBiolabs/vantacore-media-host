@@ -13910,7 +13910,45 @@
       "published_at": "2026-12-30T23:59:49.000Z",
       "instagram_media_id": "18117619115238031",
       "instagram_permalink": "https://www.instagram.com/p/Dhl44lrCKED/"
+    },
+    {
+      "id": "393",
+      "date": "2026-12-30",
+      "subject": "Semax versus Selank: same seven-amino-acid length and shared PGP ending, different starting sequence",
+      "category": "Direct peptide comparison",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "SEMAX vs. SELANK — Same length. Different sequence.",
+      "angle": "Compare aligned amino-acid sequences and origins, explaining shared PGP ending without implying equivalent biological effects.",
+      "teaching_points": [
+        "Both are synthetic seven-amino-acid peptides.",
+        "Semax MEHFPGP is based on an ACTH hormone fragment.",
+        "Selank TKPRPGP is based on tuftsin, an immune-related peptide.",
+        "Both share a Pro-Gly-Pro tail but are distinct molecules."
+      ],
+      "limitation": "Neither peptide is FDA-approved. Animal brain-related findings do not establish human clinical benefits; FDA identifies gaps in human safety information.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Semax",
+        "#Selank",
+        "#PeptideScience",
+        "#PeptideEducation"
+      ],
+      "media": [
+        "generated_images/exec-4c77621d-caad-4022-aae8-2eff1f82d6b4.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/BNXYI7sIl0cpPGg1c3HT_w.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/22096989/",
+        "https://pubmed.ncbi.nlm.nih.gov/20919548/",
+        "https://pubmed.ncbi.nlm.nih.gov/16027870/",
+        "https://www.fda.gov/media/193348/download",
+        "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+      ],
+      "status": "published",
+      "published_at": "2026-12-31T04:01:16.000Z",
+      "instagram_media_id": "17937295494164212",
+      "instagram_permalink": "https://www.instagram.com/p/DhmUgvZCLb1/"
     }
   ],
-  "last_updated": "2026-12-30T23:59:49.000Z"
+  "last_updated": "2026-12-31T04:01:16.000Z"
 }

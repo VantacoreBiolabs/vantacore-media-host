@@ -14058,7 +14058,44 @@
       "published_at": "2027-01-01T00:06:29.000Z",
       "instagram_media_id": "18037099319681279",
       "instagram_permalink": "https://www.instagram.com/p/DhoecUXiKYh/"
+    },
+    {
+      "id": "397",
+      "date": "2026-12-31",
+      "subject": "Peptide immunogenicity: potential immune responses and BPC-157 FDA safety assessment",
+      "category": "Peptide-specific safety and quality literacy",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "Can peptides trigger an immune response?",
+      "angle": "Introduce immunogenicity through BPC-157, antibodies, clumping and impurities; distinguish potential risks and missing data from measured clinical harm.",
+      "teaching_points": [
+        "Immunogenicity is the potential to trigger an immune response.",
+        "Antibodies may form against a therapeutic peptide or protein.",
+        "Immune responses can affect safety or efficacy.",
+        "Aggregation and impurities may contribute to risk.",
+        "FDA's July 2026 BPC-157 review highlighted possible immunogenicity and insufficient clinical safety data."
+      ],
+      "limitation": "BPC-157 is not FDA-approved. Potential immune risk is not a measured rate of harm, and lack of evidence or quality testing alone cannot establish clinical safety.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#BPC157",
+        "#PeptideScience",
+        "#PeptideSafety",
+        "#EvidenceLiteracy"
+      ],
+      "media": [
+        "generated_images/exec-4cfbf866-f166-4caf-a612-7eba9b320843.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/s1KPXcRLEKeE0-3Ns0j3Vw.jpg",
+      "evidence": [
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/immunogenicity-assessment-therapeutic-protein-products",
+        "https://www.fda.gov/media/193773/download",
+        "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+      ],
+      "status": "published",
+      "published_at": "2027-01-01T04:01:08.000Z",
+      "instagram_media_id": "18108340214551873",
+      "instagram_permalink": "https://www.instagram.com/p/Dho5Sq6iEds/"
     }
   ],
-  "last_updated": "2027-01-01T00:06:29.000Z"
+  "last_updated": "2027-01-01T04:01:08.000Z"
 }

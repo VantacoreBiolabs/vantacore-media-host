@@ -14130,7 +14130,45 @@
       "published_at": "2027-01-01T16:04:46.000Z",
       "instagram_media_id": "18095338733274317",
       "instagram_permalink": "https://www.instagram.com/p/DhqMG_2CPg8/"
+    },
+    {
+      "id": "399",
+      "date": "2027-01-01",
+      "subject": "Tesamorelin versus sermorelin: GHRH analog length and FDA-approved-use history",
+      "category": "Direct peptide comparison",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "TESAMORELIN vs. SERMORELIN — Same hormone pathway. Different peptides.",
+      "angle": "Compare 44 versus 29 amino acids, shared GHRH pathway and distinct product-specific approval histories, rather than repeating tesamorelin visceral-fat research.",
+      "teaching_points": [
+        "Both relate to GHRH signaling at the pituitary.",
+        "Tesamorelin consists of 44 amino acids with an end modification.",
+        "Sermorelin consists of the first 29 amino acids of natural GHRH.",
+        "Egrifta is approved for excess abdominal fat in adults with HIV lipodystrophy.",
+        "Geref was previously approved for specific growth hormone deficiency and diagnostic uses, then discontinued."
+      ],
+      "limitation": "These peptides are not interchangeable. Neither has general anti-aging or weight-loss approval; approval is specific to the evaluated product and indication.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Tesamorelin",
+        "#Sermorelin",
+        "#PeptideScience",
+        "#PeptideEducation"
+      ],
+      "media": [
+        "generated_images/exec-9f6e3793-1e9f-409f-a144-d310668b7584.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/2tOnBjRDcsX6BPMU1CtTvg.jpg",
+      "evidence": [
+        "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022505s020lbl.pdf",
+        "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2010/022505Orig1s000ClinPharmR.pdf",
+        "https://public-inspection.federalregister.gov/2013-04827.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/14499707/"
+      ],
+      "status": "published",
+      "published_at": "2027-01-01T19:58:19.000Z",
+      "instagram_media_id": "18007404011812768",
+      "instagram_permalink": "https://www.instagram.com/p/Dhqm2OMDV1Q/"
     }
   ],
-  "last_updated": "2027-01-01T16:04:46.000Z"
+  "last_updated": "2027-01-01T19:58:19.000Z"
 }

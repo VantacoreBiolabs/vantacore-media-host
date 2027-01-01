@@ -14022,7 +14022,43 @@
       "published_at": "2026-12-31T20:11:34.000Z",
       "instagram_media_id": "18173854009488257",
       "instagram_permalink": "https://www.instagram.com/p/DhoDjd_iKZE/"
+    },
+    {
+      "id": "396",
+      "date": "2026-12-31",
+      "subject": "MOTS-c: natural K14Q amino-acid variant and reduced CK2 binding in preclinical research",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "MOTS-c — One amino acid can change the signal.",
+      "angle": "Explain natural mitochondrial genetic variation producing a single amino-acid substitution at position 14 and its reported effect on preclinical activity, distinct from previous origin and exercise angles.",
+      "teaching_points": [
+        "MOTS-c is a 16-amino-acid mitochondrial DNA-encoded peptide.",
+        "K14Q changes lysine to glutamine at position 14.",
+        "2021 cell and animal experiments reported reduced variant activity.",
+        "2024 research reported weaker binding to CK2 compared with usual MOTS-c."
+      ],
+      "limitation": "Human genetic associations are not clinical treatment trials. MOTS-c is not FDA-approved and FDA identifies gaps in human safety evidence.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#MOTSc",
+        "#PeptideScience",
+        "#PeptideEducation",
+        "#MitochondrialResearch"
+      ],
+      "media": [
+        "generated_images/exec-612b318a-94cb-4677-a71c-ff8597366b22.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/DtqoJTeT8sFcW8Nm6xGuzQ.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/33468709/",
+        "https://pubmed.ncbi.nlm.nih.gov/39559755/",
+        "https://www.fda.gov/media/193347/download"
+      ],
+      "status": "published",
+      "published_at": "2027-01-01T00:06:29.000Z",
+      "instagram_media_id": "18037099319681279",
+      "instagram_permalink": "https://www.instagram.com/p/DhoecUXiKYh/"
     }
   ],
-  "last_updated": "2026-12-31T20:11:34.000Z"
+  "last_updated": "2027-01-01T00:06:29.000Z"
 }

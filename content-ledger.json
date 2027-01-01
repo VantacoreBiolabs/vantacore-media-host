@@ -14095,7 +14095,42 @@
       "published_at": "2027-01-01T04:01:08.000Z",
       "instagram_media_id": "18108340214551873",
       "instagram_permalink": "https://www.instagram.com/p/Dho5Sq6iEds/"
+    },
+    {
+      "id": "398",
+      "date": "2027-01-01",
+      "subject": "GHK-Cu: MMP-2 and TIMP-1/TIMP-2 in cultured rat skin fibroblasts",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "GHK-Cu — Tissue remodeling is more than building collagen.",
+      "angle": "Explain tissue scaffold breakdown and regulation measured in one 2000 rat fibroblast cell-culture study, distinct from the prior collagen synthesis post.",
+      "teaching_points": [
+        "GHK-Cu is a three-amino-acid copper-bound peptide.",
+        "The 2000 fibroblast study found increased MMP-2 levels.",
+        "TIMP-1 and TIMP-2 secretion also increased.",
+        "Copper ions reproduced the MMP-2 finding; GHK without copper did not."
+      ],
+      "limitation": "Cell findings do not establish human wound-healing benefit or safety. GHK-Cu is not FDA-approved for wound healing; FDA identifies limited human safety data and potential immune risks for compounded injectable GHK-Cu.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#GHKCu",
+        "#PeptideScience",
+        "#PeptideEducation",
+        "#SkinResearch"
+      ],
+      "media": [
+        "generated_images/exec-65ee724a-1cf0-49da-88c4-bd1880147492.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/a6fpeE4rBH9GfLQ8Tt4Nuw.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/11045606/",
+        "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+      ],
+      "status": "published",
+      "published_at": "2027-01-01T16:04:46.000Z",
+      "instagram_media_id": "18095338733274317",
+      "instagram_permalink": "https://www.instagram.com/p/DhqMG_2CPg8/"
     }
   ],
-  "last_updated": "2027-01-01T04:01:08.000Z"
+  "last_updated": "2027-01-01T16:04:46.000Z"
 }

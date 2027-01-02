@@ -14203,7 +14203,43 @@
       "published_at": "2027-01-02T00:06:49.000Z",
       "instagram_media_id": "18450319693196332",
       "instagram_permalink": "https://www.instagram.com/p/DhrDRuWiMYt/"
+    },
+    {
+      "id": "401",
+      "date": "2027-01-01",
+      "subject": "GLP-1 and glucagon: tissue-specific processing from the same proglucagon precursor",
+      "category": "Beginner peptide concept",
+      "format": "Single black/red/chrome infographic with branching diagram",
+      "headline": "GLP-1 & GLUCAGON — One starting molecule. Different hormones.",
+      "angle": "Use the familiar incretin GLP-1 to illustrate tissue-specific precursor cleavage by different enzymes, contrasting pancreatic glucagon with intestinal GLP-1 and GLP-2. Distinct from previous analog, receptor count and generic precursor posts.",
+      "teaching_points": [
+        "Proglucagon is a longer precursor chain.",
+        "Pancreatic PC2 mainly releases glucagon.",
+        "Intestinal PC1/3 produces GLP-1, GLP-2 and other peptides.",
+        "Shared origin does not mean identical functions."
+      ],
+      "limitation": "Natural GLP-1 is distinct from tirzepatide, a modified GIP/GLP-1 receptor agonist; FDA approval is product and indication specific.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#GLP1",
+        "#Glucagon",
+        "#PeptideScience",
+        "#PeptideEducation"
+      ],
+      "media": [
+        "generated_images/exec-a4493edf-2c88-4e6d-82fc-e54fb27afc3a.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/fwykI27F8vQMUPOzAmSzyA.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/17356847/",
+        "https://pubmed.ncbi.nlm.nih.gov/3840748/",
+        "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s037lbl.pdf"
+      ],
+      "status": "published",
+      "published_at": "2027-01-02T04:01:38.000Z",
+      "instagram_media_id": "17937396966164507",
+      "instagram_permalink": "https://www.instagram.com/p/DhreJb1CMH4/"
     }
   ],
-  "last_updated": "2027-01-02T00:06:49.000Z"
+  "last_updated": "2027-01-02T04:01:38.000Z"
 }

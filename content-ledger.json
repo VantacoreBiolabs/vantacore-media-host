@@ -14239,7 +14239,42 @@
       "published_at": "2027-01-02T04:01:38.000Z",
       "instagram_media_id": "17937396966164507",
       "instagram_permalink": "https://www.instagram.com/p/DhreJb1CMH4/"
+    },
+    {
+      "id": "402",
+      "date": "2027-01-02",
+      "subject": "KPV: cAMP and calcium signaling in a 2004 cultured human keratinocyte study",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome infographic",
+      "headline": "KPV — What did skin cells actually show?",
+      "angle": "Specific 2004 human keratinocyte cell-culture study contrasting cAMP and calcium signals under experimental conditions, distinct from prior isolated human skin diffusion and alpha-MSH comparison posts.",
+      "teaching_points": [
+        "KPV is a three-amino-acid peptide from the end of alpha-MSH.",
+        "Researchers examined signaling in cultured human keratinocytes.",
+        "No cAMP increase was detected.",
+        "Calcium signals were observed under specific conditions involving cAMP pathway inhibition."
+      ],
+      "limitation": "Cell signaling does not establish a clinical skin treatment. KPV is not FDA-approved; FDA has identified no human exposure data for KPV drug products and lacks important safety information.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#KPV",
+        "#PeptideScience",
+        "#SkinBiology",
+        "#PeptideEducation"
+      ],
+      "media": [
+        "generated_images/exec-2740b6db-ed75-4bb0-afe1-e4a974783317.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/3yPPO1I-VacqZat9YRAGSw.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/15102092/",
+        "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+      ],
+      "status": "published",
+      "published_at": "2027-01-02T16:00:34.000Z",
+      "instagram_media_id": "18141420589749825",
+      "instagram_permalink": "https://www.instagram.com/p/DhswbdjjTOp/"
     }
   ],
-  "last_updated": "2027-01-02T04:01:38.000Z"
+  "last_updated": "2027-01-02T16:00:34.000Z"
 }

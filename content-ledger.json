@@ -14168,7 +14168,42 @@
       "published_at": "2027-01-01T19:58:19.000Z",
       "instagram_media_id": "18007404011812768",
       "instagram_permalink": "https://www.instagram.com/p/Dhqm2OMDV1Q/"
+    },
+    {
+      "id": "400",
+      "date": "2027-01-01",
+      "subject": "Selank: GABA-related gene expression in the 2016 rat frontal cortex study",
+      "category": "Individual peptide spotlight",
+      "format": "Single black/red/chrome educational infographic",
+      "headline": "SELANK — What does GABA have to do with it?",
+      "angle": "Explain GABA signaling and 84 genes examined in rat frontal cortex, emphasizing candidate molecular mechanism not clinical benefit, distinct from prior mouse strain and sequence comparison posts.",
+      "teaching_points": [
+        "Selank is a synthetic seven-amino-acid peptide based on tuftsin.",
+        "GABA generally reduces nerve-cell activity in the adult brain.",
+        "A 2016 rat study examined 84 nerve-cell communication genes in frontal cortex.",
+        "Selank altered expression of some of these genes."
+      ],
+      "limitation": "Rat gene expression does not prove direct receptor binding or human clinical benefit. Selank is not FDA-approved; FDA flags possible immune risks and insufficient human safety information.",
+      "hashtags": [
+        "#VantacoreBiolabs",
+        "#Selank",
+        "#PeptideScience",
+        "#Neuroscience",
+        "#PeptideEducation"
+      ],
+      "media": [
+        "generated_images/exec-3becf87f-8d48-4046-8c3a-1f6fe511626f.png"
+      ],
+      "public_media_url": "https://connectors.windsor.ai/media/u/XeFSzXGGoQrhi0LsrZD5Ag.jpg",
+      "evidence": [
+        "https://pubmed.ncbi.nlm.nih.gov/26924987/",
+        "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
+      ],
+      "status": "published",
+      "published_at": "2027-01-02T00:06:49.000Z",
+      "instagram_media_id": "18450319693196332",
+      "instagram_permalink": "https://www.instagram.com/p/DhrDRuWiMYt/"
     }
   ],
-  "last_updated": "2027-01-01T19:58:19.000Z"
+  "last_updated": "2027-01-02T00:06:49.000Z"
 }
